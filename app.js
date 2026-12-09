@@ -1,0 +1,569 @@
+/* ブルーレイコレクション by Urushihara v1.0.0 */
+'use strict';
+
+const APP_NAME = 'ブルーレイコレクション by Urushihara';
+const APP_VERSION = '1.0.0';
+const DATA_URL = 'data.json';
+const IMAGE_DIR = 'images/';
+const FORMATS = ['4K UHD', 'ブルーレイ', 'DVD'];
+const STORAGES = ['買った盤', '焼いた盤', 'ISOファイル'];
+const PRESET_GENRES = ['SF', 'ホラー', 'ゾンビ', 'アクション', 'ドラマ', '海外ドラマ', 'ドキュメンタリー'];
+const PRESET_TAGS = ['HDR', '3D'];
+const LS_LOCAL = 'bdc.localItems';
+const LS_REMOTE = 'bdc.remoteCache';
+const LS_FILTER = 'bdc.filters';
+
+const state = {
+  remote: [],          // GitHub (data.json) のデータ
+  remoteUpdated: '',
+  loadedAt: null,
+  fromCache: false,
+  local: loadJSON(LS_LOCAL, []),   // この端末で足した分
+  filters: Object.assign(defaultFilters(), loadJSON(LS_FILTER, {})),
+  showFilters: false,
+};
+
+/* ---------- 共通 ---------- */
+function $(sel, root = document) { return root.querySelector(sel); }
+function esc(s) {
+  return String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+function loadJSON(key, fallback) {
+  try { const v = localStorage.getItem(key); return v ? JSON.parse(v) : fallback; }
+  catch (e) { return fallback; }
+}
+function saveJSON(key, value) {
+  try { localStorage.setItem(key, JSON.stringify(value)); }
+  catch (e) { showError('端末への保存に失敗しました（' + key + '）', e); }
+}
+function defaultFilters() {
+  return { q: '', genre: '', format: '', tag: '', country: '', storage: '', importedOnly: false, sort: 'order' };
+}
+function fmtTime(d) {
+  if (!d) return '';
+  const p = n => String(n).padStart(2, '0');
+  return `${d.getFullYear()}/${p(d.getMonth() + 1)}/${p(d.getDate())} ${p(d.getHours())}:${p(d.getMinutes())}`;
+}
+function today() {
+  const d = new Date(), p = n => String(n).padStart(2, '0');
+  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
+}
+function splitList(v) {
+  if (Array.isArray(v)) return v.map(s => String(s).trim()).filter(Boolean);
+  return String(v ?? '').split(/[,、，／\/・]/).map(s => s.trim()).filter(Boolean);
+}
+function uniq(arr) { return [...new Set(arr)]; }
+// 検索用：全角半角・大文字小文字・ひらがな/カタカナの違いを吸収
+function norm(s) {
+  return String(s ?? '').normalize('NFKC').toLowerCase()
+    .replace(/[ぁ-ゖ]/g, c => String.fromCharCode(c.charCodeAt(0) + 0x60))
+    .replace(/[\s・\-ー:：]/g, '');
+}
+
+/* ---------- エラー表示（全文コピー可） ---------- */
+const errorLog = [];
+function showError(title, err) {
+  const lines = [
+    `【${title}】`,
+    `日時: ${new Date().toString()}`,
+    `アプリ: ${APP_NAME} v${APP_VERSION}`,
+    `画面: ${location.href}`,
+    `端末: ${navigator.userAgent}`,
+  ];
+  if (err) {
+    lines.push(`内容: ${err && err.message ? err.message : String(err)}`);
+    if (err && err.detail) lines.push(`詳細: ${err.detail}`);
+    if (err && err.stack) lines.push(`スタック:\n${err.stack}`);
+  }
+  errorLog.push(lines.join('\n'));
+  $('#error-text').value = errorLog.join('\n\n----------\n\n');
+  $('#error-box').hidden = false;
+}
+window.addEventListener('error', e => {
+  if (e.target && e.target !== window && e.target.tagName) return; // 画像の読込失敗などは除外
+  showError('予期しないエラー', e.error || { message: `${e.message} (${e.filename}:${e.lineno}:${e.colno})` });
+}, true);
+window.addEventListener('unhandledrejection', e => showError('予期しないエラー（非同期）', e.reason));
+
+async function copyText(text) {
+  try {
+    await navigator.clipboard.writeText(text);
+    return true;
+  } catch (e) {
+    const ta = document.createElement('textarea');
+    ta.value = text; ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, text.length);
+    let ok = false; try { ok = document.execCommand('copy'); } catch (_) {}
+    ta.remove();
+    return ok;
+  }
+}
+
+let statusTimer = null;
+function setStatus(msg, keep) {
+  const el = $('#status');
+  el.textContent = msg; el.hidden = !msg;
+  clearTimeout(statusTimer);
+  if (msg && !keep) statusTimer = setTimeout(() => { el.hidden = true; }, 3500);
+}
+
+/* ---------- データ ---------- */
+function normalize(raw, i) {
+  const it = raw || {};
+  let year = it.year;
+  if (year === '' || year === undefined || year === null || isNaN(Number(year))) year = null; else year = Number(year);
+  let jp = it.jpSubtitles;
+  if (jp === 'あり' || jp === 'true') jp = true; else if (jp === 'なし' || jp === 'false') jp = false;
+  else if (jp !== true && jp !== false) jp = null;
+  return {
+    id: String(it.id || ('item-' + Date.now().toString(36) + '-' + (i ?? Math.random().toString(36).slice(2, 6)))),
+    title: String(it.title || '').trim(),
+    originalTitle: String(it.originalTitle || '').trim(),
+    year,
+    country: String(it.country || '').trim(),
+    genres: splitList(it.genres),
+    story: String(it.story || '').trim(),
+    format: String(it.format || '').trim(),
+    tags: splitList(it.tags),
+    storage: String(it.storage || '').trim(),
+    imported: it.imported === true || it.imported === 'true',
+    importCountry: String(it.importCountry || '').trim(),
+    jpSubtitles: jp,
+    image: String(it.image || '').trim(),
+    notes: String(it.notes || '').trim(),
+  };
+}
+function extractItems(json) {
+  const arr = Array.isArray(json) ? json : (json && Array.isArray(json.items) ? json.items : null);
+  if (!arr) throw new Error('JSONの形式が違います（items の配列が見つかりません）');
+  return arr.map(normalize).filter(it => it.title);
+}
+
+async function loadRemote() {
+  const url = `${DATA_URL}?t=${Date.now()}`; // キャッシュバスター
+  setStatus('最新データを読み込み中…', true);
+  try {
+    const res = await fetch(url, { cache: 'no-store', headers: { 'Cache-Control': 'no-cache' } });
+    if (!res.ok) {
+      const err = new Error(`data.json の取得に失敗しました（HTTP ${res.status} ${res.statusText}）`);
+      err.detail = `URL: ${res.url || url}`;
+      throw err;
+    }
+    const text = await res.text();
+    let json;
+    try { json = JSON.parse(text); }
+    catch (e) {
+      const err = new Error('data.json の書式（JSON）に誤りがあります: ' + e.message);
+      err.detail = '先頭部分:\n' + text.slice(0, 500);
+      throw err;
+    }
+    state.remote = extractItems(json);
+    state.remoteUpdated = json.updated || '';
+    state.loadedAt = new Date();
+    state.fromCache = false;
+    saveJSON(LS_REMOTE, { items: state.remote, updated: state.remoteUpdated, savedAt: state.loadedAt.toISOString() });
+    setStatus(`最新データを読み込みました（${fmtTime(state.loadedAt)}）`);
+  } catch (e) {
+    const cached = loadJSON(LS_REMOTE, null);
+    if (cached && Array.isArray(cached.items)) {
+      state.remote = cached.items.map(normalize);
+      state.remoteUpdated = cached.updated || '';
+      state.loadedAt = cached.savedAt ? new Date(cached.savedAt) : null;
+      state.fromCache = true;
+      setStatus(`最新データを読み込めなかったため、前回読み込んだデータ（${fmtTime(state.loadedAt)}）を表示しています`, true);
+    } else {
+      setStatus('');
+    }
+    showError('データの読み込みエラー', e);
+  }
+}
+
+function allItems() {
+  const remoteIds = new Set(state.remote.map(i => i.id));
+  const locals = state.local.map(normalize).filter(i => !remoteIds.has(i.id)).map(i => Object.assign(i, { _local: true }));
+  return state.remote.concat(locals);
+}
+function findItem(id) { return allItems().find(i => i.id === id); }
+function saveLocal() { saveJSON(LS_LOCAL, state.local); }
+
+/* ---------- 表示部品 ---------- */
+function formatClass(f) {
+  if (/4k|uhd/i.test(f)) return 'f-uhd';
+  if (/ブルーレイ|blu/i.test(f)) return 'f-bd';
+  if (/dvd/i.test(f)) return 'f-dvd';
+  return '';
+}
+function tagsHTML(it) {
+  let h = '';
+  if (it.format) h += `<span class="tag ${formatClass(it.format)}">${esc(it.format)}</span>`;
+  it.tags.forEach(t => { h += `<span class="tag t">${esc(t)}</span>`; });
+  if (it._local) h += `<span class="tag local">端末</span>`;
+  return h;
+}
+function coverHTML(it, big) {
+  const noimg = `<div class="noimg"><div class="disc"></div>${big ? '写真なし' : esc(it.format || '')}</div>`;
+  if (!it.image) return `<div class="cover">${noimg}</div>`;
+  const src = /^https?:|^data:/.test(it.image) ? it.image : IMAGE_DIR + encodeURIComponent(it.image).replace(/%2F/g, '/');
+  // 画像が見つからない時は「写真なし」表示に切り替える
+  return `<div class="cover" data-fallback="${esc(noimg)}"><img src="${esc(src)}" alt="${esc(it.title)}" loading="lazy"
+    onerror="this.parentNode.innerHTML=this.parentNode.dataset.fallback"></div>`;
+}
+function yearText(y) { return y ? `${y}年` : '制作年不明'; }
+
+/* ---------- 一覧 ---------- */
+function applyFilters(items) {
+  const f = state.filters;
+  const q = norm(f.q);
+  let r = items.filter(it => {
+    if (q && !norm(it.title + ' ' + it.originalTitle).includes(q)) return false;
+    if (f.genre && !it.genres.includes(f.genre)) return false;
+    if (f.format && it.format !== f.format) return false;
+    if (f.tag && !it.tags.includes(f.tag)) return false;
+    if (f.country && it.country !== f.country) return false;
+    if (f.storage && it.storage !== f.storage) return false;
+    if (f.importedOnly && !it.imported) return false;
+    return true;
+  });
+  const collator = new Intl.Collator('ja');
+  if (f.sort === 'title') r = r.slice().sort((a, b) => collator.compare(a.title, b.title));
+  if (f.sort === 'yearDesc') r = r.slice().sort((a, b) => (b.year ?? -1) - (a.year ?? -1));
+  if (f.sort === 'yearAsc') r = r.slice().sort((a, b) => (a.year ?? 99999) - (b.year ?? 99999));
+  return r;
+}
+function activeFilterCount() {
+  const f = state.filters;
+  return ['genre', 'format', 'tag', 'country', 'storage'].filter(k => f[k]).length + (f.importedOnly ? 1 : 0);
+}
+function options(list, selected, allLabel) {
+  return `<option value="">${allLabel}</option>` +
+    list.map(v => `<option value="${esc(v)}"${v === selected ? ' selected' : ''}>${esc(v)}</option>`).join('');
+}
+
+function renderList() {
+  const items = allItems();
+  const f = state.filters;
+  const genres = uniq(PRESET_GENRES.filter(g => items.some(i => i.genres.includes(g))).concat(items.flatMap(i => i.genres)));
+  const tags = uniq(PRESET_TAGS.concat(items.flatMap(i => i.tags)));
+  const countries = uniq(items.map(i => i.country).filter(Boolean)).sort(new Intl.Collator('ja').compare);
+  const formats = uniq(FORMATS.concat(items.map(i => i.format).filter(Boolean)));
+  const storages = uniq(STORAGES.concat(items.map(i => i.storage).filter(Boolean)));
+  const nf = activeFilterCount();
+
+  $('#view').innerHTML = `
+    <div class="toolbar">
+      <input id="q" class="search" type="search" placeholder="タイトルで検索" value="${esc(f.q)}" autocomplete="off">
+      <button id="btn-filter" class="btn-small ${state.showFilters || nf ? '' : 'btn-ghost'}" type="button">絞り込み${nf ? `（${nf}）` : ''}</button>
+    </div>
+    <div id="filters" class="filters" ${state.showFilters ? '' : 'hidden'}>
+      <label>ジャンル<select data-k="genre">${options(genres, f.genre, 'すべて')}</select></label>
+      <label>種別<select data-k="format">${options(formats, f.format, 'すべて')}</select></label>
+      <label>特記タグ<select data-k="tag">${options(tags, f.tag, 'すべて')}</select></label>
+      <label>製作国<select data-k="country">${options(countries, f.country, 'すべて')}</select></label>
+      <label>保管形態<select data-k="storage">${options(storages, f.storage, 'すべて')}</select></label>
+      <label>並び順<select data-k="sort">
+        <option value="order"${f.sort === 'order' ? ' selected' : ''}>登録順</option>
+        <option value="title"${f.sort === 'title' ? ' selected' : ''}>タイトル順</option>
+        <option value="yearDesc"${f.sort === 'yearDesc' ? ' selected' : ''}>制作年（新しい順）</option>
+        <option value="yearAsc"${f.sort === 'yearAsc' ? ' selected' : ''}>制作年（古い順）</option>
+      </select></label>
+      <label class="check"><input type="checkbox" id="importedOnly" ${f.importedOnly ? 'checked' : ''}>輸入盤のみ</label>
+      <button id="btn-clear" class="btn-small btn-ghost" type="button">条件をクリア</button>
+    </div>
+    <div class="count-row"><span id="count"></span></div>
+    <div id="grid" class="grid"></div>`;
+
+  const update = () => {
+    saveJSON(LS_FILTER, state.filters);
+    const list = applyFilters(items);
+    const total = items.length;
+    $('#count').innerHTML = (list.length === total && !norm(f.q) && !activeFilterCount())
+      ? `登録数 <b>${total}</b> 件`
+      : `登録数 <b>${total}</b> 件中 <b>${list.length}</b> 件を表示`;
+    $('#grid').innerHTML = list.length ? list.map(it => `
+      <a class="card" href="#/item/${encodeURIComponent(it.id)}">
+        ${coverHTML(it, false)}
+        <div class="card-body">
+          <div class="card-title">${esc(it.title)}</div>
+          <div class="card-year">${esc(yearText(it.year))}</div>
+          <div class="tags">${tagsHTML(it)}</div>
+        </div>
+      </a>`).join('') : `<div class="empty">該当するタイトルがありません</div>`;
+    const btn = $('#btn-filter'), n = activeFilterCount();
+    btn.textContent = '絞り込み' + (n ? `（${n}）` : '');
+    btn.classList.toggle('btn-ghost', !(state.showFilters || n));
+  };
+
+  $('#q').addEventListener('input', e => { f.q = e.target.value; update(); });
+  $('#btn-filter').addEventListener('click', () => {
+    state.showFilters = !state.showFilters;
+    $('#filters').hidden = !state.showFilters; update();
+  });
+  $('#filters').querySelectorAll('select').forEach(sel =>
+    sel.addEventListener('change', () => { f[sel.dataset.k] = sel.value; update(); }));
+  $('#importedOnly').addEventListener('change', e => { f.importedOnly = e.target.checked; update(); });
+  $('#btn-clear').addEventListener('click', () => {
+    state.filters = defaultFilters(); saveJSON(LS_FILTER, state.filters); renderList();
+  });
+  update();
+}
+
+/* ---------- 詳細 ---------- */
+function renderDetail(id) {
+  const it = findItem(id);
+  if (!it) {
+    $('#view').innerHTML = `<a class="back" href="#/">← 一覧へ</a><div class="empty">このタイトルは見つかりませんでした</div>`;
+    return;
+  }
+  const jp = it.jpSubtitles === true ? 'あり' : it.jpSubtitles === false ? 'なし' : '未記入';
+  const imp = it.imported ? `輸入盤${it.importCountry ? `（${esc(it.importCountry)}）` : ''}` : '国内盤';
+  const rows = [
+    ['制作年', esc(yearText(it.year))],
+    ['製作国', esc(it.country) || '—'],
+    ['ジャンル', it.genres.length ? esc(it.genres.join('／')) : '—'],
+    ['種別', esc(it.format) || '—'],
+    ['特記タグ', it.tags.length ? esc(it.tags.join('／')) : '—'],
+    ['保管形態', esc(it.storage) || '—'],
+    ['輸入盤', imp],
+    ['日本語字幕', jp],
+    ['備考', esc(it.notes) || '—'],
+    ['写真', it.image ? esc(it.image) : 'なし'],
+    ['データ', it._local ? 'この端末で追加（未反映）' : 'GitHub（data.json）'],
+  ];
+  $('#view').innerHTML = `
+    <a class="back" href="#/" id="back">← 一覧へ</a>
+    <div class="detail">
+      <div>${coverHTML(it, true)}</div>
+      <div>
+        <h1>${esc(it.title)}</h1>
+        ${it.originalTitle ? `<div class="orig">${esc(it.originalTitle)}</div>` : ''}
+        <div class="tags">${tagsHTML(it)}</div>
+        ${it.story ? `<div class="story">${esc(it.story)}</div>` : ''}
+        <dl class="props">${rows.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>
+        ${it._local ? `<div class="row-actions">
+          <a class="btn-small btn" href="#/edit/${encodeURIComponent(it.id)}">編集</a>
+          <button id="btn-del" class="btn-small btn btn-danger" type="button">この端末から削除</button></div>` : ''}
+      </div>
+    </div>`;
+  $('#back').addEventListener('click', e => { if (history.length > 1 && lastRoute === 'list') { e.preventDefault(); history.back(); } });
+  const del = $('#btn-del');
+  if (del) del.addEventListener('click', () => {
+    if (!confirm(`「${it.title}」をこの端末から削除しますか？`)) return;
+    state.local = state.local.filter(x => x.id !== it.id); saveLocal();
+    location.hash = '#/';
+  });
+}
+
+/* ---------- 追加・編集（この端末） ---------- */
+function renderForm(id) {
+  const editing = id ? state.local.map(normalize).find(i => i.id === id) : null;
+  const it = editing || normalize({ id: '' }, 0);
+  const otherGenres = it.genres.filter(g => !PRESET_GENRES.includes(g)).join('、');
+  const otherTags = it.tags.filter(t => !PRESET_TAGS.includes(t)).join('、');
+  $('#view').innerHTML = `
+    <a class="back" href="${editing ? '#/item/' + encodeURIComponent(id) : '#/settings'}">← 戻る</a>
+    <div class="section">
+      <h2>${editing ? 'タイトルを編集' : 'タイトルを追加'}（この端末）</h2>
+      <form id="f" class="form">
+        <label>タイトル（日本語）*<input type="text" name="title" required value="${esc(it.title)}"></label>
+        <label>原題<input type="text" name="originalTitle" value="${esc(it.originalTitle)}"></label>
+        <div class="two">
+          <label>制作年<input type="number" name="year" inputmode="numeric" value="${it.year ?? ''}" placeholder="不明なら空欄"></label>
+          <label>製作国<input type="text" name="country" value="${esc(it.country)}"></label>
+        </div>
+        <label>ジャンル（複数可）</label>
+        <div class="inline">${PRESET_GENRES.map(g => `<label><input type="checkbox" name="genre" value="${esc(g)}"${it.genres.includes(g) ? ' checked' : ''}>${esc(g)}</label>`).join('')}</div>
+        <label>その他のジャンル（、区切り）<input type="text" name="genreOther" value="${esc(otherGenres)}"></label>
+        <label>簡単なストーリー<textarea name="story">${esc(it.story)}</textarea></label>
+        <div class="two">
+          <label>種別<select name="format">${FORMATS.map(v => `<option${v === it.format ? ' selected' : ''}>${v}</option>`).join('')}</select></label>
+          <label>保管形態<select name="storage">${STORAGES.map(v => `<option${v === it.storage ? ' selected' : ''}>${v}</option>`).join('')}</select></label>
+        </div>
+        <label>特記タグ</label>
+        <div class="inline">${PRESET_TAGS.map(t => `<label><input type="checkbox" name="tag" value="${t}"${it.tags.includes(t) ? ' checked' : ''}>${t}</label>`).join('')}</div>
+        <label>その他のタグ（、区切り）<input type="text" name="tagOther" value="${esc(otherTags)}"></label>
+        <div class="inline"><label><input type="checkbox" name="imported"${it.imported ? ' checked' : ''}>輸入盤</label></div>
+        <label>輸入盤の国名<input type="text" name="importCountry" value="${esc(it.importCountry)}"></label>
+        <label>日本語字幕<select name="jp">
+          <option value=""${it.jpSubtitles === null ? ' selected' : ''}>未記入</option>
+          <option value="true"${it.jpSubtitles === true ? ' selected' : ''}>あり</option>
+          <option value="false"${it.jpSubtitles === false ? ' selected' : ''}>なし</option></select></label>
+        <label>パッケージ写真（images フォルダ内のファイル名）<input type="text" name="image" value="${esc(it.image)}" placeholder="例: batman.jpg"></label>
+        <label>備考<textarea name="notes">${esc(it.notes)}</textarea></label>
+        <button class="btn-small btn" type="submit">保存</button>
+      </form>
+    </div>`;
+  $('#f').addEventListener('submit', e => {
+    e.preventDefault();
+    const fd = new FormData(e.target);
+    const item = normalize({
+      id: editing ? editing.id : undefined,
+      title: fd.get('title'), originalTitle: fd.get('originalTitle'), year: fd.get('year'),
+      country: fd.get('country'),
+      genres: fd.getAll('genre').concat(splitList(fd.get('genreOther'))),
+      story: fd.get('story'), format: fd.get('format'), storage: fd.get('storage'),
+      tags: fd.getAll('tag').concat(splitList(fd.get('tagOther'))),
+      imported: fd.get('imported') === 'on', importCountry: fd.get('importCountry'),
+      jpSubtitles: fd.get('jp') === '' ? null : fd.get('jp'),
+      image: fd.get('image'), notes: fd.get('notes'),
+    });
+    if (!item.title) { alert('タイトルを入力してください'); return; }
+    item.genres = uniq(item.genres); item.tags = uniq(item.tags);
+    const idx = state.local.findIndex(x => x.id === item.id);
+    if (idx >= 0) state.local[idx] = item; else state.local.push(item);
+    saveLocal();
+    location.hash = '#/item/' + encodeURIComponent(item.id);
+  });
+}
+
+/* ---------- 設定 ---------- */
+function exportPayload(items) {
+  return JSON.stringify({ app: APP_NAME, version: APP_VERSION, updated: today(),
+    items: items.map(({ _local, ...rest }) => rest) }, null, 2);
+}
+function download(name, text) {
+  const blob = new Blob([text], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = name; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 2000);
+}
+
+function renderSettings() {
+  const remoteIds = new Set(state.remote.map(i => i.id));
+  const pending = state.local.filter(i => !remoteIds.has(i.id));
+  const reflected = state.local.length - pending.length;
+  $('#view').innerHTML = `
+    <a class="back" href="#/">← 一覧へ</a>
+    <div class="section">
+      <h2>データの状態</h2>
+      <p>GitHubのデータ：${state.remote.length} 件${state.remoteUpdated ? `（data.json 更新日 ${esc(state.remoteUpdated)}）` : ''}<br>
+      最終読み込み：${state.loadedAt ? fmtTime(state.loadedAt) : '—'}${state.fromCache ? '（前回のデータを表示中）' : ''}<br>
+      この端末で追加：${pending.length} 件${reflected ? `／GitHubに反映済み ${reflected} 件` : ''}</p>
+    </div>
+    <div class="section">
+      <h2>タイトルを追加</h2>
+      <p>この端末だけに保存されます。「更新」を押しても消えません。GitHubに載せるときは下の書き出しを使います。</p>
+      <a class="btn-small btn" href="#/add">＋ タイトルを追加</a>
+      ${pending.length ? `<ul class="small-list">${pending.map(i => `<li><a href="#/item/${encodeURIComponent(i.id)}">${esc(i.title)}</a><span class="tag ${formatClass(i.format)}">${esc(i.format)}</span></li>`).join('')}</ul>` : ''}
+    </div>
+    <div class="section">
+      <h2>データの書き出し（JSON）</h2>
+      <p>「全件」は GitHub のデータとこの端末の追加分を合わせた data.json です。リポジトリの data.json と置き換えると、どの端末でも見られるようになります。</p>
+      <div class="row-actions">
+        <button id="ex-all" class="btn-small btn" type="button">全件を書き出す（data.json）</button>
+        <button id="ex-local" class="btn-small btn btn-ghost" type="button"${pending.length ? '' : ' disabled'}>端末の追加分だけ書き出す</button>
+        <button id="ex-copy" class="btn-small btn btn-ghost" type="button">全件をコピー</button>
+      </div>
+    </div>
+    <div class="section">
+      <h2>データの読み込み（JSON）</h2>
+      <p>書き出したJSONファイルを読み込み、この端末の追加分として取り込みます。同じIDのものは上書きされます。</p>
+      <input id="im-file" type="file" accept="application/json,.json" hidden>
+      <div class="row-actions">
+        <button id="im-btn" class="btn-small btn" type="button">JSONファイルを選んで読み込む</button>
+      </div>
+    </div>
+    <div class="section">
+      <h2>整理</h2>
+      <div class="row-actions">
+        <button id="cl-reflected" class="btn-small btn btn-ghost" type="button"${reflected ? '' : ' disabled'}>GitHubに反映済みの分を端末から消す（${reflected}）</button>
+        <button id="cl-all" class="btn-small btn btn-danger" type="button"${state.local.length ? '' : ' disabled'}>端末の追加分をすべて削除</button>
+      </div>
+    </div>
+    <div class="section">
+      <h2>このアプリについて</h2>
+      <p>${esc(APP_NAME)}　v${APP_VERSION}</p>
+    </div>`;
+
+  $('#ex-all').addEventListener('click', () => download('data.json', exportPayload(allItems())));
+  $('#ex-local').addEventListener('click', () => download(`bd-collection-local-${today()}.json`, exportPayload(pending.map(normalize))));
+  $('#ex-copy').addEventListener('click', async () => {
+    setStatus(await copyText(exportPayload(allItems())) ? 'JSONをコピーしました' : 'コピーできませんでした');
+  });
+  $('#im-btn').addEventListener('click', () => $('#im-file').click());
+  $('#im-file').addEventListener('change', async e => {
+    const file = e.target.files[0];
+    if (!file) return;
+    try {
+      const text = await file.text();
+      let json;
+      try { json = JSON.parse(text); } catch (err) { throw new Error(`「${file.name}」はJSONとして読めません: ${err.message}`); }
+      const items = extractItems(json).map(i => { i.genres = uniq(i.genres); i.tags = uniq(i.tags); return i; });
+      let added = 0, updated = 0;
+      items.forEach(it => {
+        const idx = state.local.findIndex(x => x.id === it.id);
+        if (idx >= 0) { state.local[idx] = it; updated++; } else { state.local.push(it); added++; }
+      });
+      saveLocal();
+      renderSettings();
+      setStatus(`読み込みました：追加 ${added} 件／上書き ${updated} 件（GitHubと同じIDのものはGitHub側を表示）`);
+    } catch (err) {
+      showError('JSONの読み込みエラー', err);
+    } finally { e.target.value = ''; }
+  });
+  $('#cl-reflected').addEventListener('click', () => {
+    state.local = state.local.filter(i => !remoteIds.has(i.id)); saveLocal(); renderSettings();
+    setStatus('反映済みの分を端末から消しました');
+  });
+  $('#cl-all').addEventListener('click', () => {
+    if (!confirm('この端末で追加したタイトルをすべて削除します。よろしいですか？')) return;
+    state.local = []; saveLocal(); renderSettings();
+  });
+}
+
+/* ---------- ルーティング ---------- */
+let lastRoute = '';
+let listScroll = 0;
+function route() {
+  const h = location.hash || '#/';
+  let m;
+  if (lastRoute === 'list') listScroll = window.scrollY;
+  if ((m = h.match(/^#\/item\/(.+)$/))) { renderDetail(decodeURIComponent(m[1])); window.scrollTo(0, 0); lastRoute = 'detail'; }
+  else if ((m = h.match(/^#\/edit\/(.+)$/))) { renderForm(decodeURIComponent(m[1])); window.scrollTo(0, 0); lastRoute = 'form'; }
+  else if (h === '#/add') { renderForm(null); window.scrollTo(0, 0); lastRoute = 'form'; }
+  else if (h === '#/settings') { renderSettings(); window.scrollTo(0, 0); lastRoute = 'settings'; }
+  else { const back = lastRoute === 'detail'; renderList(); if (back) window.scrollTo(0, listScroll); lastRoute = 'list'; }
+}
+function rerenderKeepScroll() {
+  const y = window.scrollY;
+  route();
+  window.scrollTo(0, y);
+}
+
+/* ---------- 起動 ---------- */
+async function reload() {
+  const btn = $('#btn-reload');
+  btn.disabled = true; btn.textContent = '読込中';
+  try {
+    await loadRemote();
+    state.local = loadJSON(LS_LOCAL, state.local); // 端末の追加分は消さない
+    rerenderKeepScroll();
+    if (navigator.serviceWorker && navigator.serviceWorker.getRegistration) {
+      navigator.serviceWorker.getRegistration().then(r => r && r.update()).catch(() => {});
+    }
+  } finally { btn.disabled = false; btn.textContent = '更新'; }
+}
+
+document.addEventListener('DOMContentLoaded', async () => {
+  $('#app-version').textContent = 'v' + APP_VERSION;
+  $('#btn-reload').addEventListener('click', reload);
+  $('#btn-copy-error').addEventListener('click', async () => {
+    const ok = await copyText($('#error-text').value);
+    $('#btn-copy-error').textContent = ok ? 'コピーしました' : '手動で選択してください';
+    if (!ok) { $('#error-text').focus(); $('#error-text').select(); }
+    setTimeout(() => { $('#btn-copy-error').textContent = '全文をコピー'; }, 2000);
+  });
+  $('#btn-close-error').addEventListener('click', () => { errorLog.length = 0; $('#error-box').hidden = true; });
+  window.addEventListener('hashchange', route);
+  // ホーム画面から再度開いた時も最新を読む
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible' && state.loadedAt && Date.now() - state.loadedAt.getTime() > 5 * 60 * 1000) reload();
+  });
+  $('#view').innerHTML = '<div class="empty">読み込み中…</div>';
+  await loadRemote();
+  route();
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+    navigator.serviceWorker.register('sw.js').catch(e => showError('Service Worker の登録に失敗しました', e));
+  }
+});

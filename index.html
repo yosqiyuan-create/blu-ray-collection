@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ブルーレイコレクション</title>
+<meta name="theme-color" content="#0b1220">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="BDコレクション">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css?v=1.0.0">
+</head>
+<body>
+<header class="topbar">
+  <a href="#/" class="brand">
+    <span class="brand-name">ブルーレイコレクション</span>
+    <span class="brand-sub">by Urushihara <span id="app-version">v1.0.0</span></span>
+  </a>
+  <div class="top-actions">
+    <button id="btn-reload" class="btn-small" type="button" title="GitHubから最新データを読み込む">更新</button>
+    <a href="#/settings" class="btn-small btn-ghost" title="設定">設定</a>
+  </div>
+</header>
+<div id="status" class="status" hidden></div>
+<div id="error-box" class="error-box" hidden>
+  <div class="error-head">
+    <strong>エラーが発生しました</strong>
+    <span>
+      <button id="btn-copy-error" class="btn-small" type="button">全文をコピー</button>
+      <button id="btn-close-error" class="btn-small btn-ghost" type="button">閉じる</button>
+    </span>
+  </div>
+  <textarea id="error-text" readonly></textarea>
+</div>
+<main id="view"></main>
+<script src="app.js?v=1.0.0"></script>
+</body>
+</html>
