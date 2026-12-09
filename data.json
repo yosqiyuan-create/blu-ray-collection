@@ -9,7 +9,10 @@
       "originalTitle": "WORLD WAR Z",
       "year": 2013,
       "country": "アメリカ",
-      "genres": ["ゾンビ", "アクション"],
+      "genres": [
+        "ゾンビ",
+        "アクション"
+      ],
       "story": "謎の感染症で人類がゾンビ化する中、元国連職員が感染源を追って世界を巡る",
       "format": "ブルーレイ",
       "tags": [],
@@ -17,7 +20,7 @@
       "imported": false,
       "importCountry": "",
       "jpSubtitles": null,
-      "image": "",
+      "image": "world-war-z.jpg",
       "notes": ""
     },
     {
@@ -26,15 +29,19 @@
       "originalTitle": "BATMAN",
       "year": 1989,
       "country": "アメリカ",
-      "genres": ["アクション"],
+      "genres": [
+        "アクション"
+      ],
       "story": "ゴッサムシティを守るバットマンと、宿敵ジョーカーの対決",
       "format": "4K UHD",
-      "tags": ["HDR"],
+      "tags": [
+        "HDR"
+      ],
       "storage": "買った盤",
       "imported": false,
       "importCountry": "",
       "jpSubtitles": null,
-      "image": "",
+      "image": "batman-1989.jpg",
       "notes": ""
     },
     {
@@ -43,15 +50,19 @@
       "originalTitle": "ENCOUNTER IN THE THIRD DIMENSION",
       "year": 1999,
       "country": "アメリカ",
-      "genres": ["ドキュメンタリー"],
+      "genres": [
+        "ドキュメンタリー"
+      ],
       "story": "3D映像の仕組みと歴史を案内役エルヴァイラが紹介するIMAX体験映画",
       "format": "DVD",
-      "tags": ["3D"],
+      "tags": [
+        "3D"
+      ],
       "storage": "買った盤",
       "imported": true,
       "importCountry": "アメリカ",
       "jpSubtitles": false,
-      "image": "",
+      "image": "encounter-in-the-third-dimension.jpg",
       "notes": "IMAX 3D短編、57分、2D版と3D版の両方を収録、リージョン0"
     },
     {
@@ -60,7 +71,9 @@
       "originalTitle": "LE GRAND BLEU",
       "year": 1988,
       "country": "フランス",
-      "genres": ["ドラマ"],
+      "genres": [
+        "ドラマ"
+      ],
       "story": "フリーダイビングに魅せられた2人のダイバーの友情と競争を描く",
       "format": "DVD",
       "tags": [],
@@ -68,7 +81,7 @@
       "imported": false,
       "importCountry": "",
       "jpSubtitles": null,
-      "image": "",
+      "image": "le-grand-bleu-ultimate.jpg",
       "notes": "初回生産限定、アルミケース、2枚組、特典ディスクに120分バージョン『グレート・ブルー』収録"
     },
     {
@@ -77,7 +90,9 @@
       "originalTitle": "",
       "year": null,
       "country": "オーストラリア",
-      "genres": ["ドキュメンタリー"],
+      "genres": [
+        "ドキュメンタリー"
+      ],
       "story": "水族館のクラゲたちが漂う姿を映したヒーリング映像",
       "format": "DVD",
       "tags": [],
@@ -85,7 +100,7 @@
       "imported": true,
       "importCountry": "オーストラリア",
       "jpSubtitles": null,
-      "image": "",
+      "image": "sea-jellies.jpg",
       "notes": "メルボルン水族館のクラゲ映像、NTSC＆PAL両対応"
     }
   ]
