@@ -1,4 +1,4 @@
-# ブルーレイコレクション by Urushihara v1.1.0
+# ブルーレイコレクション by Urushihara v1.1.1
 
 持っているブルーレイ・DVDを管理するPWAです。
 

@@ -1,8 +1,8 @@
-/* ブルーレイコレクション by Urushihara v1.1.0 */
+/* ブルーレイコレクション by Urushihara v1.1.1 */
 'use strict';
 
 const APP_NAME = 'ブルーレイコレクション by Urushihara';
-const APP_VERSION = '1.1.0';
+const APP_VERSION = '1.1.1';
 const DATA_URL = 'data.json';
 const IMAGE_DIR = 'images/';
 const FORMATS = ['4K UHD', 'ブルーレイ', 'DVD'];
@@ -349,8 +349,6 @@ function renderDetail(id) {
     ['輸入盤', imp],
     ['日本語字幕', jp],
     ['備考', esc(it.notes) || '—'],
-    ['写真', it.image ? esc(it.image) : 'なし'],
-    ['データ', it._local ? 'この端末で追加（未反映）' : 'GitHub（data.json）'],
   ];
   $('#view').innerHTML = `
     <a class="back" href="#/" id="back">← 一覧へ</a>
