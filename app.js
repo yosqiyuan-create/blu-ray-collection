@@ -1,14 +1,12 @@
-/* ブルーレイコレクション by Urushihara v1.0.0 */
+/* ブルーレイコレクション by Urushihara v1.1.0 */
 'use strict';
 
 const APP_NAME = 'ブルーレイコレクション by Urushihara';
-const APP_VERSION = '1.0.0';
+const APP_VERSION = '1.1.0';
 const DATA_URL = 'data.json';
 const IMAGE_DIR = 'images/';
 const FORMATS = ['4K UHD', 'ブルーレイ', 'DVD'];
 const STORAGES = ['買った盤', '焼いた盤', 'ISOファイル'];
-const PRESET_GENRES = ['SF', 'ホラー', 'ゾンビ', 'アクション', 'ドラマ', '海外ドラマ', 'ドキュメンタリー'];
-const PRESET_TAGS = ['HDR', '3D'];
 const LS_LOCAL = 'bdc.localItems';
 const LS_REMOTE = 'bdc.remoteCache';
 const LS_FILTER = 'bdc.filters';
@@ -235,6 +233,20 @@ function activeFilterCount() {
   const f = state.filters;
   return ['genre', 'format', 'tag', 'country', 'storage'].filter(k => f[k]).length + (f.importedOnly ? 1 : 0);
 }
+// データから選択肢を自動生成：件数の多い順、同数なら五十音順
+function countValues(items, pick) {
+  const counts = new Map();
+  items.forEach(it => uniq([].concat(pick(it) || []).filter(Boolean)).forEach(v => counts.set(v, (counts.get(v) || 0) + 1)));
+  const collator = new Intl.Collator('ja');
+  return [...counts].map(([value, count]) => ({ value, count }))
+    .sort((a, b) => b.count - a.count || collator.compare(a.value, b.value));
+}
+function chipsHTML(key, label, list, selected) {
+  if (!list.length) return '';
+  return `<div class="chip-group"><div class="chip-label">${label}</div><div class="chips">` +
+    list.map(o => `<button type="button" class="chip${o.value === selected ? ' on' : ''}" data-k="${key}" data-v="${esc(o.value)}">${esc(o.value)} <span class="n">(${o.count})</span></button>`).join('') +
+    `</div></div>`;
+}
 function options(list, selected, allLabel) {
   return `<option value="">${allLabel}</option>` +
     list.map(v => `<option value="${esc(v)}"${v === selected ? ' selected' : ''}>${esc(v)}</option>`).join('');
@@ -243,11 +255,15 @@ function options(list, selected, allLabel) {
 function renderList() {
   const items = allItems();
   const f = state.filters;
-  const genres = uniq(PRESET_GENRES.filter(g => items.some(i => i.genres.includes(g))).concat(items.flatMap(i => i.genres)));
-  const tags = uniq(PRESET_TAGS.concat(items.flatMap(i => i.tags)));
-  const countries = uniq(items.map(i => i.country).filter(Boolean)).sort(new Intl.Collator('ja').compare);
+  const genres = countValues(items, i => i.genres);
+  const countries = countValues(items, i => i.country);
+  const tags = countValues(items, i => i.tags);
+  // データから消えた選択肢が残っていたら解除する
+  [['genre', genres], ['country', countries], ['tag', tags]].forEach(([k, list]) => {
+    if (f[k] && !list.some(o => o.value === f[k])) f[k] = '';
+  });
   const formats = uniq(FORMATS.concat(items.map(i => i.format).filter(Boolean)));
-  const storages = uniq(STORAGES.concat(items.map(i => i.storage).filter(Boolean)));
+  const storages = STORAGES;
   const nf = activeFilterCount();
 
   $('#view').innerHTML = `
@@ -256,10 +272,10 @@ function renderList() {
       <button id="btn-filter" class="btn-small ${state.showFilters || nf ? '' : 'btn-ghost'}" type="button">絞り込み${nf ? `（${nf}）` : ''}</button>
     </div>
     <div id="filters" class="filters" ${state.showFilters ? '' : 'hidden'}>
-      <label>ジャンル<select data-k="genre">${options(genres, f.genre, 'すべて')}</select></label>
+      ${chipsHTML('genre', 'ジャンル', genres, f.genre)}
+      ${chipsHTML('country', '製作国', countries, f.country)}
+      ${chipsHTML('tag', '特記タグ', tags, f.tag)}
       <label>種別<select data-k="format">${options(formats, f.format, 'すべて')}</select></label>
-      <label>特記タグ<select data-k="tag">${options(tags, f.tag, 'すべて')}</select></label>
-      <label>製作国<select data-k="country">${options(countries, f.country, 'すべて')}</select></label>
       <label>保管形態<select data-k="storage">${options(storages, f.storage, 'すべて')}</select></label>
       <label>並び順<select data-k="sort">
         <option value="order"${f.sort === 'order' ? ' selected' : ''}>登録順</option>
@@ -301,6 +317,12 @@ function renderList() {
   });
   $('#filters').querySelectorAll('select').forEach(sel =>
     sel.addEventListener('change', () => { f[sel.dataset.k] = sel.value; update(); }));
+  $('#filters').querySelectorAll('.chip').forEach(chip => chip.addEventListener('click', () => {
+    const k = chip.dataset.k, v = chip.dataset.v;
+    f[k] = f[k] === v ? '' : v; // もう一度押すと解除
+    $('#filters').querySelectorAll(`.chip[data-k="${k}"]`).forEach(c => c.classList.toggle('on', c.dataset.v === f[k]));
+    update();
+  }));
   $('#importedOnly').addEventListener('change', e => { f.importedOnly = e.target.checked; update(); });
   $('#btn-clear').addEventListener('click', () => {
     state.filters = defaultFilters(); saveJSON(LS_FILTER, state.filters); renderList();
@@ -358,8 +380,11 @@ function renderDetail(id) {
 function renderForm(id) {
   const editing = id ? state.local.map(normalize).find(i => i.id === id) : null;
   const it = editing || normalize({ id: '' }, 0);
-  const otherGenres = it.genres.filter(g => !PRESET_GENRES.includes(g)).join('、');
-  const otherTags = it.tags.filter(t => !PRESET_TAGS.includes(t)).join('、');
+  const all = allItems();
+  const knownGenres = countValues(all, i => i.genres).map(o => o.value);
+  const knownTags = countValues(all, i => i.tags).map(o => o.value);
+  const otherGenres = it.genres.filter(g => !knownGenres.includes(g)).join('、');
+  const otherTags = it.tags.filter(t => !knownTags.includes(t)).join('、');
   $('#view').innerHTML = `
     <a class="back" href="${editing ? '#/item/' + encodeURIComponent(id) : '#/settings'}">← 戻る</a>
     <div class="section">
@@ -372,16 +397,16 @@ function renderForm(id) {
           <label>製作国<input type="text" name="country" value="${esc(it.country)}"></label>
         </div>
         <label>ジャンル（複数可）</label>
-        <div class="inline">${PRESET_GENRES.map(g => `<label><input type="checkbox" name="genre" value="${esc(g)}"${it.genres.includes(g) ? ' checked' : ''}>${esc(g)}</label>`).join('')}</div>
-        <label>その他のジャンル（、区切り）<input type="text" name="genreOther" value="${esc(otherGenres)}"></label>
+        <div class="inline">${knownGenres.map(g => `<label><input type="checkbox" name="genre" value="${esc(g)}"${it.genres.includes(g) ? ' checked' : ''}>${esc(g)}</label>`).join('')}</div>
+        <label>新しいジャンル（、区切り）<input type="text" name="genreOther" value="${esc(otherGenres)}"></label>
         <label>簡単なストーリー<textarea name="story">${esc(it.story)}</textarea></label>
         <div class="two">
           <label>種別<select name="format">${FORMATS.map(v => `<option${v === it.format ? ' selected' : ''}>${v}</option>`).join('')}</select></label>
           <label>保管形態<select name="storage">${STORAGES.map(v => `<option${v === it.storage ? ' selected' : ''}>${v}</option>`).join('')}</select></label>
         </div>
         <label>特記タグ</label>
-        <div class="inline">${PRESET_TAGS.map(t => `<label><input type="checkbox" name="tag" value="${t}"${it.tags.includes(t) ? ' checked' : ''}>${t}</label>`).join('')}</div>
-        <label>その他のタグ（、区切り）<input type="text" name="tagOther" value="${esc(otherTags)}"></label>
+        <div class="inline">${knownTags.map(t => `<label><input type="checkbox" name="tag" value="${esc(t)}"${it.tags.includes(t) ? ' checked' : ''}>${esc(t)}</label>`).join('')}</div>
+        <label>新しいタグ（、区切り・例 HDR、3D）<input type="text" name="tagOther" value="${esc(otherTags)}"></label>
         <div class="inline"><label><input type="checkbox" name="imported"${it.imported ? ' checked' : ''}>輸入盤</label></div>
         <label>輸入盤の国名<input type="text" name="importCountry" value="${esc(it.importCountry)}"></label>
         <label>日本語字幕<select name="jp">
