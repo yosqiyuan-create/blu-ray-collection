@@ -302,6 +302,196 @@
       "jpSubtitles": null,
       "image": "m-flo-tour-2005.jpg",
       "notes": "2005年11月2日 日本武道館公演"
+    },
+    {
+      "id": "inagawa-kaidan-night-2018",
+      "title": "稲川淳二の怪談ナイト LIVE MYSTERY NIGHT TOUR 2018",
+      "originalTitle": "MYSTERY NIGHT TOUR 2018",
+      "year": 2018,
+      "country": "日本",
+      "genres": [
+        "ホラー"
+      ],
+      "story": "2018年ツアーの藤沢公演を収録した怪談トークライブ。「ヤクザの来る家」「追憶」「魔の踏切」「赤い目」の4話を稲川淳二が語る。",
+      "format": "DVD",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "inagawa-kaidan-night-2018.jpg",
+      "notes": "会場：藤沢市民会館。本編101分。DVD発売は2019年6月7日（MYSTERY NIGHT TOUR RECORDS、MNTV-18）。中古購入 ¥3,480（税込）"
+    },
+    {
+      "id": "inagawa-kaidan-night-2021",
+      "title": "稲川淳二の怪談ナイト LIVE MYSTERY NIGHT TOUR 2021",
+      "originalTitle": "MYSTERY NIGHT TOUR 2021",
+      "year": 2021,
+      "country": "日本",
+      "genres": [
+        "ホラー"
+      ],
+      "story": "2021年ツアーの茅ヶ崎公演を収録した怪談トークライブ。戦後まもない頃の「兄貴の引越し」をはじめ全5話を収録。",
+      "format": "DVD",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": false,
+      "image": "inagawa-kaidan-night-2021.jpg",
+      "notes": "会場：茅ヶ崎市民文化会館 大ホール。本編108分。DVD発売は2022年6月15日（MYSTERY NIGHT TOUR RECORDS、MNTV-21）。字幕なし"
+    },
+    {
+      "id": "inagawa-kairyo-yawa-hizou-kaien",
+      "title": "稲川淳二の怪霊夜話 秘蔵怪演編",
+      "originalTitle": "",
+      "year": 2007,
+      "country": "日本",
+      "genres": [
+        "ホラー"
+      ],
+      "story": "稲川淳二の怪談語りシリーズ「怪霊夜話」の一編。「冷てぇ〜よ〜」「深夜のエレベーター」など怪談10話と特典映像を収録。",
+      "format": "DVD",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "inagawa-kairyo-yawa-hizou-kaien.jpg",
+      "notes": "発売元：リバプール（LPDD-5006）。2007年8月1日発売、収録約66分。2008年に同絵柄で再発（LPDD-9006）あり"
+    },
+    {
+      "id": "inagawa-kairyo-yawa-hizou-juon",
+      "title": "稲川淳二の怪霊夜話 秘蔵呪怨編",
+      "originalTitle": "",
+      "year": 2007,
+      "country": "日本",
+      "genres": [
+        "ホラー"
+      ],
+      "story": "稲川淳二の怪談語りシリーズ「怪霊夜話」の一編。「犬鳴きトンネルの怪」「女郎の宿」など怪談10話と特典映像を収録。",
+      "format": "DVD",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "inagawa-kairyo-yawa-hizou-juon.jpg",
+      "notes": "発売元：リバプール（LPDD-5005）。2007年6月1日発売、収録約65分。2008年に同絵柄で再発（LPDD-9005）あり"
+    },
+    {
+      "id": "inagawa-kaidan-night-2017",
+      "title": "稲川淳二の怪談ナイト LIVE MYSTERY NIGHT TOUR 2017",
+      "originalTitle": "MYSTERY NIGHT TOUR 2017",
+      "year": 2017,
+      "country": "日本",
+      "genres": [
+        "ホラー"
+      ],
+      "story": "怪談ナイト25周年・古希の年の大阪公演を収録したライブ盤。「世間話」「橋の幽霊」「血を吐くお面」など全5話を、稲川淳二が一人で語り切る。",
+      "format": "DVD",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "inagawa-kaidan-night-2017.jpg",
+      "notes": "森ノ宮ピロティホール公演収録。本編約116分。DVDは2018年6月8日発売（品番MNTV-17、発売元MYSTERY NIGHT TOUR RECORDS／販売アドニス・スクウェア）。「怪談古希」は、1947年生まれの稲川淳二が2017年に70歳の古希を迎えたことと、怪談ナイト四半世紀（25年）連続公演を重ねた記念表記。"
+    },
+    {
+      "id": "inagawa-kaidan-night-2015",
+      "title": "稲川淳二の怪談ナイト LIVE MYSTERY NIGHT TOUR 2015",
+      "originalTitle": "MYSTERY NIGHT TOUR 2015",
+      "year": 2015,
+      "country": "日本",
+      "genres": [
+        "ホラー"
+      ],
+      "story": "板橋区立文化会館大ホール公演を完全収録したライブ盤。南京錠で閉ざされた二階の話「上がれない二階」を含む全5話を収める。",
+      "format": "DVD",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "inagawa-kaidan-night-2015.jpg",
+      "notes": "板橋区立文化会館 大ホール公演収録。本編約90分。DVDは2016年6月3日発売（品番MNTV-15、発売元MYSTERY NIGHT TOUR RECORDS／販売アドニス・スクウェア）。"
+    },
+    {
+      "id": "inagawa-kaidan-night-2014",
+      "title": "稲川淳二の怪談ナイト LIVE MYSTERY NIGHT TOUR 2014",
+      "originalTitle": "MYSTERY NIGHT TOUR 2014",
+      "year": 2014,
+      "country": "日本",
+      "genres": [
+        "ホラー"
+      ],
+      "story": "東京メルパルクホール公演を完全収録したライブ盤。代表作「生き人形」のサイドストーリーを含む全5話を収める。",
+      "format": "DVD",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "inagawa-kaidan-night-2014.jpg",
+      "notes": "東京メルパルクホール（メルパルクホール東京）公演収録。本編約120分。DVDは2015年6月5日発売（品番MNTV-14、発売元MYSTERY NIGHT TOUR RECORDS）。"
+    },
+    {
+      "id": "okinawa-4-ishigaki",
+      "title": "OKINAWA 4 〜石垣島〜",
+      "originalTitle": "Healing Islands OKINAWA4 〜石垣島〜",
+      "year": 2012,
+      "country": "日本",
+      "genres": [
+        "ドキュメンタリー"
+      ],
+      "story": "川平湾や平久保崎など石垣島の絶景を、波の音と三線の音色とともに巡るヒーリングBGV。エメラルドブルーの海と島の風景をフルハイビジョンで収録。",
+      "format": "ブルーレイ",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "okinawa-4-ishigaki.jpg",
+      "notes": "ビコム Full HD Relaxesシリーズ、品番VB-5508、2012年12月7日発売。本編75分＋映像特典10分、DTS-HD Master Audio 5.1ch。No.11の石垣島（SHARATA）とは別の盤。"
+    },
+    {
+      "id": "the-living-sea",
+      "title": "海 〜生命を育てるナチュラル・ビューティー〜",
+      "originalTitle": "THE LIVING SEA",
+      "year": 1995,
+      "country": "アメリカ",
+      "genres": [
+        "ドキュメンタリー"
+      ],
+      "story": "パラオやハワイ、紅海など世界の海を巡り、海洋生物と海とともに生きる人々を描くIMAXドキュメンタリー。ナレーションはメリル・ストリープ、音楽はスティング。",
+      "format": "DVD",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "the-living-sea.jpg",
+      "notes": "IMAX作品、1995年アカデミー賞短編ドキュメンタリー賞ノミネート。日本盤DVD（アイ・ヴィ・シー、IMAX-1002、2006年7月21日発売、1枚組）本編約40分、英語音声・日本語字幕あり（日本語吹替の記載なし）、メイキング映像特典。"
+    },
+    {
+      "id": "the-abyss-premium",
+      "title": "アビス 完全版 プレミアム・エディション",
+      "originalTitle": "THE ABYSS PREMIUM EDITION",
+      "year": 1989,
+      "country": "アメリカ",
+      "genres": [
+        "SF"
+      ],
+      "story": "座礁した原子力潜水艦の救助に向かった海底油田基地のクルーが、深海で未知の生命体と遭遇する。ジェームズ・キャメロン監督の深海SF大作。",
+      "format": "DVD",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "the-abyss-premium.jpg",
+      "notes": "完全版（171分）＋特典ディスク（約69分）の2枚組、THXマスタリング、初回生産限定・特別価格¥4,700（税抜）。日本語・英語字幕、英語5.1ch／日本語吹替音声あり。品番FXBA-1988、2001年6月18日発売。"
     }
   ]
 }
