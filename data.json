@@ -690,6 +690,25 @@
       "jpSubtitles": null,
       "image": "umizaru-limit-of-love.jpg",
       "notes": "日本盤、スタンダード・エディション。"
+    },
+    {
+      "id": "umizaru-standard-edition",
+      "title": "海猿 ウミザル スタンダード・エディション",
+      "originalTitle": "海猿 ウミザル",
+      "year": 2004,
+      "country": "日本",
+      "genres": [
+        "アクション"
+      ],
+      "story": "海上保安庁の潜水士を目指す若き海上保安官たちが、50日間の過酷な訓練に挑む。伊藤英明主演、海猿シリーズ劇場版第1作。",
+      "format": "DVD",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "umizaru-standard-edition.jpg",
+      "notes": "日本盤、スタンダード・エディション、本編＋特典ディスクの2枚組（PCBG-50678、2005年発売）。海猿 LIMIT OF LOVE（No.35）とは別の劇場版第1作。"
     }
   ]
 }
