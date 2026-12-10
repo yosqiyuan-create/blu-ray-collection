@@ -913,6 +913,206 @@
       "jpSubtitles": true,
       "image": "yellow-submarine.jpg",
       "notes": "日本盤と推定（TOXW-4002、2012年発売、デジパック仕様、89分）・要確認。日本語字幕あり（日本盤前提）。"
+    },
+    {
+      "id": "the-lake-house",
+      "title": "イルマーレ",
+      "originalTitle": "THE LAKE HOUSE",
+      "year": 2006,
+      "country": "アメリカ",
+      "genres": [
+        "恋愛"
+      ],
+      "story": "湖畔の家を介して2年の時を隔てた男女が手紙で惹かれ合うラブストーリー",
+      "format": "ブルーレイ",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "the-lake-house.jpg",
+      "notes": "日本盤（CWBA-82964、2010年発売）、未開封、¥2,619表示、日本語字幕・吹替あり。キアヌ・リーブス／サンドラ・ブロック"
+    },
+    {
+      "id": "apollo-13-4k",
+      "title": "アポロ13",
+      "originalTitle": "APOLLO 13",
+      "year": 1995,
+      "country": "アメリカ",
+      "genres": [
+        "ドラマ"
+      ],
+      "story": "事故を起こした月飛行船アポロ13号の乗組員と地上管制の生還への闘い",
+      "format": "4K UHD",
+      "tags": [
+        "HDR"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "apollo-13-4k.jpg",
+      "notes": "日本盤、4K ULTRA HD＋ブルーレイ2枚組（GNXF-2306、2017年発売）、HDR、日本語字幕・吹替あり。ロン・ハワード監督"
+    },
+    {
+      "id": "umizaru-the-last-message",
+      "title": "海猿 THE LAST MESSAGE スタンダード・エディション",
+      "originalTitle": "",
+      "year": 2010,
+      "country": "日本",
+      "genres": [
+        "アクション"
+      ],
+      "story": "巨大石油プラントの火災事故に挑む海上保安庁特殊救難隊の救助劇",
+      "format": "ブルーレイ",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "umizaru-the-last-message.jpg",
+      "notes": "日本盤（PCXC-50031、2011年発売）、日本語音声字幕あり。No.35「海猿 LIMIT OF LOVE」No.36「海猿 ウミザル」とは別の劇場版第3作"
+    },
+    {
+      "id": "alien-40th-anniversary-4k",
+      "title": "エイリアン 製作40周年記念版",
+      "originalTitle": "ALIEN",
+      "year": 1979,
+      "country": "アメリカ",
+      "genres": [
+        "SF"
+      ],
+      "story": "宇宙貨物船ノストロモ号に潜入した凶暴な生命体と乗組員の死闘",
+      "format": "4K UHD",
+      "tags": [
+        "HDR"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "alien-40th-anniversary-4k.jpg",
+      "notes": "日本盤、4K ULTRA HD＋ブルーレイ2枚組（FXHA-1090、2019年発売）、HDR、劇場公開版／ディレクターズカット版収録、日本語字幕・吹替あり"
+    },
+    {
+      "id": "akira-4k-remaster-set",
+      "title": "AKIRA 4Kリマスターセット 特装限定版",
+      "originalTitle": "AKIRA",
+      "year": 1988,
+      "country": "日本",
+      "genres": [
+        "アニメ"
+      ],
+      "story": "近未来ネオ東京を舞台に、超能力に目覚めた鉄雄と金田の対決を描く",
+      "format": "4K UHD",
+      "tags": [
+        "HDR"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "akira-4k-remaster-set.jpg",
+      "notes": "日本盤、特装限定版（BCQA-0009、2020年発売）、4K ULTRA HD＋本編ブルーレイ＋特典ブルーレイ3枚組、HDR、日本語字幕あり、¥9,800（税抜）表示"
+    },
+    {
+      "id": "irma-la-douce",
+      "title": "あなただけ今晩は",
+      "originalTitle": "IRMA LA DOUCE",
+      "year": 1963,
+      "country": "アメリカ",
+      "genres": [
+        "コメディ"
+      ],
+      "story": "パリの娼婦イルマに恋した警官が、彼女を独占しようと奮闘する喜劇",
+      "format": "DVD",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "irma-la-douce.jpg",
+      "notes": "日本盤、ビリー・ワイルダー監督、ジャック・レモン／シャーリー・マクレーン。白地ジャケット版、版・品番は要確認"
+    },
+    {
+      "id": "inamura-jane",
+      "title": "稲村ジェーン",
+      "originalTitle": "INAMURA JANE",
+      "year": 1990,
+      "country": "日本",
+      "genres": [
+        "ドラマ"
+      ],
+      "story": "湘南・稲村ヶ崎を舞台に、伝説の大波を待つ若者たちの青春を描く",
+      "format": "ブルーレイ",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": false,
+      "image": "inamura-jane.jpg",
+      "notes": "日本盤通常版（ASBD-1251、2021年発売）、本編ブルーレイ＋特典DVD2枚組、字幕なし。桑田佳祐監督"
+    },
+    {
+      "id": "all-you-need-is-kill-4k",
+      "title": "オール・ユー・ニード・イズ・キル",
+      "originalTitle": "ALL YOU NEED IS KILL",
+      "year": 2014,
+      "country": "アメリカ",
+      "genres": [
+        "SF"
+      ],
+      "story": "戦死するたびに同じ日を繰り返す兵士が、ループの中で敵への対抗策を掴んでいく",
+      "format": "4K UHD",
+      "tags": [
+        "HDR"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "all-you-need-is-kill-4k.jpg",
+      "notes": "日本盤、4K ULTRA HD＋ブルーレイ2枚組（2022年発売）、HDR、日本語字幕・吹替あり、¥6,980表示。No.26の3D版とは別版（4K UHD版）"
+    },
+    {
+      "id": "the-exorcist-4k",
+      "title": "エクソシスト ディレクターズカット版＆オリジナル劇場版",
+      "originalTitle": "THE EXORCIST",
+      "year": 1973,
+      "country": "アメリカ",
+      "genres": [
+        "ホラー"
+      ],
+      "story": "悪魔に憑かれた少女と、悪魔祓いに挑む神父たちの壮絶な闘い",
+      "format": "4K UHD",
+      "tags": [
+        "HDR"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "the-exorcist-4k.jpg",
+      "notes": "日本盤、4K ULTRA HD＋ブルーレイ4枚組、初回限定生産（2023年発売）、HDR、日本語字幕・吹替あり、¥10,780表示"
+    },
+    {
+      "id": "okusama-wa-okatai-final-scandal",
+      "title": "奥様はお固いのがお好き ファイナル・スキャンダル",
+      "originalTitle": "FINAL SCANDAL: MADAM LIKES IT HARD",
+      "year": 1983,
+      "country": "日本",
+      "genres": [
+        "ドラマ"
+      ],
+      "story": "下宿と質屋を営む女主人を巡る、日活ロマンポルノの艶笑ドラマ",
+      "format": "DVD",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": false,
+      "image": "okusama-wa-okatai-final-scandal.jpg",
+      "notes": "日本盤DVD（HPBN-272、2021年発売）、字幕なし。小沼勝監督、五月みどり／岡本かおり／朝吹ケイト出演、日活ロマンポルノ"
     }
   ]
 }
