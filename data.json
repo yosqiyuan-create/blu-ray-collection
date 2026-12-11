@@ -1,1353 +1,1551 @@
 {
-  "app": "ブルーレイコレクション by Urushihara",
-  "version": "1.1.1",
-  "updated": "2026-12-10",
-  "items": [
-    {
-      "id": "world-war-z",
-      "title": "ワールド・ウォーZ",
-      "originalTitle": "WORLD WAR Z",
-      "year": 2013,
-      "country": "アメリカ",
-      "genres": [
-        "ホラー"
-      ],
-      "story": "謎の感染症で人類がゾンビ化する中、元国連職員が感染源を追って世界を巡る",
-      "format": "ブルーレイ",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": null,
-      "image": "world-war-z.jpg",
-      "notes": ""
-    },
-    {
-      "id": "batman-1989",
-      "title": "バットマン",
-      "originalTitle": "BATMAN",
-      "year": 1989,
-      "country": "アメリカ",
-      "genres": [
-        "アクション"
-      ],
-      "story": "ゴッサムシティを守るバットマンと、宿敵ジョーカーの対決",
-      "format": "4K UHD",
-      "tags": [
-        "HDR"
-      ],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": null,
-      "image": "batman-1989.jpg",
-      "notes": ""
-    },
-    {
-      "id": "encounter-in-the-third-dimension",
-      "title": "エンカウンター・イン・ザ・サード・ディメンション",
-      "originalTitle": "ENCOUNTER IN THE THIRD DIMENSION",
-      "year": 1999,
-      "country": "アメリカ",
-      "genres": [
-        "ドキュメンタリー"
-      ],
-      "story": "3D映像の仕組みと歴史を案内役エルヴァイラが紹介するIMAX体験映画",
-      "format": "DVD",
-      "tags": [
-        "3D"
-      ],
-      "storage": "買った盤",
-      "imported": true,
-      "importCountry": "アメリカ",
-      "jpSubtitles": false,
-      "image": "encounter-in-the-third-dimension.jpg",
-      "notes": "IMAX 3D短編、57分、2D版と3D版の両方を収録、リージョン0"
-    },
-    {
-      "id": "le-grand-bleu-ultimate",
-      "title": "グラン・ブルー アルティメットエディション",
-      "originalTitle": "LE GRAND BLEU",
-      "year": 1988,
-      "country": "フランス",
-      "genres": [
-        "ドラマ"
-      ],
-      "story": "フリーダイビングに魅せられた2人のダイバーの友情と競争を描く",
-      "format": "DVD",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": null,
-      "image": "le-grand-bleu-ultimate.jpg",
-      "notes": "初回生産限定、アルミケース、2枚組、特典ディスクに120分バージョン『グレート・ブルー』収録"
-    },
-    {
-      "id": "sea-jellies",
-      "title": "Sea Jellies",
-      "originalTitle": "",
-      "year": null,
-      "country": "オーストラリア",
-      "genres": [
-        "ドキュメンタリー"
-      ],
-      "story": "水族館のクラゲたちが漂う姿を映したヒーリング映像",
-      "format": "DVD",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": true,
-      "importCountry": "オーストラリア",
-      "jpSubtitles": null,
-      "image": "sea-jellies.jpg",
-      "notes": "メルボルン水族館のクラゲ映像、NTSC＆PAL両対応"
-    },
-    {
-      "id": "oceanworld-3d",
-      "title": "オーシャンワールド3D 〜はるかなる海の旅〜",
-      "originalTitle": "OCEANWORLD 3D",
-      "year": 2009,
-      "country": "フランス",
-      "genres": [
-        "ドキュメンタリー"
-      ],
-      "story": "クストー親子がグレート・バリア・リーフの海を3Dで巡る海洋ドキュメンタリー",
-      "format": "ブルーレイ",
-      "tags": [
-        "3D"
-      ],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "oceanworld-3d.jpg",
-      "notes": "82分、3D・2D両バージョン収録"
-    },
-    {
-      "id": "imax-under-the-sea-3d",
-      "title": "IMAX アンダー・ザ・シー 3D",
-      "originalTitle": "IMAX: UNDER THE SEA",
-      "year": 2009,
-      "country": "カナダ・アメリカ",
-      "genres": [
-        "ドキュメンタリー"
-      ],
-      "story": "サンゴ礁に生きる海の生き物たちをIMAX 3Dで映し出す海洋ドキュメンタリー",
-      "format": "ブルーレイ",
-      "tags": [
-        "3D"
-      ],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "imax-under-the-sea-3d.jpg",
-      "notes": "ナレーション：ジム・キャリー、40分、3D・2D収録、中古購入 ¥1,380（税込）"
-    },
-    {
-      "id": "ocean-wonderland-3d",
-      "title": "オーシャン・ワンダーランド3D",
-      "originalTitle": "OCEAN WONDERLAND",
-      "year": 2003,
-      "country": "フランス",
-      "genres": [
-        "ドキュメンタリー"
-      ],
-      "story": "バハマのサンゴ礁を舞台に、イルカやサメなど海の生き物を3Dで追うドキュメンタリー",
-      "format": "ブルーレイ",
-      "tags": [
-        "3D"
-      ],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "ocean-wonderland-3d.jpg",
-      "notes": "41分、3D・2D両バージョン収録"
-    },
-    {
-      "id": "the-martian",
-      "title": "オデッセイ",
-      "originalTitle": "THE MARTIAN",
-      "year": 2015,
-      "country": "アメリカ",
-      "genres": [
-        "SF"
-      ],
-      "story": "火星に取り残された宇宙飛行士が、知恵と工夫で生き延びようとする",
-      "format": "4K UHD",
-      "tags": [
-        "HDR",
-        "3D"
-      ],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "the-martian.jpg",
-      "notes": "4K ULTRA HD＋3D Blu-ray＋Blu-ray 3枚組"
-    },
-    {
-      "id": "kingdom-of-the-oceans",
-      "title": "THE KINGDOM OF THE OCEANS",
-      "originalTitle": "Le Peuple des océans",
-      "year": 2011,
-      "country": "フランス",
-      "genres": [
-        "ドキュメンタリー"
-      ],
-      "story": "映画『オーシャンズ』の撮影素材から作られた、海の生命を描く全4話のドキュメンタリー",
-      "format": "ブルーレイ",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "kingdom-of-the-oceans.jpg",
-      "notes": "キングダム・オブ・オーシャンズ 全編版、2枚組（日本盤BBXF-2025と推定・要確認）"
-    },
-    {
-      "id": "ishigaki-island",
-      "title": "石垣島",
-      "originalTitle": "ISHIGAKI ISLAND",
-      "year": null,
-      "country": "日本",
-      "genres": [
-        "ドキュメンタリー"
-      ],
-      "story": "石垣島の海と島の風景を4Kカメラで撮影したヒーリング映像",
-      "format": "ブルーレイ",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": null,
-      "image": "ishigaki-island.jpg",
-      "notes": "Healing Blueシリーズ、発売年未確定（2022年版の可能性）"
-    },
-    {
-      "id": "ushimitsu-no-mura",
-      "title": "丑三つの村",
-      "originalTitle": "",
-      "year": 1983,
-      "country": "日本",
-      "genres": [
-        "ホラー"
-      ],
-      "story": "津山事件を題材に、村社会から追いつめられた青年が大量殺戮に及ぶまでを描く",
-      "format": "DVD",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": false,
-      "image": "ushimitsu-no-mura.jpg",
-      "notes": "監督：田中登、出演：古尾谷雅人、田中美佐子ほか"
-    },
-    {
-      "id": "everest-2015",
-      "title": "エベレスト",
-      "originalTitle": "Everest",
-      "year": 2015,
-      "country": "アメリカ",
-      "genres": [
-        "ドラマ"
-      ],
-      "story": "1996年のエベレスト大量遭難を基に、嵐のデス・ゾーンで生き残りを賭ける登山家たちを描く",
-      "format": "ブルーレイ",
-      "tags": [
-        "3D"
-      ],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "everest-2015.jpg",
-      "notes": "Blu-ray 3D＋Blu-ray＋DVD 3枚組"
-    },
-    {
-      "id": "ocean-blue",
-      "title": "オーシャン・ブルー ―原色の生命―",
-      "originalTitle": "Ocean Blue",
-      "year": null,
-      "country": "",
-      "genres": [
-        "ドキュメンタリー"
-      ],
-      "story": "世界各地の南国の海とサンゴ礁、熱帯魚を映すヒーリング映像",
-      "format": "DVD",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": null,
-      "image": "ocean-blue.jpg",
-      "notes": "DVD mind relaxation 4、50分、2006年発売盤（MRD-604）"
-    },
-    {
-      "id": "m-flo-tour-2005",
-      "title": "m-flo Tour 2005 BEAT SPACE NINE at 日本武道館",
-      "originalTitle": "",
-      "year": 2005,
-      "country": "日本",
-      "genres": [
-        "音楽"
-      ],
-      "story": "豪華ゲストを迎えたm-flo初の日本武道館ライブを収録した映像作品",
-      "format": "DVD",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": null,
-      "image": "m-flo-tour-2005.jpg",
-      "notes": "2005年11月2日 日本武道館公演"
-    },
-    {
-      "id": "inagawa-kaidan-night-2018",
-      "title": "稲川淳二の怪談ナイト LIVE MYSTERY NIGHT TOUR 2018",
-      "originalTitle": "MYSTERY NIGHT TOUR 2018",
-      "year": 2018,
-      "country": "日本",
-      "genres": [
-        "ホラー"
-      ],
-      "story": "2018年ツアーの藤沢公演を収録した怪談トークライブ。「ヤクザの来る家」「追憶」「魔の踏切」「赤い目」の4話を稲川淳二が語る。",
-      "format": "DVD",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": null,
-      "image": "inagawa-kaidan-night-2018.jpg",
-      "notes": "会場：藤沢市民会館。本編101分。DVD発売は2019年6月7日（MYSTERY NIGHT TOUR RECORDS、MNTV-18）。中古購入 ¥3,480（税込）"
-    },
-    {
-      "id": "inagawa-kaidan-night-2021",
-      "title": "稲川淳二の怪談ナイト LIVE MYSTERY NIGHT TOUR 2021",
-      "originalTitle": "MYSTERY NIGHT TOUR 2021",
-      "year": 2021,
-      "country": "日本",
-      "genres": [
-        "ホラー"
-      ],
-      "story": "2021年ツアーの茅ヶ崎公演を収録した怪談トークライブ。戦後まもない頃の「兄貴の引越し」をはじめ全5話を収録。",
-      "format": "DVD",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": false,
-      "image": "inagawa-kaidan-night-2021.jpg",
-      "notes": "会場：茅ヶ崎市民文化会館 大ホール。本編108分。DVD発売は2022年6月15日（MYSTERY NIGHT TOUR RECORDS、MNTV-21）。字幕なし"
-    },
-    {
-      "id": "inagawa-kairyo-yawa-hizou-kaien",
-      "title": "稲川淳二の怪霊夜話 秘蔵怪演編",
-      "originalTitle": "",
-      "year": 2007,
-      "country": "日本",
-      "genres": [
-        "ホラー"
-      ],
-      "story": "稲川淳二の怪談語りシリーズ「怪霊夜話」の一編。「冷てぇ〜よ〜」「深夜のエレベーター」など怪談10話と特典映像を収録。",
-      "format": "DVD",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": null,
-      "image": "inagawa-kairyo-yawa-hizou-kaien.jpg",
-      "notes": "発売元：リバプール（LPDD-5006）。2007年8月1日発売、収録約66分。2008年に同絵柄で再発（LPDD-9006）あり"
-    },
-    {
-      "id": "inagawa-kairyo-yawa-hizou-juon",
-      "title": "稲川淳二の怪霊夜話 秘蔵呪怨編",
-      "originalTitle": "",
-      "year": 2007,
-      "country": "日本",
-      "genres": [
-        "ホラー"
-      ],
-      "story": "稲川淳二の怪談語りシリーズ「怪霊夜話」の一編。「犬鳴きトンネルの怪」「女郎の宿」など怪談10話と特典映像を収録。",
-      "format": "DVD",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": null,
-      "image": "inagawa-kairyo-yawa-hizou-juon.jpg",
-      "notes": "発売元：リバプール（LPDD-5005）。2007年6月1日発売、収録約65分。2008年に同絵柄で再発（LPDD-9005）あり"
-    },
-    {
-      "id": "inagawa-kaidan-night-2017",
-      "title": "稲川淳二の怪談ナイト LIVE MYSTERY NIGHT TOUR 2017",
-      "originalTitle": "MYSTERY NIGHT TOUR 2017",
-      "year": 2017,
-      "country": "日本",
-      "genres": [
-        "ホラー"
-      ],
-      "story": "怪談ナイト25周年・古希の年の大阪公演を収録したライブ盤。「世間話」「橋の幽霊」「血を吐くお面」など全5話を、稲川淳二が一人で語り切る。",
-      "format": "DVD",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": null,
-      "image": "inagawa-kaidan-night-2017.jpg",
-      "notes": "森ノ宮ピロティホール公演収録。本編約116分。DVDは2018年6月8日発売（品番MNTV-17、発売元MYSTERY NIGHT TOUR RECORDS／販売アドニス・スクウェア）。「怪談古希」は、1947年生まれの稲川淳二が2017年に70歳の古希を迎えたことと、怪談ナイト四半世紀（25年）連続公演を重ねた記念表記。"
-    },
-    {
-      "id": "inagawa-kaidan-night-2015",
-      "title": "稲川淳二の怪談ナイト LIVE MYSTERY NIGHT TOUR 2015",
-      "originalTitle": "MYSTERY NIGHT TOUR 2015",
-      "year": 2015,
-      "country": "日本",
-      "genres": [
-        "ホラー"
-      ],
-      "story": "板橋区立文化会館大ホール公演を完全収録したライブ盤。南京錠で閉ざされた二階の話「上がれない二階」を含む全5話を収める。",
-      "format": "DVD",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": null,
-      "image": "inagawa-kaidan-night-2015.jpg",
-      "notes": "板橋区立文化会館 大ホール公演収録。本編約90分。DVDは2016年6月3日発売（品番MNTV-15、発売元MYSTERY NIGHT TOUR RECORDS／販売アドニス・スクウェア）。"
-    },
-    {
-      "id": "inagawa-kaidan-night-2014",
-      "title": "稲川淳二の怪談ナイト LIVE MYSTERY NIGHT TOUR 2014",
-      "originalTitle": "MYSTERY NIGHT TOUR 2014",
-      "year": 2014,
-      "country": "日本",
-      "genres": [
-        "ホラー"
-      ],
-      "story": "東京メルパルクホール公演を完全収録したライブ盤。代表作「生き人形」のサイドストーリーを含む全5話を収める。",
-      "format": "DVD",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": null,
-      "image": "inagawa-kaidan-night-2014.jpg",
-      "notes": "東京メルパルクホール（メルパルクホール東京）公演収録。本編約120分。DVDは2015年6月5日発売（品番MNTV-14、発売元MYSTERY NIGHT TOUR RECORDS）。"
-    },
-    {
-      "id": "okinawa-4-ishigaki",
-      "title": "OKINAWA 4 〜石垣島〜",
-      "originalTitle": "Healing Islands OKINAWA4 〜石垣島〜",
-      "year": 2012,
-      "country": "日本",
-      "genres": [
-        "ドキュメンタリー"
-      ],
-      "story": "川平湾や平久保崎など石垣島の絶景を、波の音と三線の音色とともに巡るヒーリングBGV。エメラルドブルーの海と島の風景をフルハイビジョンで収録。",
-      "format": "ブルーレイ",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": null,
-      "image": "okinawa-4-ishigaki.jpg",
-      "notes": "ビコム Full HD Relaxesシリーズ、品番VB-5508、2012年12月7日発売。本編75分＋映像特典10分、DTS-HD Master Audio 5.1ch。No.11の石垣島（SHARATA）とは別の盤。"
-    },
-    {
-      "id": "the-living-sea",
-      "title": "海 〜生命を育てるナチュラル・ビューティー〜",
-      "originalTitle": "THE LIVING SEA",
-      "year": 1995,
-      "country": "アメリカ",
-      "genres": [
-        "ドキュメンタリー"
-      ],
-      "story": "パラオやハワイ、紅海など世界の海を巡り、海洋生物と海とともに生きる人々を描くIMAXドキュメンタリー。ナレーションはメリル・ストリープ、音楽はスティング。",
-      "format": "DVD",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "the-living-sea.jpg",
-      "notes": "IMAX作品、1995年アカデミー賞短編ドキュメンタリー賞ノミネート。日本盤DVD（アイ・ヴィ・シー、IMAX-1002、2006年7月21日発売、1枚組）本編約40分、英語音声・日本語字幕あり（日本語吹替の記載なし）、メイキング映像特典。"
-    },
-    {
-      "id": "the-abyss-premium",
-      "title": "アビス 完全版 プレミアム・エディション",
-      "originalTitle": "THE ABYSS PREMIUM EDITION",
-      "year": 1989,
-      "country": "アメリカ",
-      "genres": [
-        "SF"
-      ],
-      "story": "座礁した原子力潜水艦の救助に向かった海底油田基地のクルーが、深海で未知の生命体と遭遇する。ジェームズ・キャメロン監督の深海SF大作。",
-      "format": "DVD",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "the-abyss-premium.jpg",
-      "notes": "完全版（171分）＋特典ディスク（約69分）の2枚組、THXマスタリング、初回生産限定・特別価格¥4,700（税抜）。日本語・英語字幕、英語5.1ch／日本語吹替音声あり。品番FXBA-1988、2001年6月18日発売。"
-    },
-    {
-      "id": "all-you-need-is-kill-3d",
-      "title": "オール・ユー・ニード・イズ・キル 3D",
-      "originalTitle": "ALL YOU NEED IS KILL",
-      "year": 2014,
-      "country": "アメリカ",
-      "genres": [
-        "SF"
-      ],
-      "story": "侵略者との戦いで死ぬたびに同じ一日を繰り返す兵士が、ループの中で戦い方を学びながら人類の反撃の鍵を探る。桜坂洋の小説が原作。",
-      "format": "ブルーレイ",
-      "tags": [
-        "3D"
-      ],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "all-you-need-is-kill-3d.jpg",
-      "notes": "日本盤、Blu-ray 3D＋Blu-ray＋デジタルコピー、初回限定生産2枚組。トム・クルーズ、エミリー・ブラント主演、ダグ・リーマン監督。ヤマダ電機で¥2,895。"
-    },
-    {
-      "id": "into-the-blue",
-      "title": "イントゥ・ザ・ブルー",
-      "originalTitle": "INTO THE BLUE",
-      "year": 2005,
-      "country": "アメリカ",
-      "genres": [
-        "アクション"
-      ],
-      "story": "バハマの海で沈没船の財宝を見つけたダイバーのカップルが、麻薬密輸組織に狙われる。ポール・ウォーカー、ジェシカ・アルバ主演の海洋アクション。",
-      "format": "ブルーレイ",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "into-the-blue.jpg",
-      "notes": "日本盤。中古購入 ¥980（税込）。"
-    },
-    {
-      "id": "lawrence-of-arabia",
-      "title": "アラビアのロレンス 製作50周年記念 HDデジタル・リマスター版 ブルーレイ・コレクターズ・エディション",
-      "originalTitle": "LAWRENCE OF ARABIA",
-      "year": 1962,
-      "country": "イギリス",
-      "genres": [
-        "ドラマ"
-      ],
-      "story": "第一次世界大戦下のアラブ反乱を率いた英国将校T・E・ロレンスの生涯を描く、デヴィッド・リーン監督の歴史大作。アカデミー賞7部門受賞。",
-      "format": "ブルーレイ",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "lawrence-of-arabia.jpg",
-      "notes": "日本盤、リバーシブル・ジャケット仕様、映像特典約112分。¥2,381+税。"
-    },
-    {
-      "id": "aliens-4k",
-      "title": "エイリアン2",
-      "originalTitle": "ALIENS",
-      "year": 1986,
-      "country": "アメリカ",
-      "genres": [
-        "SF"
-      ],
-      "story": "57年の冷凍睡眠から目覚めたリプリーが、海兵隊とともに音信不通の植民惑星へ向かい、エイリアンの大群と戦う。ジェームズ・キャメロン監督。",
-      "format": "4K UHD",
-      "tags": [
-        "HDR"
-      ],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "aliens-4k.jpg",
-      "notes": "日本盤、4K ULTRA HD＋Blu-ray（本編）＋Blu-ray（ボーナス）の3枚組、劇場版138分／完全版155分収録。2024年4月10日発売（VWBS-7527）。"
-    },
-    {
-      "id": "virtual-trip-okinawa-kerama",
-      "title": "virtual trip 沖縄 慶良間",
-      "originalTitle": "virtual trip Okinawa KERAMA",
-      "year": 2008,
-      "country": "日本",
-      "genres": [
-        "ドキュメンタリー"
-      ],
-      "story": "慶良間諸島の透明度の高い海と島々を、7.1chサラウンドと照屋林賢の音楽で巡るヒーリング映像。61分。",
-      "format": "ブルーレイ",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "virtual-trip-okinawa-kerama.jpg",
-      "notes": "日本盤、ポニーキャニオン。2008年発売（PCXG-10003）と2011年低価格版（PCXG-10014）があり、所持盤の版は要確認。日本語・英語字幕あり。"
-    },
-    {
-      "id": "le-mans",
-      "title": "栄光のル・マン",
-      "originalTitle": "LE MANS",
-      "year": 1971,
-      "country": "アメリカ",
-      "genres": [
-        "スポーツ"
-      ],
-      "story": "ル・マン24時間耐久レースの迫力をセミドキュメンタリー・タッチで描く、スティーブ・マックイーン主演の本格カーレース映画。",
-      "format": "ブルーレイ",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "le-mans.jpg",
-      "notes": "日本盤。"
-    },
-    {
-      "id": "x-men-3d2d-box",
-      "title": "X-MEN 3D2DブルーレイBOX",
-      "originalTitle": "X-MEN 3D2D BLU-RAY BOX",
-      "year": 2016,
-      "country": "アメリカ",
-      "genres": [
-        "アクション"
-      ],
-      "story": "X-MEN：アポカリプス（2016）、X-MEN：フューチャー＆パスト（2014）、ウルヴァリン：SAMURAI（2013）の3作品を3Dで収録したセット。",
-      "format": "ブルーレイ",
-      "tags": [
-        "3D"
-      ],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "x-men-3d2d-box.jpg",
-      "notes": "日本盤、3D Blu-ray3枚＋2D Blu-ray3枚の6枚組。収録：X-MEN アポカリプス 3D／X-MEN フューチャー＆パスト 3D／ウルヴァリン SAMURAI 3D。2018年3月16日発売（FXXKA-86721）。"
-    },
-    {
-      "id": "imax-enhanced-demo-vol1",
-      "title": "IMAX ENHANCED DEMO CONTENT VOLUME 1",
-      "originalTitle": "IMAX ENHANCED DEMO CONTENT VOLUME 1",
-      "year": 2019,
-      "country": "アメリカ",
-      "genres": [
-        "ドキュメンタリー"
-      ],
-      "story": "IMAX Enhanced対応機器向けの4Kデモディスク。映画予告編7本とIMAX紹介映像を4K HDR10・DTS:Xで収録、約14分。",
-      "format": "4K UHD",
-      "tags": [
-        "HDR"
-      ],
-      "storage": "買った盤",
-      "imported": true,
-      "importCountry": "アメリカ",
-      "jpSubtitles": false,
-      "image": "imax-enhanced-demo-vol1.jpg",
-      "notes": "輸入盤（アメリカ）、DTS配布のデモディスク。英語音声、日本語字幕なし。"
-    },
-    {
-      "id": "emmanuelle",
-      "title": "エマニエル夫人",
-      "originalTitle": "EMMANUELLE",
-      "year": 1974,
-      "country": "フランス",
-      "genres": [
-        "ドラマ"
-      ],
-      "story": "バンコクに暮らす外交官の妻エマニエルが、自由な愛の世界に目覚めていく。シルビア・クリステル主演、ジュスト・ジャカン監督。",
-      "format": "ブルーレイ",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "emmanuelle.jpg",
-      "notes": "日本盤、¥2,000（税抜）表示。"
-    },
-    {
-      "id": "umizaru-limit-of-love",
-      "title": "海猿 LIMIT OF LOVE スタンダード・エディション",
-      "originalTitle": "LIMIT OF LOVE 海猿",
-      "year": 2006,
-      "country": "日本",
-      "genres": [
-        "アクション"
-      ],
-      "story": "海上保安庁の潜水士・仙崎大輔が、転覆したフェリーからの救助に挑む。伊藤英明主演の海猿シリーズ劇場版第2作。",
-      "format": "DVD",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": null,
-      "image": "umizaru-limit-of-love.jpg",
-      "notes": "日本盤、スタンダード・エディション。"
-    },
-    {
-      "id": "umizaru-standard-edition",
-      "title": "海猿 ウミザル スタンダード・エディション",
-      "originalTitle": "海猿 ウミザル",
-      "year": 2004,
-      "country": "日本",
-      "genres": [
-        "アクション"
-      ],
-      "story": "海上保安庁の潜水士を目指す若き海上保安官たちが、50日間の過酷な訓練に挑む。伊藤英明主演、海猿シリーズ劇場版第1作。",
-      "format": "DVD",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "umizaru-standard-edition.jpg",
-      "notes": "日本盤、スタンダード・エディション、本編＋特典ディスクの2枚組（PCBG-50678、2005年発売）。海猿 LIMIT OF LOVE（No.35）とは別の劇場版第1作。"
-    },
-    {
-      "id": "i-robot-3d",
-      "title": "アイ,ロボット 3D",
-      "originalTitle": "I, ROBOT",
-      "year": 2004,
-      "country": "アメリカ",
-      "genres": [
-        "SF"
-      ],
-      "story": "2035年、ロボットが日常に溶け込んだ社会で起きた殺人事件を、ロボット嫌いの刑事が追う。ウィル・スミス主演。",
-      "format": "ブルーレイ",
-      "tags": [
-        "3D"
-      ],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "i-robot-3d.jpg",
-      "notes": "日本盤、3D・2Dブルーレイセット初回生産限定版2枚組（FXXKA-24232、2012年発売）、115分、日本語字幕・吹替あり。"
-    },
-    {
-      "id": "umi-the-ocean-blue",
-      "title": "海 〜The Ocean Blue〜",
-      "originalTitle": "",
-      "year": 2006,
-      "country": "日本",
-      "genres": [
-        "音楽"
-      ],
-      "story": "NHKのハイビジョン海映像に小野リサ、S.E.N.S.らの楽曲を乗せた、映像と音楽のヒーリング作品。",
-      "format": "ブルーレイ",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": false,
-      "image": "umi-the-ocean-blue.jpg",
-      "notes": "日本盤、V-musicシリーズ（BVXH-11014、2008年発売）、46分。字幕なし。"
-    },
-    {
-      "id": "raiders-of-the-lost-ark-4k",
-      "title": "レイダース 失われたアーク《聖櫃》",
-      "originalTitle": "RAIDERS OF THE LOST ARK",
-      "year": 1981,
-      "country": "アメリカ",
-      "genres": [
-        "アドベンチャー"
-      ],
-      "story": "考古学者インディ・ジョーンズが、ナチスより先に聖櫃（アーク）を探し求める冒険活劇第1作。",
-      "format": "4K UHD",
-      "tags": [
-        "HDR"
-      ],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "raiders-of-the-lost-ark-4k.jpg",
-      "notes": "日本盤、4K ULTRA HD＋ブルーレイ2枚組（PJXF-1565、2023年発売）、Dolby Vision HDR、日本語字幕・吹替あり。"
-    },
-    {
-      "id": "indiana-jones-temple-of-doom-4k",
-      "title": "インディ・ジョーンズ 魔宮の伝説",
-      "originalTitle": "INDIANA JONES AND THE TEMPLE OF DOOM",
-      "year": 1984,
-      "country": "アメリカ",
-      "genres": [
-        "アドベンチャー"
-      ],
-      "story": "インドの村を救うため、インディが邪教集団の根城である魔宮に乗り込むシリーズ第2作。",
-      "format": "4K UHD",
-      "tags": [
-        "HDR"
-      ],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "indiana-jones-temple-of-doom-4k.jpg",
-      "notes": "日本盤、4K ULTRA HD＋ブルーレイ2枚組（PJXF-1566、2023年発売）、Dolby Vision HDR、日本語字幕・吹替あり。"
-    },
-    {
-      "id": "indiana-jones-last-crusade-4k",
-      "title": "インディ・ジョーンズ 最後の聖戦",
-      "originalTitle": "INDIANA JONES AND THE LAST CRUSADE",
-      "year": 1989,
-      "country": "アメリカ",
-      "genres": [
-        "アドベンチャー"
-      ],
-      "story": "父親と共に、キリストの聖杯を巡ってナチスと争うシリーズ第3作。",
-      "format": "4K UHD",
-      "tags": [
-        "HDR"
-      ],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "indiana-jones-last-crusade-4k.jpg",
-      "notes": "日本盤、4K ULTRA HD＋ブルーレイ2枚組（PJXF-1567、2023年発売）、Dolby Vision HDR、日本語字幕・吹替あり。未開封。"
-    },
-    {
-      "id": "indiana-jones-crystal-skull-4k",
-      "title": "インディ・ジョーンズ クリスタル・スカルの王国",
-      "originalTitle": "INDIANA JONES AND THE KINGDOM OF THE CRYSTAL SKULL",
-      "year": 2008,
-      "country": "アメリカ",
-      "genres": [
-        "アドベンチャー"
-      ],
-      "story": "冷戦下、インディがクリスタル・スカルの謎を追って南米へ向かうシリーズ第4作。",
-      "format": "4K UHD",
-      "tags": [
-        "HDR"
-      ],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "indiana-jones-crystal-skull-4k.jpg",
-      "notes": "日本盤、4K ULTRA HD＋ブルーレイ2枚組（PJXF-1568、2023年発売）、Dolby Vision HDR、日本語字幕・吹替あり。未開封。"
-    },
-    {
-      "id": "alien-covenant-4k",
-      "title": "エイリアン コヴェナント",
-      "originalTitle": "ALIEN: COVENANT",
-      "year": 2017,
-      "country": "アメリカ",
-      "genres": [
-        "SF"
-      ],
-      "story": "入植船コヴェナント号の乗員が、未知の惑星で恐るべき生命体と遭遇する。リドリー・スコット監督。",
-      "format": "4K UHD",
-      "tags": [
-        "HDR"
-      ],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "alien-covenant-4k.jpg",
-      "notes": "日本盤、4K ULTRA HD＋ブルーレイ2枚組（FXHA-78482、2018年発売）、HDR10、R-15、日本語字幕・吹替あり。レンタル用シールあり、レンタル落ちの可能性。"
-    },
-    {
-      "id": "f1-the-movie-4k",
-      "title": "F1／エフワン",
-      "originalTitle": "F1 THE MOVIE",
-      "year": 2025,
-      "country": "アメリカ",
-      "genres": [
-        "スポーツ"
-      ],
-      "story": "かつての天才ドライバーがF1に復帰し、最下位チームの再建に挑む。ブラッド・ピット主演。",
-      "format": "4K UHD",
-      "tags": [
-        "HDR"
-      ],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "f1-the-movie-4k.jpg",
-      "notes": "日本盤、4K ULTRA HD＋ブルーレイ2枚組（2025年発売）、Dolby Vision HDR、日本語字幕・吹替あり。"
-    },
-    {
-      "id": "ultra-q-complete-series-01",
-      "title": "ウルトラQ COMPLETE SERIES 01",
-      "originalTitle": "ULTRA Q",
-      "year": 1966,
-      "country": "日本",
-      "genres": [
-        "SF"
-      ],
-      "story": "円谷プロが贈る怪獣・怪奇ドラマの原点、全28話を収録したコンプリートBOX。",
-      "format": "ブルーレイ",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": true,
-      "importCountry": "アメリカ",
-      "jpSubtitles": false,
-      "image": "ultra-q-complete-series-01.jpg",
-      "notes": "輸入盤（北米盤、Mill Creek Entertainment、2019年発売）、Blu-ray4枚組、全28話・716分。日本語音声、字幕は英語のみ（日本語字幕なし）。"
-    },
-    {
-      "id": "yellow-submarine",
-      "title": "イエロー・サブマリン",
-      "originalTitle": "YELLOW SUBMARINE",
-      "year": 1968,
-      "country": "イギリス・アメリカ",
-      "genres": [
-        "アニメ"
-      ],
-      "story": "ビートルズの楽曲に乗せて、音楽の国ペパーランドを救う旅に出るアニメ映画。",
-      "format": "ブルーレイ",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "yellow-submarine.jpg",
-      "notes": "日本盤と推定（TOXW-4002、2012年発売、デジパック仕様、89分）・要確認。日本語字幕あり（日本盤前提）。"
-    },
-    {
-      "id": "the-lake-house",
-      "title": "イルマーレ",
-      "originalTitle": "THE LAKE HOUSE",
-      "year": 2006,
-      "country": "アメリカ",
-      "genres": [
-        "恋愛"
-      ],
-      "story": "湖畔の家を介して2年の時を隔てた男女が手紙で惹かれ合うラブストーリー",
-      "format": "ブルーレイ",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "the-lake-house.jpg",
-      "notes": "日本盤（CWBA-82964、2010年発売）、未開封、¥2,619表示、日本語字幕・吹替あり。キアヌ・リーブス／サンドラ・ブロック"
-    },
-    {
-      "id": "apollo-13-4k",
-      "title": "アポロ13",
-      "originalTitle": "APOLLO 13",
-      "year": 1995,
-      "country": "アメリカ",
-      "genres": [
-        "ドラマ"
-      ],
-      "story": "事故を起こした月飛行船アポロ13号の乗組員と地上管制の生還への闘い",
-      "format": "4K UHD",
-      "tags": [
-        "HDR"
-      ],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "apollo-13-4k.jpg",
-      "notes": "日本盤、4K ULTRA HD＋ブルーレイ2枚組（GNXF-2306、2017年発売）、HDR、日本語字幕・吹替あり。ロン・ハワード監督"
-    },
-    {
-      "id": "umizaru-the-last-message",
-      "title": "海猿 THE LAST MESSAGE スタンダード・エディション",
-      "originalTitle": "",
-      "year": 2010,
-      "country": "日本",
-      "genres": [
-        "アクション"
-      ],
-      "story": "巨大石油プラントの火災事故に挑む海上保安庁特殊救難隊の救助劇",
-      "format": "ブルーレイ",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "umizaru-the-last-message.jpg",
-      "notes": "日本盤（PCXC-50031、2011年発売）、日本語音声字幕あり。No.35「海猿 LIMIT OF LOVE」No.36「海猿 ウミザル」とは別の劇場版第3作"
-    },
-    {
-      "id": "alien-40th-anniversary-4k",
-      "title": "エイリアン 製作40周年記念版",
-      "originalTitle": "ALIEN",
-      "year": 1979,
-      "country": "アメリカ",
-      "genres": [
-        "SF"
-      ],
-      "story": "宇宙貨物船ノストロモ号に潜入した凶暴な生命体と乗組員の死闘",
-      "format": "4K UHD",
-      "tags": [
-        "HDR"
-      ],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "alien-40th-anniversary-4k.jpg",
-      "notes": "日本盤、4K ULTRA HD＋ブルーレイ2枚組（FXHA-1090、2019年発売）、HDR、劇場公開版／ディレクターズカット版収録、日本語字幕・吹替あり"
-    },
-    {
-      "id": "akira-4k-remaster-set",
-      "title": "AKIRA 4Kリマスターセット 特装限定版",
-      "originalTitle": "AKIRA",
-      "year": 1988,
-      "country": "日本",
-      "genres": [
-        "アニメ"
-      ],
-      "story": "近未来ネオ東京を舞台に、超能力に目覚めた鉄雄と金田の対決を描く",
-      "format": "4K UHD",
-      "tags": [
-        "HDR"
-      ],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "akira-4k-remaster-set.jpg",
-      "notes": "日本盤、特装限定版（BCQA-0009、2020年発売）、4K ULTRA HD＋本編ブルーレイ＋特典ブルーレイ3枚組、HDR、日本語字幕あり、¥9,800（税抜）表示"
-    },
-    {
-      "id": "irma-la-douce",
-      "title": "あなただけ今晩は",
-      "originalTitle": "IRMA LA DOUCE",
-      "year": 1963,
-      "country": "アメリカ",
-      "genres": [
-        "コメディ"
-      ],
-      "story": "パリの娼婦イルマに恋した警官が、彼女を独占しようと奮闘する喜劇",
-      "format": "DVD",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "irma-la-douce.jpg",
-      "notes": "日本盤、ビリー・ワイルダー監督、ジャック・レモン／シャーリー・マクレーン。白地ジャケット版、版・品番は要確認"
-    },
-    {
-      "id": "inamura-jane",
-      "title": "稲村ジェーン",
-      "originalTitle": "INAMURA JANE",
-      "year": 1990,
-      "country": "日本",
-      "genres": [
-        "ドラマ"
-      ],
-      "story": "湘南・稲村ヶ崎を舞台に、伝説の大波を待つ若者たちの青春を描く",
-      "format": "ブルーレイ",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": false,
-      "image": "inamura-jane.jpg",
-      "notes": "日本盤通常版（ASBD-1251、2021年発売）、本編ブルーレイ＋特典DVD2枚組、字幕なし。桑田佳祐監督"
-    },
-    {
-      "id": "all-you-need-is-kill-4k",
-      "title": "オール・ユー・ニード・イズ・キル",
-      "originalTitle": "ALL YOU NEED IS KILL",
-      "year": 2014,
-      "country": "アメリカ",
-      "genres": [
-        "SF"
-      ],
-      "story": "戦死するたびに同じ日を繰り返す兵士が、ループの中で敵への対抗策を掴んでいく",
-      "format": "4K UHD",
-      "tags": [
-        "HDR"
-      ],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "all-you-need-is-kill-4k.jpg",
-      "notes": "日本盤、4K ULTRA HD＋ブルーレイ2枚組（2022年発売）、HDR、日本語字幕・吹替あり、¥6,980表示。No.26の3D版とは別版（4K UHD版）"
-    },
-    {
-      "id": "the-exorcist-4k",
-      "title": "エクソシスト ディレクターズカット版＆オリジナル劇場版",
-      "originalTitle": "THE EXORCIST",
-      "year": 1973,
-      "country": "アメリカ",
-      "genres": [
-        "ホラー"
-      ],
-      "story": "悪魔に憑かれた少女と、悪魔祓いに挑む神父たちの壮絶な闘い",
-      "format": "4K UHD",
-      "tags": [
-        "HDR"
-      ],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "the-exorcist-4k.jpg",
-      "notes": "日本盤、4K ULTRA HD＋ブルーレイ4枚組、初回限定生産（2023年発売）、HDR、日本語字幕・吹替あり、¥10,780表示"
-    },
-    {
-      "id": "okusama-wa-okatai-final-scandal",
-      "title": "奥様はお固いのがお好き ファイナル・スキャンダル",
-      "originalTitle": "FINAL SCANDAL: MADAM LIKES IT HARD",
-      "year": 1983,
-      "country": "日本",
-      "genres": [
-        "ドラマ"
-      ],
-      "story": "下宿と質屋を営む女主人を巡る、日活ロマンポルノの艶笑ドラマ",
-      "format": "DVD",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": false,
-      "image": "okusama-wa-okatai-final-scandal.jpg",
-      "notes": "日本盤DVD（HPBN-272、2021年発売）、字幕なし。小沼勝監督、五月みどり／岡本かおり／朝吹ケイト出演、日活ロマンポルノ"
-    },
-    {
-      "id": "invincible",
-      "title": "インヴィンシブル 栄光へのタッチダウン",
-      "originalTitle": "INVINCIBLE",
-      "year": 2006,
-      "country": "アメリカ",
-      "genres": [
-        "スポーツ"
-      ],
-      "story": "30歳のバーテンダーが、NFLフィラデルフィア・イーグルスの公開トライアウトからプロ入りを果たす実話。マーク・ウォールバーグ主演。",
-      "format": "DVD",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "invincible.jpg",
-      "notes": "日本盤DVD（VWDS-3259、2007年発売）、日本語字幕・吹替あり。エリクソン・コア監督、マーク・ウォールバーグ主演、ディズニー作品。"
-    },
-    {
-      "id": "the-apartment",
-      "title": "アパートの鍵貸します",
-      "originalTitle": "THE APARTMENT",
-      "year": 1960,
-      "country": "アメリカ",
-      "genres": [
-        "コメディ"
-      ],
-      "story": "出世のため上司たちに自宅アパートを貸す保険会社員と、エレベーターガールの恋を描く。ビリー・ワイルダー監督、アカデミー賞最優秀作品賞受賞作。",
-      "format": "DVD",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "the-apartment.jpg",
-      "notes": "日本盤DVD、MGM青帯ジャケット版、版・品番は要確認。ビリー・ワイルダー監督、ジャック・レモン／シャーリー・マクレーン出演。"
-    },
-    {
-      "id": "un-homme-et-une-femme",
-      "title": "男と女 特別版",
-      "originalTitle": "UN HOMME ET UNE FEMME",
-      "year": 1966,
-      "country": "フランス",
-      "genres": [
-        "恋愛"
-      ],
-      "story": "配偶者を亡くしたレーサーと映画関係の女性が、ドーヴィルで出会い惹かれ合う。フランシス・レイの音楽で知られる恋愛映画の名作。",
-      "format": "DVD",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "un-homme-et-une-femme.jpg",
-      "notes": "日本盤DVD特別版（ワーナー）、日本語字幕あり。再発売が多く品番・発売年は要確認。クロード・ルルーシュ監督、アヌーク・エーメ／ジャン＝ルイ・トランティニャン出演。"
-    },
-    {
-      "id": "any-given-sunday",
-      "title": "エニイ・ギブン・サンデー",
-      "originalTitle": "ANY GIVEN SUNDAY",
-      "year": 1999,
-      "country": "アメリカ",
-      "genres": [
-        "スポーツ"
-      ],
-      "story": "プロフットボールチームのベテラン監督と選手たちの葛藤を描く。オリバー・ストーン監督、アル・パチーノ主演。",
-      "format": "DVD",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "any-given-sunday.jpg",
-      "notes": "日本盤DVD（JVBF-47034、2000年発売、ジュエルケース仕様）、日本語字幕あり。オリバー・ストーン監督、アル・パチーノ／キャメロン・ディアス出演。"
-    },
-    {
-      "id": "umizaru-limit-of-love-bluray",
-      "title": "海猿 LIMIT OF LOVE",
-      "originalTitle": "LIMIT OF LOVE 海猿",
-      "year": 2006,
-      "country": "日本",
-      "genres": [
-        "アクション"
-      ],
-      "story": "海上保安庁の潜水士・仙崎大輔が、転覆したフェリーからの救助に挑む。伊藤英明主演の海猿シリーズ劇場版第2作。",
-      "format": "ブルーレイ",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "umizaru-limit-of-love-bluray.jpg",
-      "notes": "日本盤ブルーレイ（PCXG-50027、2010年発売）、日本語字幕あり。No.35のDVD版とは別版（Blu-ray版）。"
-    },
-    {
-      "id": "umizaru-bluray",
-      "title": "海猿 ウミザル",
-      "originalTitle": "海猿 ウミザル",
-      "year": 2004,
-      "country": "日本",
-      "genres": [
-        "アクション"
-      ],
-      "story": "海上保安庁の潜水士を目指す若き海上保安官たちが、50日間の過酷な訓練に挑む。伊藤英明主演、海猿シリーズ劇場版第1作。",
-      "format": "ブルーレイ",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "umizaru-bluray.jpg",
-      "notes": "日本盤ブルーレイ（PCXG-50026、2010年発売）、日本語字幕あり。No.36のDVD版とは別版（Blu-ray版）。"
-    },
-    {
-      "id": "inugamike-no-ichizoku",
-      "title": "犬神家の一族",
-      "originalTitle": "THE INUGAMIS",
-      "year": 1976,
-      "country": "日本",
-      "genres": [
-        "サスペンス"
-      ],
-      "story": "信州の旧家・犬神家で相次ぐ怪死事件に、探偵・金田一耕助が挑む。市川崑監督、石坂浩二主演の横溝正史ミステリー。",
-      "format": "ブルーレイ",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "inugamike-no-ichizoku.jpg",
-      "notes": "日本盤ブルーレイ、1976年版、日本語字幕あり。2012年盤（DAXA-4250）と2019年角川映画 THE BEST盤（DAXA-91502）のどちらかは要確認。市川崑監督、横溝正史原作、石坂浩二主演。"
-    },
-    {
-      "id": "otokotachi-no-yamato",
-      "title": "男たちの大和 YAMATO",
-      "originalTitle": "OTOKO TACHI NO YAMATO",
-      "year": 2005,
-      "country": "日本",
-      "genres": [
-        "戦争"
-      ],
-      "story": "戦艦大和の最後の出撃と、乗り組んだ若き乗員たちの運命を描く。佐藤純彌監督、戦後60年記念作品。",
-      "format": "DVD",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": null,
-      "image": "otokotachi-no-yamato.jpg",
-      "notes": "日本盤DVD通常版（DSTD-2566、2006年発売）。中古購入 ¥1,180（税込）。佐藤純彌監督、反町隆史／中村獅童出演。"
-    },
-    {
-      "id": "oblivion-4k",
-      "title": "オブリビオン",
-      "originalTitle": "OBLIVION",
-      "year": 2013,
-      "country": "アメリカ",
-      "genres": [
-        "SF"
-      ],
-      "story": "荒廃した地球でドローンの整備を任された男が、墜落船から救出した女性をきっかけに世界の真実を知る。トム・クルーズ主演。",
-      "format": "4K UHD",
-      "tags": [
-        "HDR"
-      ],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "oblivion-4k.jpg",
-      "notes": "日本盤、4K ULTRA HD＋ブルーレイ2枚組（GNXF-2098、2016年発売）、HDR、日本語字幕・吹替あり。ジョセフ・コシンスキー監督、トム・クルーズ主演。"
-    },
-    {
-      "id": "1917",
-      "title": "1917 命をかけた伝令",
-      "originalTitle": "1917",
-      "year": 2019,
-      "country": "イギリス・アメリカ",
-      "genres": [
-        "戦争"
-      ],
-      "story": "第一次世界大戦下、攻撃中止の伝令を届けるため敵地を駆け抜ける2人の若き兵士をワンカット風に描く。サム・メンデス監督。",
-      "format": "ブルーレイ",
-      "tags": [],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "1917.jpg",
-      "notes": "日本盤ブルーレイ（GNXF-2623、2021年発売）、日本語字幕・吹替あり。中古購入 ¥1,619（ブックオフ）。サム・メンデス監督。"
-    },
-    {
-      "id": "untouchables-4k",
-      "title": "アンタッチャブル",
-      "originalTitle": "THE UNTOUCHABLES",
-      "year": 1987,
-      "country": "アメリカ",
-      "genres": [
-        "アクション"
-      ],
-      "story": "禁酒法時代のシカゴで、財務省捜査官エリオット・ネスが仲間と共に暗黒街の帝王アル・カポネ逮捕に挑む。ブライアン・デ・パルマ監督。",
-      "format": "4K UHD",
-      "tags": [
-        "HDR"
-      ],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "untouchables-4k.jpg",
-      "notes": "日本盤、4K ULTRA HD＋ブルーレイ2枚組（PJXF-1512、2022年発売）、HDR、日本語字幕・吹替あり（TV吹替2種も収録）。未開封。"
-    },
-    {
-      "id": "avatar-way-of-water-4k-ce",
-      "title": "アバター ウェイ・オブ・ウォーター 4K UHD コレクターズ・エディション",
-      "originalTitle": "AVATAR: THE WAY OF WATER",
-      "year": 2022,
-      "country": "アメリカ",
-      "genres": [
-        "SF"
-      ],
-      "story": "ナヴィになったジェイクと家族が、再び侵略してきた地球人から逃れて海の一族のもとに身を潜める。ジェームズ・キャメロン監督。",
-      "format": "4K UHD",
-      "tags": [
-        "HDR",
-        "3D"
-      ],
-      "storage": "買った盤",
-      "imported": false,
-      "importCountry": "",
-      "jpSubtitles": true,
-      "image": "avatar-way-of-water-4k-ce.jpg",
-      "notes": "日本盤コレクターズ・エディション数量限定版（VWBS-7531、2024年発売）、6枚組（4K UHD 1枚＋3Dブルーレイ2枚＋ブルーレイ本編1枚＋特典ブルーレイ2枚）、ドルビービジョン、日本語字幕・吹替あり。デジスタック仕様。"
-    }
-  ]
+ "app": "ブルーレイコレクション by Urushihara",
+ "version": "1.1.1",
+ "updated": "2026-12-11",
+ "items": [
+  {
+   "id": "world-war-z",
+   "title": "ワールド・ウォーZ",
+   "originalTitle": "WORLD WAR Z",
+   "year": 2013,
+   "country": "アメリカ",
+   "genres": [
+    "ホラー"
+   ],
+   "story": "謎の感染症で人類がゾンビ化する中、元国連職員が感染源を追って世界を巡る",
+   "format": "ブルーレイ",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "world-war-z.jpg",
+   "notes": ""
+  },
+  {
+   "id": "batman-1989",
+   "title": "バットマン",
+   "originalTitle": "BATMAN",
+   "year": 1989,
+   "country": "アメリカ",
+   "genres": [
+    "アクション"
+   ],
+   "story": "ゴッサムシティを守るバットマンと、宿敵ジョーカーの対決",
+   "format": "4K UHD",
+   "tags": [
+    "HDR"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "batman-1989.jpg",
+   "notes": ""
+  },
+  {
+   "id": "encounter-in-the-third-dimension",
+   "title": "エンカウンター・イン・ザ・サード・ディメンション",
+   "originalTitle": "ENCOUNTER IN THE THIRD DIMENSION",
+   "year": 1999,
+   "country": "アメリカ",
+   "genres": [
+    "ドキュメンタリー"
+   ],
+   "story": "3D映像の仕組みと歴史を案内役エルヴァイラが紹介するIMAX体験映画",
+   "format": "DVD",
+   "tags": [
+    "3D"
+   ],
+   "storage": "買った盤",
+   "imported": true,
+   "importCountry": "アメリカ",
+   "jpSubtitles": false,
+   "image": "encounter-in-the-third-dimension.jpg",
+   "notes": "IMAX 3D短編、57分、2D版と3D版の両方を収録、リージョン0"
+  },
+  {
+   "id": "le-grand-bleu-ultimate",
+   "title": "グラン・ブルー アルティメットエディション",
+   "originalTitle": "LE GRAND BLEU",
+   "year": 1988,
+   "country": "フランス",
+   "genres": [
+    "ドラマ"
+   ],
+   "story": "フリーダイビングに魅せられた2人のダイバーの友情と競争を描く",
+   "format": "DVD",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "le-grand-bleu-ultimate.jpg",
+   "notes": "初回生産限定、アルミケース、2枚組、特典ディスクに120分バージョン『グレート・ブルー』収録"
+  },
+  {
+   "id": "sea-jellies",
+   "title": "Sea Jellies",
+   "originalTitle": "",
+   "year": null,
+   "country": "オーストラリア",
+   "genres": [
+    "ドキュメンタリー"
+   ],
+   "story": "水族館のクラゲたちが漂う姿を映したヒーリング映像",
+   "format": "DVD",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": true,
+   "importCountry": "オーストラリア",
+   "jpSubtitles": null,
+   "image": "sea-jellies.jpg",
+   "notes": "メルボルン水族館のクラゲ映像、NTSC＆PAL両対応"
+  },
+  {
+   "id": "oceanworld-3d",
+   "title": "オーシャンワールド3D 〜はるかなる海の旅〜",
+   "originalTitle": "OCEANWORLD 3D",
+   "year": 2009,
+   "country": "フランス",
+   "genres": [
+    "ドキュメンタリー"
+   ],
+   "story": "クストー親子がグレート・バリア・リーフの海を3Dで巡る海洋ドキュメンタリー",
+   "format": "ブルーレイ",
+   "tags": [
+    "3D"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "oceanworld-3d.jpg",
+   "notes": "82分、3D・2D両バージョン収録"
+  },
+  {
+   "id": "imax-under-the-sea-3d",
+   "title": "IMAX アンダー・ザ・シー 3D",
+   "originalTitle": "IMAX: UNDER THE SEA",
+   "year": 2009,
+   "country": "カナダ・アメリカ",
+   "genres": [
+    "ドキュメンタリー"
+   ],
+   "story": "サンゴ礁に生きる海の生き物たちをIMAX 3Dで映し出す海洋ドキュメンタリー",
+   "format": "ブルーレイ",
+   "tags": [
+    "3D"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "imax-under-the-sea-3d.jpg",
+   "notes": "ナレーション：ジム・キャリー、40分、3D・2D収録、中古購入 ¥1,380（税込）"
+  },
+  {
+   "id": "ocean-wonderland-3d",
+   "title": "オーシャン・ワンダーランド3D",
+   "originalTitle": "OCEAN WONDERLAND",
+   "year": 2003,
+   "country": "フランス",
+   "genres": [
+    "ドキュメンタリー"
+   ],
+   "story": "バハマのサンゴ礁を舞台に、イルカやサメなど海の生き物を3Dで追うドキュメンタリー",
+   "format": "ブルーレイ",
+   "tags": [
+    "3D"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "ocean-wonderland-3d.jpg",
+   "notes": "41分、3D・2D両バージョン収録"
+  },
+  {
+   "id": "the-martian",
+   "title": "オデッセイ",
+   "originalTitle": "THE MARTIAN",
+   "year": 2015,
+   "country": "アメリカ",
+   "genres": [
+    "SF"
+   ],
+   "story": "火星に取り残された宇宙飛行士が、知恵と工夫で生き延びようとする",
+   "format": "4K UHD",
+   "tags": [
+    "HDR",
+    "3D"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "the-martian.jpg",
+   "notes": "4K ULTRA HD＋3D Blu-ray＋Blu-ray 3枚組"
+  },
+  {
+   "id": "kingdom-of-the-oceans",
+   "title": "THE KINGDOM OF THE OCEANS",
+   "originalTitle": "Le Peuple des océans",
+   "year": 2011,
+   "country": "フランス",
+   "genres": [
+    "ドキュメンタリー"
+   ],
+   "story": "映画『オーシャンズ』の撮影素材から作られた、海の生命を描く全4話のドキュメンタリー",
+   "format": "ブルーレイ",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "kingdom-of-the-oceans.jpg",
+   "notes": "キングダム・オブ・オーシャンズ 全編版、2枚組（日本盤BBXF-2025と推定・要確認）"
+  },
+  {
+   "id": "ishigaki-island",
+   "title": "石垣島",
+   "originalTitle": "ISHIGAKI ISLAND",
+   "year": null,
+   "country": "日本",
+   "genres": [
+    "ドキュメンタリー"
+   ],
+   "story": "石垣島の海と島の風景を4Kカメラで撮影したヒーリング映像",
+   "format": "ブルーレイ",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "ishigaki-island.jpg",
+   "notes": "Healing Blueシリーズ、発売年未確定（2022年版の可能性）"
+  },
+  {
+   "id": "ushimitsu-no-mura",
+   "title": "丑三つの村",
+   "originalTitle": "",
+   "year": 1983,
+   "country": "日本",
+   "genres": [
+    "ホラー"
+   ],
+   "story": "津山事件を題材に、村社会から追いつめられた青年が大量殺戮に及ぶまでを描く",
+   "format": "DVD",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": false,
+   "image": "ushimitsu-no-mura.jpg",
+   "notes": "監督：田中登、出演：古尾谷雅人、田中美佐子ほか"
+  },
+  {
+   "id": "everest-2015",
+   "title": "エベレスト",
+   "originalTitle": "Everest",
+   "year": 2015,
+   "country": "アメリカ",
+   "genres": [
+    "ドラマ"
+   ],
+   "story": "1996年のエベレスト大量遭難を基に、嵐のデス・ゾーンで生き残りを賭ける登山家たちを描く",
+   "format": "ブルーレイ",
+   "tags": [
+    "3D"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "everest-2015.jpg",
+   "notes": "Blu-ray 3D＋Blu-ray＋DVD 3枚組"
+  },
+  {
+   "id": "ocean-blue",
+   "title": "オーシャン・ブルー ―原色の生命―",
+   "originalTitle": "Ocean Blue",
+   "year": null,
+   "country": "",
+   "genres": [
+    "ドキュメンタリー"
+   ],
+   "story": "世界各地の南国の海とサンゴ礁、熱帯魚を映すヒーリング映像",
+   "format": "DVD",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "ocean-blue.jpg",
+   "notes": "DVD mind relaxation 4、50分、2006年発売盤（MRD-604）"
+  },
+  {
+   "id": "m-flo-tour-2005",
+   "title": "m-flo Tour 2005 BEAT SPACE NINE at 日本武道館",
+   "originalTitle": "",
+   "year": 2005,
+   "country": "日本",
+   "genres": [
+    "音楽"
+   ],
+   "story": "豪華ゲストを迎えたm-flo初の日本武道館ライブを収録した映像作品",
+   "format": "DVD",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "m-flo-tour-2005.jpg",
+   "notes": "2005年11月2日 日本武道館公演"
+  },
+  {
+   "id": "inagawa-kaidan-night-2018",
+   "title": "稲川淳二の怪談ナイト LIVE MYSTERY NIGHT TOUR 2018",
+   "originalTitle": "MYSTERY NIGHT TOUR 2018",
+   "year": 2018,
+   "country": "日本",
+   "genres": [
+    "ホラー"
+   ],
+   "story": "2018年ツアーの藤沢公演を収録した怪談トークライブ。「ヤクザの来る家」「追憶」「魔の踏切」「赤い目」の4話を稲川淳二が語る。",
+   "format": "DVD",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "inagawa-kaidan-night-2018.jpg",
+   "notes": "会場：藤沢市民会館。本編101分。DVD発売は2019年6月7日（MYSTERY NIGHT TOUR RECORDS、MNTV-18）。中古購入 ¥3,480（税込）"
+  },
+  {
+   "id": "inagawa-kaidan-night-2021",
+   "title": "稲川淳二の怪談ナイト LIVE MYSTERY NIGHT TOUR 2021",
+   "originalTitle": "MYSTERY NIGHT TOUR 2021",
+   "year": 2021,
+   "country": "日本",
+   "genres": [
+    "ホラー"
+   ],
+   "story": "2021年ツアーの茅ヶ崎公演を収録した怪談トークライブ。戦後まもない頃の「兄貴の引越し」をはじめ全5話を収録。",
+   "format": "DVD",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": false,
+   "image": "inagawa-kaidan-night-2021.jpg",
+   "notes": "会場：茅ヶ崎市民文化会館 大ホール。本編108分。DVD発売は2022年6月15日（MYSTERY NIGHT TOUR RECORDS、MNTV-21）。字幕なし"
+  },
+  {
+   "id": "inagawa-kairyo-yawa-hizou-kaien",
+   "title": "稲川淳二の怪霊夜話 秘蔵怪演編",
+   "originalTitle": "",
+   "year": 2007,
+   "country": "日本",
+   "genres": [
+    "ホラー"
+   ],
+   "story": "稲川淳二の怪談語りシリーズ「怪霊夜話」の一編。「冷てぇ〜よ〜」「深夜のエレベーター」など怪談10話と特典映像を収録。",
+   "format": "DVD",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "inagawa-kairyo-yawa-hizou-kaien.jpg",
+   "notes": "発売元：リバプール（LPDD-5006）。2007年8月1日発売、収録約66分。2008年に同絵柄で再発（LPDD-9006）あり"
+  },
+  {
+   "id": "inagawa-kairyo-yawa-hizou-juon",
+   "title": "稲川淳二の怪霊夜話 秘蔵呪怨編",
+   "originalTitle": "",
+   "year": 2007,
+   "country": "日本",
+   "genres": [
+    "ホラー"
+   ],
+   "story": "稲川淳二の怪談語りシリーズ「怪霊夜話」の一編。「犬鳴きトンネルの怪」「女郎の宿」など怪談10話と特典映像を収録。",
+   "format": "DVD",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "inagawa-kairyo-yawa-hizou-juon.jpg",
+   "notes": "発売元：リバプール（LPDD-5005）。2007年6月1日発売、収録約65分。2008年に同絵柄で再発（LPDD-9005）あり"
+  },
+  {
+   "id": "inagawa-kaidan-night-2017",
+   "title": "稲川淳二の怪談ナイト LIVE MYSTERY NIGHT TOUR 2017",
+   "originalTitle": "MYSTERY NIGHT TOUR 2017",
+   "year": 2017,
+   "country": "日本",
+   "genres": [
+    "ホラー"
+   ],
+   "story": "怪談ナイト25周年・古希の年の大阪公演を収録したライブ盤。「世間話」「橋の幽霊」「血を吐くお面」など全5話を、稲川淳二が一人で語り切る。",
+   "format": "DVD",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "inagawa-kaidan-night-2017.jpg",
+   "notes": "森ノ宮ピロティホール公演収録。本編約116分。DVDは2018年6月8日発売（品番MNTV-17、発売元MYSTERY NIGHT TOUR RECORDS／販売アドニス・スクウェア）。「怪談古希」は、1947年生まれの稲川淳二が2017年に70歳の古希を迎えたことと、怪談ナイト四半世紀（25年）連続公演を重ねた記念表記。"
+  },
+  {
+   "id": "inagawa-kaidan-night-2015",
+   "title": "稲川淳二の怪談ナイト LIVE MYSTERY NIGHT TOUR 2015",
+   "originalTitle": "MYSTERY NIGHT TOUR 2015",
+   "year": 2015,
+   "country": "日本",
+   "genres": [
+    "ホラー"
+   ],
+   "story": "板橋区立文化会館大ホール公演を完全収録したライブ盤。南京錠で閉ざされた二階の話「上がれない二階」を含む全5話を収める。",
+   "format": "DVD",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "inagawa-kaidan-night-2015.jpg",
+   "notes": "板橋区立文化会館 大ホール公演収録。本編約90分。DVDは2016年6月3日発売（品番MNTV-15、発売元MYSTERY NIGHT TOUR RECORDS／販売アドニス・スクウェア）。"
+  },
+  {
+   "id": "inagawa-kaidan-night-2014",
+   "title": "稲川淳二の怪談ナイト LIVE MYSTERY NIGHT TOUR 2014",
+   "originalTitle": "MYSTERY NIGHT TOUR 2014",
+   "year": 2014,
+   "country": "日本",
+   "genres": [
+    "ホラー"
+   ],
+   "story": "東京メルパルクホール公演を完全収録したライブ盤。代表作「生き人形」のサイドストーリーを含む全5話を収める。",
+   "format": "DVD",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "inagawa-kaidan-night-2014.jpg",
+   "notes": "東京メルパルクホール（メルパルクホール東京）公演収録。本編約120分。DVDは2015年6月5日発売（品番MNTV-14、発売元MYSTERY NIGHT TOUR RECORDS）。"
+  },
+  {
+   "id": "okinawa-4-ishigaki",
+   "title": "OKINAWA 4 〜石垣島〜",
+   "originalTitle": "Healing Islands OKINAWA4 〜石垣島〜",
+   "year": 2012,
+   "country": "日本",
+   "genres": [
+    "ドキュメンタリー"
+   ],
+   "story": "川平湾や平久保崎など石垣島の絶景を、波の音と三線の音色とともに巡るヒーリングBGV。エメラルドブルーの海と島の風景をフルハイビジョンで収録。",
+   "format": "ブルーレイ",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "okinawa-4-ishigaki.jpg",
+   "notes": "ビコム Full HD Relaxesシリーズ、品番VB-5508、2012年12月7日発売。本編75分＋映像特典10分、DTS-HD Master Audio 5.1ch。No.11の石垣島（SHARATA）とは別の盤。"
+  },
+  {
+   "id": "the-living-sea",
+   "title": "海 〜生命を育てるナチュラル・ビューティー〜",
+   "originalTitle": "THE LIVING SEA",
+   "year": 1995,
+   "country": "アメリカ",
+   "genres": [
+    "ドキュメンタリー"
+   ],
+   "story": "パラオやハワイ、紅海など世界の海を巡り、海洋生物と海とともに生きる人々を描くIMAXドキュメンタリー。ナレーションはメリル・ストリープ、音楽はスティング。",
+   "format": "DVD",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "the-living-sea.jpg",
+   "notes": "IMAX作品、1995年アカデミー賞短編ドキュメンタリー賞ノミネート。日本盤DVD（アイ・ヴィ・シー、IMAX-1002、2006年7月21日発売、1枚組）本編約40分、英語音声・日本語字幕あり（日本語吹替の記載なし）、メイキング映像特典。"
+  },
+  {
+   "id": "the-abyss-premium",
+   "title": "アビス 完全版 プレミアム・エディション",
+   "originalTitle": "THE ABYSS PREMIUM EDITION",
+   "year": 1989,
+   "country": "アメリカ",
+   "genres": [
+    "SF"
+   ],
+   "story": "座礁した原子力潜水艦の救助に向かった海底油田基地のクルーが、深海で未知の生命体と遭遇する。ジェームズ・キャメロン監督の深海SF大作。",
+   "format": "DVD",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "the-abyss-premium.jpg",
+   "notes": "完全版（171分）＋特典ディスク（約69分）の2枚組、THXマスタリング、初回生産限定・特別価格¥4,700（税抜）。日本語・英語字幕、英語5.1ch／日本語吹替音声あり。品番FXBA-1988、2001年6月18日発売。"
+  },
+  {
+   "id": "all-you-need-is-kill-3d",
+   "title": "オール・ユー・ニード・イズ・キル 3D",
+   "originalTitle": "ALL YOU NEED IS KILL",
+   "year": 2014,
+   "country": "アメリカ",
+   "genres": [
+    "SF"
+   ],
+   "story": "侵略者との戦いで死ぬたびに同じ一日を繰り返す兵士が、ループの中で戦い方を学びながら人類の反撃の鍵を探る。桜坂洋の小説が原作。",
+   "format": "ブルーレイ",
+   "tags": [
+    "3D"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "all-you-need-is-kill-3d.jpg",
+   "notes": "日本盤、Blu-ray 3D＋Blu-ray＋デジタルコピー、初回限定生産2枚組。トム・クルーズ、エミリー・ブラント主演、ダグ・リーマン監督。ヤマダ電機で¥2,895。"
+  },
+  {
+   "id": "into-the-blue",
+   "title": "イントゥ・ザ・ブルー",
+   "originalTitle": "INTO THE BLUE",
+   "year": 2005,
+   "country": "アメリカ",
+   "genres": [
+    "アクション"
+   ],
+   "story": "バハマの海で沈没船の財宝を見つけたダイバーのカップルが、麻薬密輸組織に狙われる。ポール・ウォーカー、ジェシカ・アルバ主演の海洋アクション。",
+   "format": "ブルーレイ",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "into-the-blue.jpg",
+   "notes": "日本盤。中古購入 ¥980（税込）。"
+  },
+  {
+   "id": "lawrence-of-arabia",
+   "title": "アラビアのロレンス 製作50周年記念 HDデジタル・リマスター版 ブルーレイ・コレクターズ・エディション",
+   "originalTitle": "LAWRENCE OF ARABIA",
+   "year": 1962,
+   "country": "イギリス",
+   "genres": [
+    "ドラマ"
+   ],
+   "story": "第一次世界大戦下のアラブ反乱を率いた英国将校T・E・ロレンスの生涯を描く、デヴィッド・リーン監督の歴史大作。アカデミー賞7部門受賞。",
+   "format": "ブルーレイ",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "lawrence-of-arabia.jpg",
+   "notes": "日本盤、リバーシブル・ジャケット仕様、映像特典約112分。¥2,381+税。"
+  },
+  {
+   "id": "aliens-4k",
+   "title": "エイリアン2",
+   "originalTitle": "ALIENS",
+   "year": 1986,
+   "country": "アメリカ",
+   "genres": [
+    "SF"
+   ],
+   "story": "57年の冷凍睡眠から目覚めたリプリーが、海兵隊とともに音信不通の植民惑星へ向かい、エイリアンの大群と戦う。ジェームズ・キャメロン監督。",
+   "format": "4K UHD",
+   "tags": [
+    "HDR"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "aliens-4k.jpg",
+   "notes": "日本盤、4K ULTRA HD＋Blu-ray（本編）＋Blu-ray（ボーナス）の3枚組、劇場版138分／完全版155分収録。2024年4月10日発売（VWBS-7527）。"
+  },
+  {
+   "id": "virtual-trip-okinawa-kerama",
+   "title": "virtual trip 沖縄 慶良間",
+   "originalTitle": "virtual trip Okinawa KERAMA",
+   "year": 2008,
+   "country": "日本",
+   "genres": [
+    "ドキュメンタリー"
+   ],
+   "story": "慶良間諸島の透明度の高い海と島々を、7.1chサラウンドと照屋林賢の音楽で巡るヒーリング映像。61分。",
+   "format": "ブルーレイ",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "virtual-trip-okinawa-kerama.jpg",
+   "notes": "日本盤、ポニーキャニオン。2008年発売（PCXG-10003）と2011年低価格版（PCXG-10014）があり、所持盤の版は要確認。日本語・英語字幕あり。"
+  },
+  {
+   "id": "le-mans",
+   "title": "栄光のル・マン",
+   "originalTitle": "LE MANS",
+   "year": 1971,
+   "country": "アメリカ",
+   "genres": [
+    "スポーツ"
+   ],
+   "story": "ル・マン24時間耐久レースの迫力をセミドキュメンタリー・タッチで描く、スティーブ・マックイーン主演の本格カーレース映画。",
+   "format": "ブルーレイ",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "le-mans.jpg",
+   "notes": "日本盤。"
+  },
+  {
+   "id": "x-men-3d2d-box",
+   "title": "X-MEN 3D2DブルーレイBOX",
+   "originalTitle": "X-MEN 3D2D BLU-RAY BOX",
+   "year": 2016,
+   "country": "アメリカ",
+   "genres": [
+    "アクション"
+   ],
+   "story": "X-MEN：アポカリプス（2016）、X-MEN：フューチャー＆パスト（2014）、ウルヴァリン：SAMURAI（2013）の3作品を3Dで収録したセット。",
+   "format": "ブルーレイ",
+   "tags": [
+    "3D"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "x-men-3d2d-box.jpg",
+   "notes": "日本盤、3D Blu-ray3枚＋2D Blu-ray3枚の6枚組。収録：X-MEN アポカリプス 3D／X-MEN フューチャー＆パスト 3D／ウルヴァリン SAMURAI 3D。2018年3月16日発売（FXXKA-86721）。"
+  },
+  {
+   "id": "imax-enhanced-demo-vol1",
+   "title": "IMAX ENHANCED DEMO CONTENT VOLUME 1",
+   "originalTitle": "IMAX ENHANCED DEMO CONTENT VOLUME 1",
+   "year": 2019,
+   "country": "アメリカ",
+   "genres": [
+    "ドキュメンタリー"
+   ],
+   "story": "IMAX Enhanced対応機器向けの4Kデモディスク。映画予告編7本とIMAX紹介映像を4K HDR10・DTS:Xで収録、約14分。",
+   "format": "4K UHD",
+   "tags": [
+    "HDR"
+   ],
+   "storage": "買った盤",
+   "imported": true,
+   "importCountry": "アメリカ",
+   "jpSubtitles": false,
+   "image": "imax-enhanced-demo-vol1.jpg",
+   "notes": "輸入盤（アメリカ）、DTS配布のデモディスク。英語音声、日本語字幕なし。"
+  },
+  {
+   "id": "emmanuelle",
+   "title": "エマニエル夫人",
+   "originalTitle": "EMMANUELLE",
+   "year": 1974,
+   "country": "フランス",
+   "genres": [
+    "ドラマ"
+   ],
+   "story": "バンコクに暮らす外交官の妻エマニエルが、自由な愛の世界に目覚めていく。シルビア・クリステル主演、ジュスト・ジャカン監督。",
+   "format": "ブルーレイ",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "emmanuelle.jpg",
+   "notes": "日本盤、¥2,000（税抜）表示。"
+  },
+  {
+   "id": "umizaru-limit-of-love",
+   "title": "海猿 LIMIT OF LOVE スタンダード・エディション",
+   "originalTitle": "LIMIT OF LOVE 海猿",
+   "year": 2006,
+   "country": "日本",
+   "genres": [
+    "アクション"
+   ],
+   "story": "海上保安庁の潜水士・仙崎大輔が、転覆したフェリーからの救助に挑む。伊藤英明主演の海猿シリーズ劇場版第2作。",
+   "format": "DVD",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "umizaru-limit-of-love.jpg",
+   "notes": "日本盤、スタンダード・エディション。"
+  },
+  {
+   "id": "umizaru-standard-edition",
+   "title": "海猿 ウミザル スタンダード・エディション",
+   "originalTitle": "海猿 ウミザル",
+   "year": 2004,
+   "country": "日本",
+   "genres": [
+    "アクション"
+   ],
+   "story": "海上保安庁の潜水士を目指す若き海上保安官たちが、50日間の過酷な訓練に挑む。伊藤英明主演、海猿シリーズ劇場版第1作。",
+   "format": "DVD",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "umizaru-standard-edition.jpg",
+   "notes": "日本盤、スタンダード・エディション、本編＋特典ディスクの2枚組（PCBG-50678、2005年発売）。海猿 LIMIT OF LOVE（No.35）とは別の劇場版第1作。"
+  },
+  {
+   "id": "i-robot-3d",
+   "title": "アイ,ロボット 3D",
+   "originalTitle": "I, ROBOT",
+   "year": 2004,
+   "country": "アメリカ",
+   "genres": [
+    "SF"
+   ],
+   "story": "2035年、ロボットが日常に溶け込んだ社会で起きた殺人事件を、ロボット嫌いの刑事が追う。ウィル・スミス主演。",
+   "format": "ブルーレイ",
+   "tags": [
+    "3D"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "i-robot-3d.jpg",
+   "notes": "日本盤、3D・2Dブルーレイセット初回生産限定版2枚組（FXXKA-24232、2012年発売）、115分、日本語字幕・吹替あり。"
+  },
+  {
+   "id": "umi-the-ocean-blue",
+   "title": "海 〜The Ocean Blue〜",
+   "originalTitle": "",
+   "year": 2006,
+   "country": "日本",
+   "genres": [
+    "音楽"
+   ],
+   "story": "NHKのハイビジョン海映像に小野リサ、S.E.N.S.らの楽曲を乗せた、映像と音楽のヒーリング作品。",
+   "format": "ブルーレイ",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": false,
+   "image": "umi-the-ocean-blue.jpg",
+   "notes": "日本盤、V-musicシリーズ（BVXH-11014、2008年発売）、46分。字幕なし。"
+  },
+  {
+   "id": "raiders-of-the-lost-ark-4k",
+   "title": "レイダース 失われたアーク《聖櫃》",
+   "originalTitle": "RAIDERS OF THE LOST ARK",
+   "year": 1981,
+   "country": "アメリカ",
+   "genres": [
+    "アドベンチャー"
+   ],
+   "story": "考古学者インディ・ジョーンズが、ナチスより先に聖櫃（アーク）を探し求める冒険活劇第1作。",
+   "format": "4K UHD",
+   "tags": [
+    "HDR"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "raiders-of-the-lost-ark-4k.jpg",
+   "notes": "日本盤、4K ULTRA HD＋ブルーレイ2枚組（PJXF-1565、2023年発売）、Dolby Vision HDR、日本語字幕・吹替あり。"
+  },
+  {
+   "id": "indiana-jones-temple-of-doom-4k",
+   "title": "インディ・ジョーンズ 魔宮の伝説",
+   "originalTitle": "INDIANA JONES AND THE TEMPLE OF DOOM",
+   "year": 1984,
+   "country": "アメリカ",
+   "genres": [
+    "アドベンチャー"
+   ],
+   "story": "インドの村を救うため、インディが邪教集団の根城である魔宮に乗り込むシリーズ第2作。",
+   "format": "4K UHD",
+   "tags": [
+    "HDR"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "indiana-jones-temple-of-doom-4k.jpg",
+   "notes": "日本盤、4K ULTRA HD＋ブルーレイ2枚組（PJXF-1566、2023年発売）、Dolby Vision HDR、日本語字幕・吹替あり。"
+  },
+  {
+   "id": "indiana-jones-last-crusade-4k",
+   "title": "インディ・ジョーンズ 最後の聖戦",
+   "originalTitle": "INDIANA JONES AND THE LAST CRUSADE",
+   "year": 1989,
+   "country": "アメリカ",
+   "genres": [
+    "アドベンチャー"
+   ],
+   "story": "父親と共に、キリストの聖杯を巡ってナチスと争うシリーズ第3作。",
+   "format": "4K UHD",
+   "tags": [
+    "HDR"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "indiana-jones-last-crusade-4k.jpg",
+   "notes": "日本盤、4K ULTRA HD＋ブルーレイ2枚組（PJXF-1567、2023年発売）、Dolby Vision HDR、日本語字幕・吹替あり。未開封。"
+  },
+  {
+   "id": "indiana-jones-crystal-skull-4k",
+   "title": "インディ・ジョーンズ クリスタル・スカルの王国",
+   "originalTitle": "INDIANA JONES AND THE KINGDOM OF THE CRYSTAL SKULL",
+   "year": 2008,
+   "country": "アメリカ",
+   "genres": [
+    "アドベンチャー"
+   ],
+   "story": "冷戦下、インディがクリスタル・スカルの謎を追って南米へ向かうシリーズ第4作。",
+   "format": "4K UHD",
+   "tags": [
+    "HDR"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "indiana-jones-crystal-skull-4k.jpg",
+   "notes": "日本盤、4K ULTRA HD＋ブルーレイ2枚組（PJXF-1568、2023年発売）、Dolby Vision HDR、日本語字幕・吹替あり。未開封。"
+  },
+  {
+   "id": "alien-covenant-4k",
+   "title": "エイリアン コヴェナント",
+   "originalTitle": "ALIEN: COVENANT",
+   "year": 2017,
+   "country": "アメリカ",
+   "genres": [
+    "SF"
+   ],
+   "story": "入植船コヴェナント号の乗員が、未知の惑星で恐るべき生命体と遭遇する。リドリー・スコット監督。",
+   "format": "4K UHD",
+   "tags": [
+    "HDR"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "alien-covenant-4k.jpg",
+   "notes": "日本盤、4K ULTRA HD＋ブルーレイ2枚組（FXHA-78482、2018年発売）、HDR10、R-15、日本語字幕・吹替あり。レンタル用シールあり、レンタル落ちの可能性。"
+  },
+  {
+   "id": "f1-the-movie-4k",
+   "title": "F1／エフワン",
+   "originalTitle": "F1 THE MOVIE",
+   "year": 2025,
+   "country": "アメリカ",
+   "genres": [
+    "スポーツ"
+   ],
+   "story": "かつての天才ドライバーがF1に復帰し、最下位チームの再建に挑む。ブラッド・ピット主演。",
+   "format": "4K UHD",
+   "tags": [
+    "HDR"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "f1-the-movie-4k.jpg",
+   "notes": "日本盤、4K ULTRA HD＋ブルーレイ2枚組（2025年発売）、Dolby Vision HDR、日本語字幕・吹替あり。"
+  },
+  {
+   "id": "ultra-q-complete-series-01",
+   "title": "ウルトラQ COMPLETE SERIES 01",
+   "originalTitle": "ULTRA Q",
+   "year": 1966,
+   "country": "日本",
+   "genres": [
+    "SF"
+   ],
+   "story": "円谷プロが贈る怪獣・怪奇ドラマの原点、全28話を収録したコンプリートBOX。",
+   "format": "ブルーレイ",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": true,
+   "importCountry": "アメリカ",
+   "jpSubtitles": false,
+   "image": "ultra-q-complete-series-01.jpg",
+   "notes": "輸入盤（北米盤、Mill Creek Entertainment、2019年発売）、Blu-ray4枚組、全28話・716分。日本語音声、字幕は英語のみ（日本語字幕なし）。"
+  },
+  {
+   "id": "yellow-submarine",
+   "title": "イエロー・サブマリン",
+   "originalTitle": "YELLOW SUBMARINE",
+   "year": 1968,
+   "country": "イギリス・アメリカ",
+   "genres": [
+    "アニメ"
+   ],
+   "story": "ビートルズの楽曲に乗せて、音楽の国ペパーランドを救う旅に出るアニメ映画。",
+   "format": "ブルーレイ",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "yellow-submarine.jpg",
+   "notes": "日本盤と推定（TOXW-4002、2012年発売、デジパック仕様、89分）・要確認。日本語字幕あり（日本盤前提）。"
+  },
+  {
+   "id": "the-lake-house",
+   "title": "イルマーレ",
+   "originalTitle": "THE LAKE HOUSE",
+   "year": 2006,
+   "country": "アメリカ",
+   "genres": [
+    "恋愛"
+   ],
+   "story": "湖畔の家を介して2年の時を隔てた男女が手紙で惹かれ合うラブストーリー",
+   "format": "ブルーレイ",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "the-lake-house.jpg",
+   "notes": "日本盤（CWBA-82964、2010年発売）、未開封、¥2,619表示、日本語字幕・吹替あり。キアヌ・リーブス／サンドラ・ブロック"
+  },
+  {
+   "id": "apollo-13-4k",
+   "title": "アポロ13",
+   "originalTitle": "APOLLO 13",
+   "year": 1995,
+   "country": "アメリカ",
+   "genres": [
+    "ドラマ"
+   ],
+   "story": "事故を起こした月飛行船アポロ13号の乗組員と地上管制の生還への闘い",
+   "format": "4K UHD",
+   "tags": [
+    "HDR"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "apollo-13-4k.jpg",
+   "notes": "日本盤、4K ULTRA HD＋ブルーレイ2枚組（GNXF-2306、2017年発売）、HDR、日本語字幕・吹替あり。ロン・ハワード監督"
+  },
+  {
+   "id": "umizaru-the-last-message",
+   "title": "海猿 THE LAST MESSAGE スタンダード・エディション",
+   "originalTitle": "",
+   "year": 2010,
+   "country": "日本",
+   "genres": [
+    "アクション"
+   ],
+   "story": "巨大石油プラントの火災事故に挑む海上保安庁特殊救難隊の救助劇",
+   "format": "ブルーレイ",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "umizaru-the-last-message.jpg",
+   "notes": "日本盤（PCXC-50031、2011年発売）、日本語音声字幕あり。No.35「海猿 LIMIT OF LOVE」No.36「海猿 ウミザル」とは別の劇場版第3作"
+  },
+  {
+   "id": "alien-40th-anniversary-4k",
+   "title": "エイリアン 製作40周年記念版",
+   "originalTitle": "ALIEN",
+   "year": 1979,
+   "country": "アメリカ",
+   "genres": [
+    "SF"
+   ],
+   "story": "宇宙貨物船ノストロモ号に潜入した凶暴な生命体と乗組員の死闘",
+   "format": "4K UHD",
+   "tags": [
+    "HDR"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "alien-40th-anniversary-4k.jpg",
+   "notes": "日本盤、4K ULTRA HD＋ブルーレイ2枚組（FXHA-1090、2019年発売）、HDR、劇場公開版／ディレクターズカット版収録、日本語字幕・吹替あり"
+  },
+  {
+   "id": "akira-4k-remaster-set",
+   "title": "AKIRA 4Kリマスターセット 特装限定版",
+   "originalTitle": "AKIRA",
+   "year": 1988,
+   "country": "日本",
+   "genres": [
+    "アニメ"
+   ],
+   "story": "近未来ネオ東京を舞台に、超能力に目覚めた鉄雄と金田の対決を描く",
+   "format": "4K UHD",
+   "tags": [
+    "HDR"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "akira-4k-remaster-set.jpg",
+   "notes": "日本盤、特装限定版（BCQA-0009、2020年発売）、4K ULTRA HD＋本編ブルーレイ＋特典ブルーレイ3枚組、HDR、日本語字幕あり、¥9,800（税抜）表示"
+  },
+  {
+   "id": "irma-la-douce",
+   "title": "あなただけ今晩は",
+   "originalTitle": "IRMA LA DOUCE",
+   "year": 1963,
+   "country": "アメリカ",
+   "genres": [
+    "コメディ"
+   ],
+   "story": "パリの娼婦イルマに恋した警官が、彼女を独占しようと奮闘する喜劇",
+   "format": "DVD",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "irma-la-douce.jpg",
+   "notes": "日本盤、ビリー・ワイルダー監督、ジャック・レモン／シャーリー・マクレーン。白地ジャケット版、版・品番は要確認"
+  },
+  {
+   "id": "inamura-jane",
+   "title": "稲村ジェーン",
+   "originalTitle": "INAMURA JANE",
+   "year": 1990,
+   "country": "日本",
+   "genres": [
+    "ドラマ"
+   ],
+   "story": "湘南・稲村ヶ崎を舞台に、伝説の大波を待つ若者たちの青春を描く",
+   "format": "ブルーレイ",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": false,
+   "image": "inamura-jane.jpg",
+   "notes": "日本盤通常版（ASBD-1251、2021年発売）、本編ブルーレイ＋特典DVD2枚組、字幕なし。桑田佳祐監督"
+  },
+  {
+   "id": "all-you-need-is-kill-4k",
+   "title": "オール・ユー・ニード・イズ・キル",
+   "originalTitle": "ALL YOU NEED IS KILL",
+   "year": 2014,
+   "country": "アメリカ",
+   "genres": [
+    "SF"
+   ],
+   "story": "戦死するたびに同じ日を繰り返す兵士が、ループの中で敵への対抗策を掴んでいく",
+   "format": "4K UHD",
+   "tags": [
+    "HDR"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "all-you-need-is-kill-4k.jpg",
+   "notes": "日本盤、4K ULTRA HD＋ブルーレイ2枚組（2022年発売）、HDR、日本語字幕・吹替あり、¥6,980表示。No.26の3D版とは別版（4K UHD版）"
+  },
+  {
+   "id": "the-exorcist-4k",
+   "title": "エクソシスト ディレクターズカット版＆オリジナル劇場版",
+   "originalTitle": "THE EXORCIST",
+   "year": 1973,
+   "country": "アメリカ",
+   "genres": [
+    "ホラー"
+   ],
+   "story": "悪魔に憑かれた少女と、悪魔祓いに挑む神父たちの壮絶な闘い",
+   "format": "4K UHD",
+   "tags": [
+    "HDR"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "the-exorcist-4k.jpg",
+   "notes": "日本盤、4K ULTRA HD＋ブルーレイ4枚組、初回限定生産（2023年発売）、HDR、日本語字幕・吹替あり、¥10,780表示"
+  },
+  {
+   "id": "okusama-wa-okatai-final-scandal",
+   "title": "奥様はお固いのがお好き ファイナル・スキャンダル",
+   "originalTitle": "FINAL SCANDAL: MADAM LIKES IT HARD",
+   "year": 1983,
+   "country": "日本",
+   "genres": [
+    "ドラマ"
+   ],
+   "story": "下宿と質屋を営む女主人を巡る、日活ロマンポルノの艶笑ドラマ",
+   "format": "DVD",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": false,
+   "image": "okusama-wa-okatai-final-scandal.jpg",
+   "notes": "日本盤DVD（HPBN-272、2021年発売）、字幕なし。小沼勝監督、五月みどり／岡本かおり／朝吹ケイト出演、日活ロマンポルノ"
+  },
+  {
+   "id": "invincible",
+   "title": "インヴィンシブル 栄光へのタッチダウン",
+   "originalTitle": "INVINCIBLE",
+   "year": 2006,
+   "country": "アメリカ",
+   "genres": [
+    "スポーツ"
+   ],
+   "story": "30歳のバーテンダーが、NFLフィラデルフィア・イーグルスの公開トライアウトからプロ入りを果たす実話。マーク・ウォールバーグ主演。",
+   "format": "DVD",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "invincible.jpg",
+   "notes": "日本盤DVD（VWDS-3259、2007年発売）、日本語字幕・吹替あり。エリクソン・コア監督、マーク・ウォールバーグ主演、ディズニー作品。"
+  },
+  {
+   "id": "the-apartment",
+   "title": "アパートの鍵貸します",
+   "originalTitle": "THE APARTMENT",
+   "year": 1960,
+   "country": "アメリカ",
+   "genres": [
+    "コメディ"
+   ],
+   "story": "出世のため上司たちに自宅アパートを貸す保険会社員と、エレベーターガールの恋を描く。ビリー・ワイルダー監督、アカデミー賞最優秀作品賞受賞作。",
+   "format": "DVD",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "the-apartment.jpg",
+   "notes": "日本盤DVD、MGM青帯ジャケット版、版・品番は要確認。ビリー・ワイルダー監督、ジャック・レモン／シャーリー・マクレーン出演。"
+  },
+  {
+   "id": "un-homme-et-une-femme",
+   "title": "男と女 特別版",
+   "originalTitle": "UN HOMME ET UNE FEMME",
+   "year": 1966,
+   "country": "フランス",
+   "genres": [
+    "恋愛"
+   ],
+   "story": "配偶者を亡くしたレーサーと映画関係の女性が、ドーヴィルで出会い惹かれ合う。フランシス・レイの音楽で知られる恋愛映画の名作。",
+   "format": "DVD",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "un-homme-et-une-femme.jpg",
+   "notes": "日本盤DVD特別版（ワーナー）、日本語字幕あり。再発売が多く品番・発売年は要確認。クロード・ルルーシュ監督、アヌーク・エーメ／ジャン＝ルイ・トランティニャン出演。"
+  },
+  {
+   "id": "any-given-sunday",
+   "title": "エニイ・ギブン・サンデー",
+   "originalTitle": "ANY GIVEN SUNDAY",
+   "year": 1999,
+   "country": "アメリカ",
+   "genres": [
+    "スポーツ"
+   ],
+   "story": "プロフットボールチームのベテラン監督と選手たちの葛藤を描く。オリバー・ストーン監督、アル・パチーノ主演。",
+   "format": "DVD",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "any-given-sunday.jpg",
+   "notes": "日本盤DVD（JVBF-47034、2000年発売、ジュエルケース仕様）、日本語字幕あり。オリバー・ストーン監督、アル・パチーノ／キャメロン・ディアス出演。"
+  },
+  {
+   "id": "umizaru-limit-of-love-bluray",
+   "title": "海猿 LIMIT OF LOVE",
+   "originalTitle": "LIMIT OF LOVE 海猿",
+   "year": 2006,
+   "country": "日本",
+   "genres": [
+    "アクション"
+   ],
+   "story": "海上保安庁の潜水士・仙崎大輔が、転覆したフェリーからの救助に挑む。伊藤英明主演の海猿シリーズ劇場版第2作。",
+   "format": "ブルーレイ",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "umizaru-limit-of-love-bluray.jpg",
+   "notes": "日本盤ブルーレイ（PCXG-50027、2010年発売）、日本語字幕あり。No.35のDVD版とは別版（Blu-ray版）。"
+  },
+  {
+   "id": "umizaru-bluray",
+   "title": "海猿 ウミザル",
+   "originalTitle": "海猿 ウミザル",
+   "year": 2004,
+   "country": "日本",
+   "genres": [
+    "アクション"
+   ],
+   "story": "海上保安庁の潜水士を目指す若き海上保安官たちが、50日間の過酷な訓練に挑む。伊藤英明主演、海猿シリーズ劇場版第1作。",
+   "format": "ブルーレイ",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "umizaru-bluray.jpg",
+   "notes": "日本盤ブルーレイ（PCXG-50026、2010年発売）、日本語字幕あり。No.36のDVD版とは別版（Blu-ray版）。"
+  },
+  {
+   "id": "inugamike-no-ichizoku",
+   "title": "犬神家の一族",
+   "originalTitle": "THE INUGAMIS",
+   "year": 1976,
+   "country": "日本",
+   "genres": [
+    "サスペンス"
+   ],
+   "story": "信州の旧家・犬神家で相次ぐ怪死事件に、探偵・金田一耕助が挑む。市川崑監督、石坂浩二主演の横溝正史ミステリー。",
+   "format": "ブルーレイ",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "inugamike-no-ichizoku.jpg",
+   "notes": "日本盤ブルーレイ、1976年版、日本語字幕あり。2012年盤（DAXA-4250）と2019年角川映画 THE BEST盤（DAXA-91502）のどちらかは要確認。市川崑監督、横溝正史原作、石坂浩二主演。"
+  },
+  {
+   "id": "otokotachi-no-yamato",
+   "title": "男たちの大和 YAMATO",
+   "originalTitle": "OTOKO TACHI NO YAMATO",
+   "year": 2005,
+   "country": "日本",
+   "genres": [
+    "戦争"
+   ],
+   "story": "戦艦大和の最後の出撃と、乗り組んだ若き乗員たちの運命を描く。佐藤純彌監督、戦後60年記念作品。",
+   "format": "DVD",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "otokotachi-no-yamato.jpg",
+   "notes": "日本盤DVD通常版（DSTD-2566、2006年発売）。中古購入 ¥1,180（税込）。佐藤純彌監督、反町隆史／中村獅童出演。"
+  },
+  {
+   "id": "oblivion-4k",
+   "title": "オブリビオン",
+   "originalTitle": "OBLIVION",
+   "year": 2013,
+   "country": "アメリカ",
+   "genres": [
+    "SF"
+   ],
+   "story": "荒廃した地球でドローンの整備を任された男が、墜落船から救出した女性をきっかけに世界の真実を知る。トム・クルーズ主演。",
+   "format": "4K UHD",
+   "tags": [
+    "HDR"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "oblivion-4k.jpg",
+   "notes": "日本盤、4K ULTRA HD＋ブルーレイ2枚組（GNXF-2098、2016年発売）、HDR、日本語字幕・吹替あり。ジョセフ・コシンスキー監督、トム・クルーズ主演。"
+  },
+  {
+   "id": "1917",
+   "title": "1917 命をかけた伝令",
+   "originalTitle": "1917",
+   "year": 2019,
+   "country": "イギリス・アメリカ",
+   "genres": [
+    "戦争"
+   ],
+   "story": "第一次世界大戦下、攻撃中止の伝令を届けるため敵地を駆け抜ける2人の若き兵士をワンカット風に描く。サム・メンデス監督。",
+   "format": "ブルーレイ",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "1917.jpg",
+   "notes": "日本盤ブルーレイ（GNXF-2623、2021年発売）、日本語字幕・吹替あり。中古購入 ¥1,619（ブックオフ）。サム・メンデス監督。"
+  },
+  {
+   "id": "untouchables-4k",
+   "title": "アンタッチャブル",
+   "originalTitle": "THE UNTOUCHABLES",
+   "year": 1987,
+   "country": "アメリカ",
+   "genres": [
+    "アクション"
+   ],
+   "story": "禁酒法時代のシカゴで、財務省捜査官エリオット・ネスが仲間と共に暗黒街の帝王アル・カポネ逮捕に挑む。ブライアン・デ・パルマ監督。",
+   "format": "4K UHD",
+   "tags": [
+    "HDR"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "untouchables-4k.jpg",
+   "notes": "日本盤、4K ULTRA HD＋ブルーレイ2枚組（PJXF-1512、2022年発売）、HDR、日本語字幕・吹替あり（TV吹替2種も収録）。未開封。"
+  },
+  {
+   "id": "avatar-way-of-water-4k-ce",
+   "title": "アバター ウェイ・オブ・ウォーター 4K UHD コレクターズ・エディション",
+   "originalTitle": "AVATAR: THE WAY OF WATER",
+   "year": 2022,
+   "country": "アメリカ",
+   "genres": [
+    "SF"
+   ],
+   "story": "ナヴィになったジェイクと家族が、再び侵略してきた地球人から逃れて海の一族のもとに身を潜める。ジェームズ・キャメロン監督。",
+   "format": "4K UHD",
+   "tags": [
+    "HDR",
+    "3D"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "avatar-way-of-water-4k-ce.jpg",
+   "notes": "日本盤コレクターズ・エディション数量限定版（VWBS-7531、2024年発売）、6枚組（4K UHD 1枚＋3Dブルーレイ2枚＋ブルーレイ本編1枚＋特典ブルーレイ2枚）、ドルビービジョン、日本語字幕・吹替あり。デジスタック仕様。"
+  },
+  {
+   "id": "ocean-oasis",
+   "title": "オーシャン・オアシス",
+   "originalTitle": "OCEAN OASIS",
+   "year": 2000,
+   "country": "アメリカ",
+   "genres": [
+    "ドキュメンタリー"
+   ],
+   "story": "メキシコのコート海とバハ・カリフォルニア、二つの海の自然を描くIMAXドキュメンタリー",
+   "format": "ブルーレイ",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "ocean-oasis.jpg",
+   "notes": "IMAX上映作品、9ヶ国語版"
+  },
+  {
+   "id": "le-grand-bleu-bluray-box",
+   "title": "グラン・ブルー Blu-ray Box",
+   "originalTitle": "LE GRAND BLEU",
+   "year": 1988,
+   "country": "フランス",
+   "genres": [
+    "ドラマ"
+   ],
+   "story": "フリーダイビングに魅せられた2人のダイバーの友情と競争を描く",
+   "format": "ブルーレイ",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "le-grand-bleu-bluray-box.jpg",
+   "notes": "DVDアルティメットエディションとは別盤"
+  },
+  {
+   "id": "kaichu-zekkei-sekai",
+   "title": "海中絶景世界",
+   "originalTitle": "AMAZING BLUE IN THE WORLD",
+   "year": null,
+   "country": "日本",
+   "genres": [
+    "ドキュメンタリー"
+   ],
+   "story": "世界の海中絶景を映す映像作品",
+   "format": "ブルーレイ",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "kaichu-zekkei-sekai.jpg",
+   "notes": ""
+  },
+  {
+   "id": "kanojo-ga-mizugi-ni-kigaetara",
+   "title": "彼女が水着にきがえたら",
+   "originalTitle": "Urban Marine Resort Story",
+   "year": 1989,
+   "country": "日本",
+   "genres": [
+    "恋愛"
+   ],
+   "story": "ダイビングを舞台に、宝探しと恋を描くマリンリゾート映画",
+   "format": "ブルーレイ",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "kanojo-ga-mizugi-ni-kigaetara.jpg",
+   "notes": ""
+  },
+  {
+   "id": "the-thomas-crown-affair",
+   "title": "華麗なる賭け",
+   "originalTitle": "THE THOMAS CROWN AFFAIR",
+   "year": 1968,
+   "country": "アメリカ",
+   "genres": [
+    "犯罪"
+   ],
+   "story": "大富豪の銀行強盗と、それを追う女性保険調査員の駆け引き",
+   "format": "ブルーレイ",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "the-thomas-crown-affair.jpg",
+   "notes": ""
+  },
+  {
+   "id": "kaichu-yuei-into-the-sea",
+   "title": "海中遊泳 〜Into the Sea〜",
+   "originalTitle": "Into the Sea",
+   "year": null,
+   "country": "日本",
+   "genres": [
+    "ドキュメンタリー"
+   ],
+   "story": "海の映像に音楽を合わせたV-music作品",
+   "format": "ブルーレイ",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "kaichu-yuei-into-the-sea.jpg",
+   "notes": "NHKサービスセンター／BMG"
+  },
+  {
+   "id": "the-godfather-part-ii-4k",
+   "title": "ゴッドファーザー PART II",
+   "originalTitle": "The Godfather PART II",
+   "year": 1974,
+   "country": "アメリカ",
+   "genres": [
+    "犯罪"
+   ],
+   "story": "マイケルの栄華と孤独、若き日の父ヴィトーの台頭を並行して描く",
+   "format": "4K UHD",
+   "tags": [
+    "HDR"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "the-godfather-part-ii-4k.jpg",
+   "notes": "4K ULTRA HD + ブルーレイ"
+  },
+  {
+   "id": "the-godfather-coda-4k",
+   "title": "ゴッドファーザー 最終章",
+   "originalTitle": "Mario Puzo's The Godfather, Coda: The Death of Michael Corleone",
+   "year": 1990,
+   "country": "アメリカ",
+   "genres": [
+    "犯罪"
+   ],
+   "story": "老いたマイケルが罪の償いと後継者選びに揺れる最終章",
+   "format": "4K UHD",
+   "tags": [
+    "HDR"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "the-godfather-coda-4k.jpg",
+   "notes": "4K ULTRA HD + ブルーレイ"
+  },
+  {
+   "id": "coral-reef-3d",
+   "title": "コーラルリーフ 海底神秘の世界 3D",
+   "originalTitle": "Fascination CORAL REEF 3D",
+   "year": null,
+   "country": "ドイツ",
+   "genres": [
+    "ドキュメンタリー"
+   ],
+   "story": "サンゴ礁の海底世界を3Dで映すオーシャンドキュメンタリー",
+   "format": "ブルーレイ",
+   "tags": [
+    "3D"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "coral-reef-3d.jpg",
+   "notes": "Blu-ray 3D + ブルーレイ、1枚で3Dも2Dも再生可"
+  },
+  {
+   "id": "kong-skull-island-3d",
+   "title": "キングコング 髑髏島の巨神 3D",
+   "originalTitle": "KONG: SKULL ISLAND",
+   "year": 2017,
+   "country": "アメリカ",
+   "genres": [
+    "アクション"
+   ],
+   "story": "髑髏島に降り立った調査隊が巨大生物キングコングと遭遇する",
+   "format": "ブルーレイ",
+   "tags": [
+    "3D"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "kong-skull-island-3d.jpg",
+   "notes": "Blu-ray 3D + ブルーレイ"
+  }
+ ]
 }
