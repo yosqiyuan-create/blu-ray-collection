@@ -1,7 +1,7 @@
 {
  "app": "ブルーレイコレクション by Urushihara",
  "version": "1.1.1",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "items": [
   {
    "id": "world-war-z",
@@ -2009,6 +2009,213 @@
    "jpSubtitles": null,
    "image": "sade-bring-me-home-2011.jpg",
    "notes": ""
+  },
+  {
+   "id": "the-amazing-spider-man",
+   "title": "アメイジング・スパイダーマン",
+   "originalTitle": "THE AMAZING SPIDER-MAN",
+   "year": 2012,
+   "country": "アメリカ",
+   "genres": [
+    "アクション"
+   ],
+   "story": "蜘蛛に噛まれて力を得た青年ピーターが、トカゲ男と戦う",
+   "format": "ブルーレイ",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "the-amazing-spider-man.jpg",
+   "notes": ""
+  },
+  {
+   "id": "sanctum-3d",
+   "title": "サンクタム 3D",
+   "originalTitle": "SANCTUM",
+   "year": 2011,
+   "country": "オーストラリア",
+   "genres": [
+    "アクション"
+   ],
+   "story": "洞窟探検隊が洪水で閉じ込められ、脱出を図る",
+   "format": "ブルーレイ",
+   "tags": [
+    "3D"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "sanctum-3d.jpg",
+   "notes": "Blu-ray 3D + ブルーレイ、3枚組、未開封"
+  },
+  {
+   "id": "imax-space-station-3d",
+   "title": "IMAX スペース・ステーション 3D",
+   "originalTitle": "IMAX SPACE STATION 3D",
+   "year": 2002,
+   "country": "アメリカ",
+   "genres": [
+    "ドキュメンタリー"
+   ],
+   "story": "国際宇宙ステーションの建設を3Dで映すIMAX作品",
+   "format": "ブルーレイ",
+   "tags": [
+    "3D"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "imax-space-station-3d.jpg",
+   "notes": "ナレーション：トム・クルーズ"
+  },
+  {
+   "id": "jason-bourne-4k",
+   "title": "ジェイソン・ボーン",
+   "originalTitle": "JASON BOURNE",
+   "year": 2016,
+   "country": "アメリカ",
+   "genres": [
+    "アクション"
+   ],
+   "story": "記憶を取り戻した元工作員ボーンが、CIAの陰謀に立ち向かう",
+   "format": "4K UHD",
+   "tags": [
+    "HDR"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "jason-bourne-4k.jpg",
+   "notes": "4K ULTRA HD + ブルーレイ、2枚組、未開封"
+  },
+  {
+   "id": "star-wars-rise-of-skywalker-4k",
+   "title": "スター・ウォーズ／スカイウォーカーの夜明け",
+   "originalTitle": "STAR WARS: THE RISE OF SKYWALKER",
+   "year": 2019,
+   "country": "アメリカ",
+   "genres": [
+    "SF"
+   ],
+   "story": "レイたちが皇帝パルパティーンとの最終決戦に挑む",
+   "format": "4K UHD",
+   "tags": [
+    "HDR",
+    "3D"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "star-wars-rise-of-skywalker-4k.jpg",
+   "notes": "4K UHD + 3D + ブルーレイ、4枚組、初回限定アウターケース付き"
+  },
+  {
+   "id": "star-wars-last-jedi-4k",
+   "title": "スター・ウォーズ／最後のジェダイ",
+   "originalTitle": "STAR WARS: THE LAST JEDI",
+   "year": 2017,
+   "country": "アメリカ",
+   "genres": [
+    "SF"
+   ],
+   "story": "レイがルークに教えを請い、レジスタンスがファースト・オーダーと戦う",
+   "format": "4K UHD",
+   "tags": [
+    "HDR"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "star-wars-last-jedi-4k.jpg",
+   "notes": "4K UHD MovieNEX"
+  },
+  {
+   "id": "star-wars-original-trilogy-4k",
+   "title": "スター・ウォーズ オリジナル三部作",
+   "originalTitle": "STAR WARS IV A NEW HOPE / V THE EMPIRE STRIKES BACK / VI RETURN OF THE JEDI",
+   "year": null,
+   "country": "アメリカ",
+   "genres": [
+    "SF"
+   ],
+   "story": "新たなる希望、帝国の逆襲、ジェダイの帰還の3作品セット",
+   "format": "4K UHD",
+   "tags": [
+    "HDR"
+   ],
+   "storage": "買った盤",
+   "imported": true,
+   "importCountry": "オーストラリア",
+   "jpSubtitles": null,
+   "image": "star-wars-original-trilogy-4k.jpg",
+   "notes": "海外盤"
+  },
+  {
+   "id": "days-of-wine-and-roses",
+   "title": "酒とバラの日々",
+   "originalTitle": "DAYS OF WINE AND ROSES",
+   "year": 1962,
+   "country": "アメリカ",
+   "genres": [
+    "ドラマ"
+   ],
+   "story": "酒に溺れていく夫婦の姿を描く",
+   "format": "DVD",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "days-of-wine-and-roses.jpg",
+   "notes": ""
+  },
+  {
+   "id": "star-wars-prequel-trilogy-4k",
+   "title": "スター・ウォーズ プリクエル三部作",
+   "originalTitle": "STAR WARS I THE PHANTOM MENACE / II ATTACK OF THE CLONES / III REVENGE OF THE SITH",
+   "year": null,
+   "country": "アメリカ",
+   "genres": [
+    "SF"
+   ],
+   "story": "ファントム・メナス、クローンの攻撃、シスの復讐の3作品セット",
+   "format": "4K UHD",
+   "tags": [
+    "HDR"
+   ],
+   "storage": "買った盤",
+   "imported": true,
+   "importCountry": "オーストラリア",
+   "jpSubtitles": null,
+   "image": "star-wars-prequel-trilogy-4k.jpg",
+   "notes": "海外盤"
+  },
+  {
+   "id": "star-wars-force-awakens-3d",
+   "title": "スター・ウォーズ／フォースの覚醒 3D",
+   "originalTitle": "STAR WARS: THE FORCE AWAKENS",
+   "year": 2015,
+   "country": "アメリカ",
+   "genres": [
+    "SF"
+   ],
+   "story": "レイとフィンが、行方不明のルークを探す旅に出る",
+   "format": "ブルーレイ",
+   "tags": [
+    "3D"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "star-wars-force-awakens-3d.jpg",
+   "notes": "コレクターズ・エディション、Blu-ray 3D"
   }
  ]
 }
