@@ -1,4 +1,4 @@
-# ブルーレイコレクション by Urushihara v1.1.1
+# ブルーレイコレクション by Urushihara v1.2.0
 
 持っているブルーレイ・DVDを管理するPWAです。
 
@@ -32,6 +32,7 @@
 | story | 簡単なストーリー |
 | format | `4K UHD` / `ブルーレイ` / `DVD` |
 | tags | 特記タグの配列（`HDR`, `3D` など） |
+| audio | 音声：`Dolby Atmos` / `DTS:X` / `DTS-HD` / `Dolby TrueHD` / `ドルビーデジタル 5.1` / `DTS 5.1` / `ステレオ・モノラル` / `不明`（欄が無い作品は「不明」扱い） |
 | storage | `買った盤` / `焼いた盤` / `ISOファイル` |
 | imported / importCountry | 輸入盤なら `true` と国名 |
 | jpSubtitles | 日本語字幕 `true`（あり）/ `false`（なし）/ `null`（未記入） |

@@ -1,12 +1,19 @@
-/* ブルーレイコレクション by Urushihara v1.1.1 */
+/* ブルーレイコレクション by Urushihara v1.2.0 */
 'use strict';
 
 const APP_NAME = 'ブルーレイコレクション by Urushihara';
-const APP_VERSION = '1.1.1';
+const APP_VERSION = '1.2.0';
 const DATA_URL = 'data.json';
 const IMAGE_DIR = 'images/';
 const FORMATS = ['4K UHD', 'ブルーレイ', 'DVD'];
 const STORAGES = ['買った盤', '焼いた盤', 'ISOファイル'];
+const AUDIOS = ['Dolby Atmos', 'DTS:X', 'DTS-HD', 'Dolby TrueHD', 'ドルビーデジタル 5.1', 'DTS 5.1', 'ステレオ・モノラル', '不明'];
+// 音声の表記ゆれ（全角半角・大文字小文字・空白）を吸収して8種類のどれかにする。無い・合わない時は「不明」
+function normAudio(v) {
+  const key = x => String(x ?? '').normalize('NFKC').toLowerCase().replace(/\s/g, '');
+  const k = key(v);
+  return AUDIOS.find(a => key(a) === k) || '不明';
+}
 const LS_LOCAL = 'bdc.localItems';
 const LS_REMOTE = 'bdc.remoteCache';
 const LS_FILTER = 'bdc.filters';
@@ -35,7 +42,7 @@ function saveJSON(key, value) {
   catch (e) { showError('端末への保存に失敗しました（' + key + '）', e); }
 }
 function defaultFilters() {
-  return { q: '', genre: '', format: '', tag: '', country: '', storage: '', importedOnly: false, sort: 'order' };
+  return { q: '', genre: '', format: '', tag: '', country: '', storage: '', audio: '', importedOnly: false, sort: 'order' };
 }
 function fmtTime(d) {
   if (!d) return '';
@@ -125,6 +132,7 @@ function normalize(raw, i) {
     format: String(it.format || '').trim(),
     tags: splitList(it.tags),
     storage: String(it.storage || '').trim(),
+    audio: normAudio(it.audio),
     imported: it.imported === true || it.imported === 'true',
     importCountry: String(it.importCountry || '').trim(),
     jpSubtitles: jp,
@@ -220,6 +228,7 @@ function applyFilters(items) {
     if (f.tag && !it.tags.includes(f.tag)) return false;
     if (f.country && it.country !== f.country) return false;
     if (f.storage && it.storage !== f.storage) return false;
+    if (f.audio && it.audio !== f.audio) return false;
     if (f.importedOnly && !it.imported) return false;
     return true;
   });
@@ -271,6 +280,9 @@ function renderList() {
       <input id="q" class="search" type="search" placeholder="タイトルで検索" value="${esc(f.q)}" autocomplete="off">
       <button id="btn-filter" class="btn-small ${state.showFilters || nf ? '' : 'btn-ghost'}" type="button">絞り込み${nf ? `（${nf}）` : ''}</button>
     </div>
+    <div class="audio-bar" id="audio-bar">
+      ${['', ...AUDIOS].map(a => `<button type="button" class="chip${(f.audio || '') === a ? ' on' : ''}" data-audio="${esc(a)}">${a ? esc(a) : '全部'}</button>`).join('')}
+    </div>
     <div id="filters" class="filters" ${state.showFilters ? '' : 'hidden'}>
       ${chipsHTML('genre', 'ジャンル', genres, f.genre)}
       ${chipsHTML('country', '製作国', countries, f.country)}
@@ -293,7 +305,7 @@ function renderList() {
     saveJSON(LS_FILTER, state.filters);
     const list = applyFilters(items);
     const total = items.length;
-    $('#count').innerHTML = (list.length === total && !norm(f.q) && !activeFilterCount())
+    $('#count').innerHTML = (list.length === total && !norm(f.q) && !activeFilterCount() && !f.audio)
       ? `登録数 <b>${total}</b> 件`
       : `登録数 <b>${total}</b> 件中 <b>${list.length}</b> 件を表示`;
     $('#grid').innerHTML = list.length ? list.map(it => `
@@ -323,6 +335,11 @@ function renderList() {
     $('#filters').querySelectorAll(`.chip[data-k="${k}"]`).forEach(c => c.classList.toggle('on', c.dataset.v === f[k]));
     update();
   }));
+  $('#audio-bar').querySelectorAll('.chip').forEach(chip => chip.addEventListener('click', () => {
+    f.audio = chip.dataset.audio; // 「全部」は空
+    $('#audio-bar').querySelectorAll('.chip').forEach(c => c.classList.toggle('on', c === chip));
+    update();
+  }));
   $('#importedOnly').addEventListener('change', e => { f.importedOnly = e.target.checked; update(); });
   $('#btn-clear').addEventListener('click', () => {
     state.filters = defaultFilters(); saveJSON(LS_FILTER, state.filters); renderList();
@@ -345,6 +362,7 @@ function renderDetail(id) {
     ['ジャンル', it.genres.length ? esc(it.genres.join('／')) : '—'],
     ['種別', esc(it.format) || '—'],
     ['特記タグ', it.tags.length ? esc(it.tags.join('／')) : '—'],
+    ['音声', esc(it.audio)],
     ['保管形態', esc(it.storage) || '—'],
     ['輸入盤', imp],
     ['日本語字幕', jp],
@@ -402,6 +420,7 @@ function renderForm(id) {
           <label>種別<select name="format">${FORMATS.map(v => `<option${v === it.format ? ' selected' : ''}>${v}</option>`).join('')}</select></label>
           <label>保管形態<select name="storage">${STORAGES.map(v => `<option${v === it.storage ? ' selected' : ''}>${v}</option>`).join('')}</select></label>
         </div>
+        <label>音声<select name="audio">${AUDIOS.map(v => `<option${v === it.audio ? ' selected' : ''}>${esc(v)}</option>`).join('')}</select></label>
         <label>特記タグ</label>
         <div class="inline">${knownTags.map(t => `<label><input type="checkbox" name="tag" value="${esc(t)}"${it.tags.includes(t) ? ' checked' : ''}>${esc(t)}</label>`).join('')}</div>
         <label>新しいタグ（、区切り・例 HDR、3D）<input type="text" name="tagOther" value="${esc(otherTags)}"></label>
@@ -424,7 +443,7 @@ function renderForm(id) {
       title: fd.get('title'), originalTitle: fd.get('originalTitle'), year: fd.get('year'),
       country: fd.get('country'),
       genres: fd.getAll('genre').concat(splitList(fd.get('genreOther'))),
-      story: fd.get('story'), format: fd.get('format'), storage: fd.get('storage'),
+      story: fd.get('story'), format: fd.get('format'), storage: fd.get('storage'), audio: fd.get('audio'),
       tags: fd.getAll('tag').concat(splitList(fd.get('tagOther'))),
       imported: fd.get('imported') === 'on', importCountry: fd.get('importCountry'),
       jpSubtitles: fd.get('jp') === '' ? null : fd.get('jp'),
