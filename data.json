@@ -4090,6 +4090,216 @@
       "jpSubtitles": null,
       "image": "yomigaeru-kinro.jpg",
       "notes": "松田優作主演。音声補足: リニアPCMステレオ"
+    },
+    {
+      "id": "yaju-shisubeshi",
+      "title": "野獣死すべし",
+      "originalTitle": "野獣死すべし",
+      "year": 1980,
+      "country": "日本",
+      "genres": [
+        "犯罪"
+      ],
+      "story": "戦場カメラマン出身の伊達邦彦が銀行強盗を重ね、野獣のような凶暴さを露わにしていく",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "yaju-shisubeshi.jpg",
+      "notes": "松田優作主演。音声は版により異なるため不明"
+    },
+    {
+      "id": "das-boot-directors-cut",
+      "title": "U・ボート ディレクターズ・カット",
+      "originalTitle": "DAS BOOT",
+      "year": 1981,
+      "country": "西ドイツ",
+      "genres": [
+        "戦争"
+      ],
+      "story": "第二次大戦下、ドイツ海軍Uボート乗組員たちの極限の戦いと人間ドラマを描く",
+      "format": "ブルーレイ",
+      "audio": "ドルビーデジタル 5.1",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "das-boot-directors-cut.jpg",
+      "notes": "ディレクターズ・カット。音声補足: 独語ドルビーデジタル5.1ch、日本語吹替ドルビーデジタル2.0ch"
+    },
+    {
+      "id": "lord-of-the-rings-trilogy-4k-de",
+      "title": "ロード・オブ・ザ・リング トリロジー",
+      "originalTitle": "THE LORD OF THE RINGS: THE MOTION PICTURE TRILOGY",
+      "year": 2001,
+      "country": "ニュージーランド・アメリカ",
+      "genres": [
+        "ファンタジー"
+      ],
+      "story": "フロドらが一つの指輪を滅びの山へ運ぶ旅を描く三部作",
+      "format": "4K UHD",
+      "audio": "Dolby Atmos",
+      "tags": [
+        "HDR"
+      ],
+      "storage": "買った盤",
+      "imported": true,
+      "importCountry": "ドイツ",
+      "jpSubtitles": false,
+      "image": "lord-of-the-rings-trilogy-4k-de.jpg",
+      "notes": "ドイツ盤4K UHD、劇場版＋エクステンデッド・エディション、9枚組、HDR。日本語字幕なし。音声補足: 英語Dolby Atmos"
+    },
+    {
+      "id": "2012-4k",
+      "title": "2012",
+      "originalTitle": "2012",
+      "year": 2009,
+      "country": "アメリカ",
+      "genres": [
+        "アクション"
+      ],
+      "story": "マヤ暦の予言通り地球規模の大災害が襲い、家族が生き延びようとする",
+      "format": "4K UHD",
+      "audio": "Dolby Atmos",
+      "tags": [
+        "HDR"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "2012-4k.jpg",
+      "notes": "4K ULTRA HD＋ブルーレイ、HDR。音声補足: ドルビーTrueHDドルビーアトモス"
+    },
+    {
+      "id": "narnia-dawn-treader-3d",
+      "title": "ナルニア国物語 第3章 アスラン王と魔法の島 3D",
+      "originalTitle": "THE CHRONICLES OF NARNIA: THE VOYAGE OF THE DAWN TREADER",
+      "year": 2010,
+      "country": "アメリカ・イギリス",
+      "genres": [
+        "ファンタジー"
+      ],
+      "story": "エドマンドとルーシーがカスピアン王子と船で航海し、アスランとの再会を目指す",
+      "format": "ブルーレイ",
+      "audio": "DTS-HD",
+      "tags": [
+        "3D"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "narnia-dawn-treader-3d.jpg",
+      "notes": "Blu-ray 3D＋Blu-ray＋DVD＋デジタルコピー。音声補足: 英語DTS-HD Master Audio 5.1ch、日本語DTS 5.1ch"
+    },
+    {
+      "id": "ningen-no-shomei",
+      "title": "人間の証明",
+      "originalTitle": "人間の証明",
+      "year": 1977,
+      "country": "日本",
+      "genres": [
+        "サスペンス"
+      ],
+      "story": "東京で死んだ黒人青年の残した言葉を手がかりに、棟居刑事らが事件と親子の愛の真相を追う",
+      "format": "ブルーレイ",
+      "audio": "ステレオ・モノラル",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": false,
+      "image": "ningen-no-shomei.jpg",
+      "notes": "松田優作主演、未開封。音声補足: 日本語リニアPCMモノラル"
+    },
+    {
+      "id": "notting-hill",
+      "title": "ノッティングヒルの恋人",
+      "originalTitle": "NOTTING HILL",
+      "year": 1999,
+      "country": "イギリス・アメリカ",
+      "genres": [
+        "恋愛"
+      ],
+      "story": "ロンドンで旅行書店を営む男が、店を訪れたハリウッド女優と恋に落ちる",
+      "format": "ブルーレイ",
+      "audio": "DTS-HD",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "notting-hill.jpg",
+      "notes": "ユニバーサル シネマ・コレクション。音声補足: 英語DTS-HD Master Audio 5.1ch"
+    },
+    {
+      "id": "sound-journey-new-york",
+      "title": "Sound Journey NEW YORK",
+      "originalTitle": "SOUND JOURNEY NEW YORK",
+      "year": 2002,
+      "country": "日本",
+      "genres": [
+        "ドキュメンタリー"
+      ],
+      "story": "ニューヨークの夜景映像に岩代太郎の音楽を重ねたヒーリングDVD",
+      "format": "DVD",
+      "audio": "不明",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": false,
+      "image": "sound-journey-new-york.jpg",
+      "notes": "岩代太郎、manhattan night view。5.1chサラウンド表記あるが形式不明"
+    },
+    {
+      "id": "nature-3d",
+      "title": "ネイチャー 3D",
+      "originalTitle": "ENCHANTED KINGDOM",
+      "year": 2014,
+      "country": "イギリス",
+      "genres": [
+        "ドキュメンタリー"
+      ],
+      "story": "BBC EARTHがアフリカの自然領域を旅し、野生動物と大自然を描く",
+      "format": "ブルーレイ",
+      "audio": "Dolby Atmos",
+      "tags": [
+        "3D"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "nature-3d.jpg",
+      "notes": "BBC EARTH、Blu-ray 3D＋Blu-ray。音声補足: 英語Dolby Atmos、日本語ドルビーTrueHD 5.1ch"
+    },
+    {
+      "id": "nightmare-before-christmas-3d",
+      "title": "ナイトメアー・ビフォア・クリスマス 3D",
+      "originalTitle": "TIM BURTON'S THE NIGHTMARE BEFORE CHRISTMAS",
+      "year": 1993,
+      "country": "アメリカ",
+      "genres": [
+        "アニメ"
+      ],
+      "story": "ハロウィン・タウンの王ジャックが自分たちでクリスマスを執り行おうとして大騒動を起こす",
+      "format": "ブルーレイ",
+      "audio": "Dolby TrueHD",
+      "tags": [
+        "3D"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "nightmare-before-christmas-3d.jpg",
+      "notes": "Blu-ray 3D＋Blu-ray。音声補足: 英語ドルビーTrueHD 7.1ch、日本語DTS-HD Master Audio 5.1ch"
     }
   ]
 }
