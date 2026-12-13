@@ -1,8 +1,8 @@
-/* ブルーレイコレクション by Urushihara v1.2.0 */
+/* ブルーレイコレクション by Urushihara v1.2.1 */
 'use strict';
 
 const APP_NAME = 'ブルーレイコレクション by Urushihara';
-const APP_VERSION = '1.2.0';
+const APP_VERSION = '1.2.1';
 const DATA_URL = 'data.json';
 const IMAGE_DIR = 'images/';
 const FORMATS = ['4K UHD', 'ブルーレイ', 'DVD'];
@@ -240,7 +240,7 @@ function applyFilters(items) {
 }
 function activeFilterCount() {
   const f = state.filters;
-  return ['genre', 'format', 'tag', 'country', 'storage'].filter(k => f[k]).length + (f.importedOnly ? 1 : 0);
+  return ['genre', 'format', 'tag', 'country', 'storage', 'audio'].filter(k => f[k]).length + (f.importedOnly ? 1 : 0);
 }
 // データから選択肢を自動生成：件数の多い順、同数なら五十音順
 function countValues(items, pick) {
@@ -271,6 +271,9 @@ function renderList() {
   [['genre', genres], ['country', countries], ['tag', tags]].forEach(([k, list]) => {
     if (f[k] && !list.some(o => o.value === f[k])) f[k] = '';
   });
+  // 音声：データにある種類だけを、件数の多い順で（ジャンルと同じ）
+  const audios = countValues(items, i => i.audio);
+  if (f.audio && !audios.some(o => o.value === f.audio)) f.audio = '';
   const formats = uniq(FORMATS.concat(items.map(i => i.format).filter(Boolean)));
   const storages = STORAGES;
   const nf = activeFilterCount();
@@ -280,13 +283,11 @@ function renderList() {
       <input id="q" class="search" type="search" placeholder="タイトルで検索" value="${esc(f.q)}" autocomplete="off">
       <button id="btn-filter" class="btn-small ${state.showFilters || nf ? '' : 'btn-ghost'}" type="button">絞り込み${nf ? `（${nf}）` : ''}</button>
     </div>
-    <div class="audio-bar" id="audio-bar">
-      ${['', ...AUDIOS].map(a => `<button type="button" class="chip${(f.audio || '') === a ? ' on' : ''}" data-audio="${esc(a)}">${a ? esc(a) : '全部'}</button>`).join('')}
-    </div>
     <div id="filters" class="filters" ${state.showFilters ? '' : 'hidden'}>
       ${chipsHTML('genre', 'ジャンル', genres, f.genre)}
       ${chipsHTML('country', '製作国', countries, f.country)}
       ${chipsHTML('tag', '特記タグ', tags, f.tag)}
+      ${chipsHTML('audio', '音声', audios, f.audio)}
       <label>種別<select data-k="format">${options(formats, f.format, 'すべて')}</select></label>
       <label>保管形態<select data-k="storage">${options(storages, f.storage, 'すべて')}</select></label>
       <label>並び順<select data-k="sort">
@@ -305,7 +306,7 @@ function renderList() {
     saveJSON(LS_FILTER, state.filters);
     const list = applyFilters(items);
     const total = items.length;
-    $('#count').innerHTML = (list.length === total && !norm(f.q) && !activeFilterCount() && !f.audio)
+    $('#count').innerHTML = (list.length === total && !norm(f.q) && !activeFilterCount())
       ? `登録数 <b>${total}</b> 件`
       : `登録数 <b>${total}</b> 件中 <b>${list.length}</b> 件を表示`;
     $('#grid').innerHTML = list.length ? list.map(it => `
@@ -333,11 +334,6 @@ function renderList() {
     const k = chip.dataset.k, v = chip.dataset.v;
     f[k] = f[k] === v ? '' : v; // もう一度押すと解除
     $('#filters').querySelectorAll(`.chip[data-k="${k}"]`).forEach(c => c.classList.toggle('on', c.dataset.v === f[k]));
-    update();
-  }));
-  $('#audio-bar').querySelectorAll('.chip').forEach(chip => chip.addEventListener('click', () => {
-    f.audio = chip.dataset.audio; // 「全部」は空
-    $('#audio-bar').querySelectorAll('.chip').forEach(c => c.classList.toggle('on', c === chip));
     update();
   }));
   $('#importedOnly').addEventListener('change', e => { f.importedOnly = e.target.checked; update(); });
@@ -574,22 +570,60 @@ function rerenderKeepScroll() {
 }
 
 /* ---------- 起動 ---------- */
-async function reload() {
+// データだけ読み直す（画面に戻ってきた時など）
+async function reloadData() {
+  await loadRemote();
+  state.local = loadJSON(LS_LOCAL, state.local); // 端末の追加分は消さない
+  rerenderKeepScroll();
+}
+
+// 「更新」ボタン：アプリ本体も最新にする
+// 1) サーバーから最新の index.html を取れるか確認（オフラインなら中止してデータだけ読み直す）
+// 2) Service Worker を解除し、古いキャッシュをすべて削除
+// 3) アプリのファイルをブラウザのキャッシュを通さず取り直す
+// 4) ページを読み直す → 起動時に data.json も読み直し、新しい Service Worker を登録
+// ※ 端末で追加したデータ（localStorage）は消さない
+const LS_UPDATE = 'bdc.updateFrom';
+async function updateApp() {
   const btn = $('#btn-reload');
-  btn.disabled = true; btn.textContent = '読込中';
+  btn.disabled = true; btn.textContent = '更新中';
+  setStatus('アプリとデータを更新しています…', true);
+  const base = location.href.split('#')[0].split('?')[0];
   try {
-    await loadRemote();
-    state.local = loadJSON(LS_LOCAL, state.local); // 端末の追加分は消さない
-    rerenderKeepScroll();
-    if (navigator.serviceWorker && navigator.serviceWorker.getRegistration) {
-      navigator.serviceWorker.getRegistration().then(r => r && r.update()).catch(() => {});
+    let html;
+    try {
+      const res = await fetch(base + '?t=' + Date.now(), { cache: 'reload' });
+      if (!res.ok) throw new Error(`HTTP ${res.status} ${res.statusText}`);
+      html = await res.text();
+    } catch (e) {
+      const err = new Error('サーバーに接続できないため、アプリの更新を中止しました（データの読み直しのみ行います）: ' + (e.message || e));
+      showError('アプリの更新エラー', err);
+      await reloadData();
+      return;
     }
-  } finally { btn.disabled = false; btn.textContent = '更新'; }
+    if ('serviceWorker' in navigator) {
+      const regs = await navigator.serviceWorker.getRegistrations();
+      await Promise.all(regs.map(r => r.unregister()));
+    }
+    if (window.caches) {
+      const keys = await caches.keys();
+      await Promise.all(keys.map(k => caches.delete(k)));
+    }
+    // 新しい index.html が使うファイルを、ブラウザのキャッシュを通さず取り直す
+    const assets = new Set(['index.html', 'sw.js', 'manifest.webmanifest']);
+    html.replace(/(?:src|href)="([^"#:]+\.(?:js|css)(?:\?[^"]*)?)"/g, (_, u) => { assets.add(u); return _; });
+    await Promise.all([...assets].map(u => fetch(new URL(u, base), { cache: 'reload' }).catch(() => {})));
+    try { sessionStorage.setItem(LS_UPDATE, APP_VERSION); } catch (_) {}
+    location.reload();
+  } catch (e) {
+    showError('アプリの更新エラー', e);
+    btn.disabled = false; btn.textContent = '更新';
+  }
 }
 
 document.addEventListener('DOMContentLoaded', async () => {
   $('#app-version').textContent = 'v' + APP_VERSION;
-  $('#btn-reload').addEventListener('click', reload);
+  $('#btn-reload').addEventListener('click', updateApp);
   $('#btn-copy-error').addEventListener('click', async () => {
     const ok = await copyText($('#error-text').value);
     $('#btn-copy-error').textContent = ok ? 'コピーしました' : '手動で選択してください';
@@ -600,12 +634,21 @@ document.addEventListener('DOMContentLoaded', async () => {
   window.addEventListener('hashchange', route);
   // ホーム画面から再度開いた時も最新を読む
   document.addEventListener('visibilitychange', () => {
-    if (document.visibilityState === 'visible' && state.loadedAt && Date.now() - state.loadedAt.getTime() > 5 * 60 * 1000) reload();
+    if (document.visibilityState === 'visible' && state.loadedAt && Date.now() - state.loadedAt.getTime() > 5 * 60 * 1000) reloadData();
   });
   $('#view').innerHTML = '<div class="empty">読み込み中…</div>';
   await loadRemote();
   route();
+  // 「更新」ボタンからの再読み込みなら、結果（バージョン）を表示
+  let from = null;
+  try { from = sessionStorage.getItem(LS_UPDATE); sessionStorage.removeItem(LS_UPDATE); } catch (_) {}
+  if (from) {
+    const data = state.fromCache ? 'データは前回のものを表示中' : `データも最新（${state.remote.length + state.local.length} 件）`;
+    setStatus(from === APP_VERSION
+      ? `アプリは最新です（v${APP_VERSION}）。${data}`
+      : `アプリを v${from} から v${APP_VERSION} に更新しました。${data}`, true);
+  }
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
-    navigator.serviceWorker.register('sw.js').catch(e => showError('Service Worker の登録に失敗しました', e));
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(e => showError('Service Worker の登録に失敗しました', e));
   }
 });
