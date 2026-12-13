@@ -3017,6 +3017,208 @@
       "jpSubtitles": null,
       "image": "alien-adventure.jpg",
       "notes": "海外盤、IMAX作品"
+    },
+    {
+      "id": "biohazard-4-afterlife-3d",
+      "title": "バイオハザードIV アフターライフ IN 3D",
+      "originalTitle": "RESIDENT EVIL: AFTERLIFE",
+      "year": 2010,
+      "country": "アメリカ",
+      "genres": [
+        "ホラー"
+      ],
+      "story": "アンブレラ社と戦うアリスが、生存者たちと脱出を目指す",
+      "format": "ブルーレイ",
+      "tags": [
+        "3D"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "biohazard-4-afterlife-3d.jpg",
+      "notes": "Blu-ray 3D"
+    },
+    {
+      "id": "healing-islands-ishigaki-taketomi",
+      "title": "Healing Islands 石垣島・竹富島",
+      "originalTitle": "HEALING ISLANDS",
+      "year": null,
+      "country": "日本",
+      "genres": [
+        "ドキュメンタリー"
+      ],
+      "story": "石垣島と竹富島の風景を収めたヒーリング映像",
+      "format": "DVD",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "healing-islands-ishigaki-taketomi.jpg",
+      "notes": "リラクシーズ、5.1chサラウンド。No.23のブルーレイとは別"
+    },
+    {
+      "id": "predator-3d",
+      "title": "プレデター 3D",
+      "originalTitle": "PREDATOR",
+      "year": 1987,
+      "country": "アメリカ",
+      "genres": [
+        "SF"
+      ],
+      "story": "ジャングルで特殊部隊が、姿なき狩猟者プレデターに狙われる",
+      "format": "ブルーレイ",
+      "tags": [
+        "3D"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "predator-3d.jpg",
+      "notes": "Blu-ray 3D＋ブルーレイ。No.92のBOX収録版とは別"
+    },
+    {
+      "id": "passengers-3d",
+      "title": "パッセンジャー IN 3D",
+      "originalTitle": "PASSENGERS",
+      "year": 2016,
+      "country": "アメリカ",
+      "genres": [
+        "SF"
+      ],
+      "story": "宇宙船で目覚めた男女が、船の危機に立ち向かう",
+      "format": "ブルーレイ",
+      "tags": [
+        "3D"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "passengers-3d.jpg",
+      "notes": "Blu-ray 3D"
+    },
+    {
+      "id": "beverly-hills-cop-collection",
+      "title": "ビバリーヒルズ・コップ ベストバリューコレクション",
+      "originalTitle": "BEVERLY HILLS COP 3 MOVIE COLLECTION",
+      "year": null,
+      "country": "アメリカ",
+      "genres": [
+        "コメディ"
+      ],
+      "story": "デトロイトの刑事アクセル・フォーリーがビバリーヒルズで大暴れする3作品集",
+      "format": "ブルーレイ",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "beverly-hills-cop-collection.jpg",
+      "notes": "ブルーレイ3枚組、デジタルリマスター版"
+    },
+    {
+      "id": "pacific-rim-3d",
+      "title": "パシフィック・リム 3D",
+      "originalTitle": "PACIFIC RIM",
+      "year": 2013,
+      "country": "アメリカ",
+      "genres": [
+        "SF"
+      ],
+      "story": "巨大ロボット・イェーガーが怪獣カイジュウと戦う",
+      "format": "ブルーレイ",
+      "tags": [
+        "3D"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "pacific-rim-3d.jpg",
+      "notes": "3D&2Dブルーレイセット3枚組、初回数量限定生産"
+    },
+    {
+      "id": "hobbit-desolation-of-smaug-3d",
+      "title": "ホビット 竜に奪われた王国 3D",
+      "originalTitle": "THE HOBBIT: THE DESOLATION OF SMAUG",
+      "year": 2013,
+      "country": "アメリカ",
+      "genres": [
+        "ファンタジー"
+      ],
+      "story": "ビルボとドワーフたちが、竜スマウグの待つ孤山を目指す",
+      "format": "ブルーレイ",
+      "tags": [
+        "3D"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "hobbit-desolation-of-smaug-3d.jpg",
+      "notes": "Blu-ray 3D。海外盤かどうか要確認"
+    },
+    {
+      "id": "pirates-caribbean-worlds-end",
+      "title": "パイレーツ・オブ・カリビアン ワールド・エンド",
+      "originalTitle": "PIRATES OF THE CARIBBEAN: AT WORLD'S END",
+      "year": 2007,
+      "country": "アメリカ",
+      "genres": [
+        "アドベンチャー"
+      ],
+      "story": "ジャック・スパロウ救出と、世界の果てでの海賊たちの決戦",
+      "format": "ブルーレイ",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "pirates-caribbean-worlds-end.jpg",
+      "notes": "ブルーレイ2枚組、未開封"
+    },
+    {
+      "id": "in-the-heart-of-the-sea-3d",
+      "title": "白鯨との闘い 3D",
+      "originalTitle": "IN THE HEART OF THE SEA",
+      "year": 2015,
+      "country": "アメリカ",
+      "genres": [
+        "ドラマ"
+      ],
+      "story": "巨大な白鯨に襲われた捕鯨船の乗組員たちの漂流",
+      "format": "ブルーレイ",
+      "tags": [
+        "3D"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "in-the-heart-of-the-sea-3d.jpg",
+      "notes": "Blu-ray 3D＋ブルーレイ、2枚組"
+    },
+    {
+      "id": "the-fly-1958",
+      "title": "蝿男の恐怖",
+      "originalTitle": "THE FLY",
+      "year": 1958,
+      "country": "アメリカ",
+      "genres": [
+        "ホラー"
+      ],
+      "story": "物質転送実験で蝿と混ざってしまった科学者の悲劇",
+      "format": "DVD",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "the-fly-1958.jpg",
+      "notes": ""
     }
   ]
 }
