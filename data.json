@@ -3617,6 +3617,88 @@
    "jpSubtitles": null,
    "image": "first-man-4k.jpg",
    "notes": "4K ULTRA HD＋ブルーレイ、HDR"
+  },
+  {
+   "id": "blade-runner-final-cut-4k",
+   "title": "ブレードランナー ファイナル・カット",
+   "originalTitle": "BLADE RUNNER: THE FINAL CUT",
+   "year": 1982,
+   "country": "アメリカ",
+   "genres": [
+    "SF"
+   ],
+   "story": "近未来ロサンゼルスで、逃亡レプリカントを追う捜査官デッカードの物語",
+   "format": "4K UHD",
+   "tags": [
+    "HDR"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "blade-runner-final-cut-4k.jpg",
+   "notes": "4K ULTRA HD＋ブルーレイ、2枚組、HDR"
+  },
+  {
+   "id": "saving-private-ryan-4k",
+   "title": "プライベート・ライアン",
+   "originalTitle": "SAVING PRIVATE RYAN",
+   "year": 1998,
+   "country": "アメリカ",
+   "genres": [
+    "戦争"
+   ],
+   "story": "ノルマンディー上陸後、行方不明のライアン二等兵を探す救出部隊の物語",
+   "format": "4K UHD",
+   "tags": [
+    "HDR"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "saving-private-ryan-4k.jpg",
+   "notes": "4K ULTRA HD＋ブルーレイ、製作20周年記念、HDR"
+  },
+  {
+   "id": "hakkodasan-4k-remaster",
+   "title": "八甲田山",
+   "originalTitle": "八甲田山",
+   "year": 1977,
+   "country": "日本",
+   "genres": [
+    "戦争"
+   ],
+   "story": "厳冬の八甲田山で雪中行軍を行った陸軍二連隊の運命を描く",
+   "format": "ブルーレイ",
+   "tags": [],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": null,
+   "image": "hakkodasan-4k-remaster.jpg",
+   "notes": "4Kデジタルリマスター版ブルーレイ"
+  },
+  {
+   "id": "back-to-the-future-trilogy-35th-4k",
+   "title": "バック・トゥ・ザ・フューチャー トリロジー",
+   "originalTitle": "BACK TO THE FUTURE: THE ULTIMATE TRILOGY",
+   "year": 1985,
+   "country": "アメリカ",
+   "genres": [
+    "SF"
+   ],
+   "story": "デロリアンで過去と未来を行き来するマーティとドクの三部作",
+   "format": "4K UHD",
+   "tags": [
+    "HDR"
+   ],
+   "storage": "買った盤",
+   "imported": false,
+   "importCountry": "",
+   "jpSubtitles": true,
+   "image": "back-to-the-future-trilogy-35th-4k.jpg",
+   "notes": "35thアニバーサリー・エディション、4K ULTRA HD＋ブルーレイ、7枚組、HDR"
   }
  ]
 }
