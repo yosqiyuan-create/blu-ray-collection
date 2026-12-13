@@ -3219,6 +3219,206 @@
       "jpSubtitles": null,
       "image": "the-fly-1958.jpg",
       "notes": ""
+    },
+    {
+      "id": "mummy-trilogy",
+      "title": "ハムナプトラ トリロジー",
+      "originalTitle": "THE MUMMY TRILOGY",
+      "year": 1999,
+      "country": "アメリカ",
+      "genres": [
+        "アドベンチャー"
+      ],
+      "story": "古代エジプトのミイラと戦う冒険家リックの三部作",
+      "format": "ブルーレイ",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": true,
+      "importCountry": "イギリス",
+      "jpSubtitles": null,
+      "image": "mummy-trilogy.jpg",
+      "notes": "Blu-ray BOX、海外盤、ハムナプトラ1〜3収録"
+    },
+    {
+      "id": "platoon",
+      "title": "プラトーン",
+      "originalTitle": "PLATOON",
+      "year": 1986,
+      "country": "アメリカ",
+      "genres": [
+        "戦争"
+      ],
+      "story": "ベトナム戦争の最前線に送られた若い兵士の体験",
+      "format": "ブルーレイ",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "platoon.jpg",
+      "notes": "未開封"
+    },
+    {
+      "id": "papillon-1973",
+      "title": "パピヨン",
+      "originalTitle": "PAPILLON",
+      "year": 1973,
+      "country": "アメリカ",
+      "genres": [
+        "ドラマ"
+      ],
+      "story": "無実の罪で終身刑となった男の脱獄への執念",
+      "format": "ブルーレイ",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "papillon-1973.jpg",
+      "notes": "初回限定、アウターケース付き"
+    },
+    {
+      "id": "mad-max-fury-road-3d",
+      "title": "マッドマックス 怒りのデス・ロード 3D",
+      "originalTitle": "MAD MAX: FURY ROAD",
+      "year": 2015,
+      "country": "オーストラリア",
+      "genres": [
+        "アクション"
+      ],
+      "story": "荒廃した世界で独裁者から逃げる女戦士とマックスの疾走",
+      "format": "ブルーレイ",
+      "tags": [
+        "3D"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "mad-max-fury-road-3d.jpg",
+      "notes": "Blu-ray 3D＋ブルーレイ"
+    },
+    {
+      "id": "fukkatsu-no-hi",
+      "title": "復活の日",
+      "originalTitle": "VIRUS",
+      "year": 1980,
+      "country": "日本",
+      "genres": [
+        "SF"
+      ],
+      "story": "ウイルスで人類が滅びゆく中、南極に残された人々",
+      "format": "ブルーレイ",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "fukkatsu-no-hi.jpg",
+      "notes": "未開封"
+    },
+    {
+      "id": "botan-doro",
+      "title": "牡丹燈籠",
+      "originalTitle": "BOTAN DORO",
+      "year": 1968,
+      "country": "日本",
+      "genres": [
+        "ホラー"
+      ],
+      "story": "死んだ恋人の幽霊が牡丹燈籠を提げて通う怪談",
+      "format": "DVD",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "botan-doro.jpg",
+      "notes": ""
+    },
+    {
+      "id": "bourne-ultimatum-4k",
+      "title": "ボーン・アルティメイタム",
+      "originalTitle": "THE BOURNE ULTIMATUM",
+      "year": 2007,
+      "country": "アメリカ",
+      "genres": [
+        "アクション"
+      ],
+      "story": "記憶を失った暗殺者ボーンが組織と対決する",
+      "format": "4K UHD",
+      "tags": [
+        "HDR"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "bourne-ultimatum-4k.jpg",
+      "notes": "4K ULTRA HD＋ブルーレイ"
+    },
+    {
+      "id": "bourne-supremacy-4k",
+      "title": "ボーン・スプレマシー",
+      "originalTitle": "THE BOURNE SUPREMACY",
+      "year": 2004,
+      "country": "アメリカ",
+      "genres": [
+        "アクション"
+      ],
+      "story": "濡れ衣を着せられたボーンが真犯人を追う",
+      "format": "4K UHD",
+      "tags": [
+        "HDR"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "bourne-supremacy-4k.jpg",
+      "notes": "4K ULTRA HD＋ブルーレイ、未開封"
+    },
+    {
+      "id": "bourne-identity-4k",
+      "title": "ボーン・アイデンティティー",
+      "originalTitle": "THE BOURNE IDENTITY",
+      "year": 2002,
+      "country": "アメリカ",
+      "genres": [
+        "アクション"
+      ],
+      "story": "記憶を失った男が自分の正体を追う",
+      "format": "4K UHD",
+      "tags": [
+        "HDR"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "bourne-identity-4k.jpg",
+      "notes": "4K ULTRA HD＋ブルーレイ、HDR、2枚組、未開封"
+    },
+    {
+      "id": "black-hawk-down-4k",
+      "title": "ブラックホーク・ダウン",
+      "originalTitle": "BLACK HAWK DOWN",
+      "year": 2001,
+      "country": "アメリカ",
+      "genres": [
+        "戦争"
+      ],
+      "story": "ソマリアで墜落したヘリの乗員救出に向かう米軍部隊",
+      "format": "4K UHD",
+      "tags": [
+        "HDR"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "black-hawk-down-4k.jpg",
+      "notes": "4K ULTRA HD＋ブルーレイ、劇場版・拡張版収録"
     }
   ]
 }
