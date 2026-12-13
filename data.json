@@ -2816,6 +2816,207 @@
       "jpSubtitles": null,
       "image": "deer-hunter.jpg",
       "notes": "StudioCanal Collection、ブックケース仕様"
+    },
+    {
+      "id": "dune-part2-4k",
+      "title": "デューン 砂の惑星 PART2",
+      "originalTitle": "DUNE: PART TWO",
+      "year": 2024,
+      "country": "アメリカ",
+      "genres": [
+        "SF"
+      ],
+      "story": "砂の惑星で復讐と運命に向き合うポール・アトレイデス",
+      "format": "4K UHD",
+      "tags": [
+        "HDR"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "dune-part2-4k.jpg",
+      "notes": "4K ULTRA HD＋ブルーレイ"
+    },
+    {
+      "id": "total-recall",
+      "title": "トータル・リコール",
+      "originalTitle": "TOTAL RECALL",
+      "year": 1990,
+      "country": "アメリカ",
+      "genres": [
+        "SF"
+      ],
+      "story": "火星の記憶をめぐり、自分の正体を追う男",
+      "format": "ブルーレイ",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "total-recall.jpg",
+      "notes": "StudioCanal盤"
+    },
+    {
+      "id": "titanic-3d",
+      "title": "タイタニック 3D",
+      "originalTitle": "TITANIC",
+      "year": 1997,
+      "country": "アメリカ",
+      "genres": [
+        "恋愛"
+      ],
+      "story": "沈みゆく豪華客船で出会ったジャックとローズ",
+      "format": "ブルーレイ",
+      "tags": [
+        "3D"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "titanic-3d.jpg",
+      "notes": "3D・2Dブルーレイ スペシャル・エディション、4枚組"
+    },
+    {
+      "id": "the-deep",
+      "title": "ザ・ディープ",
+      "originalTitle": "THE DEEP",
+      "year": 1977,
+      "country": "アメリカ",
+      "genres": [
+        "アドベンチャー"
+      ],
+      "story": "海底に眠る財宝をめぐるダイバーたちの争い",
+      "format": "DVD",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "the-deep.jpg",
+      "notes": ""
+    },
+    {
+      "id": "family-man",
+      "title": "天使のくれた時間",
+      "originalTitle": "THE FAMILY MAN",
+      "year": 2000,
+      "country": "アメリカ",
+      "genres": [
+        "ドラマ"
+      ],
+      "story": "成功した男が、家族と暮らすもう一つの人生を体験する",
+      "format": "ブルーレイ",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "family-man.jpg",
+      "notes": ""
+    },
+    {
+      "id": "tomb-raider-4k",
+      "title": "トゥームレイダー ファースト・ミッション 4K",
+      "originalTitle": "TOMB RAIDER",
+      "year": 2018,
+      "country": "アメリカ",
+      "genres": [
+        "アクション"
+      ],
+      "story": "父の足跡を追い、孤島の墓に挑むララ・クロフト",
+      "format": "4K UHD",
+      "tags": [
+        "HDR",
+        "3D"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "tomb-raider-4k.jpg",
+      "notes": "4K ULTRA HD＋Blu-ray 3D＋ブルーレイ。No.138の3D版とは別"
+    },
+    {
+      "id": "dune-4k",
+      "title": "デューン 砂の惑星",
+      "originalTitle": "DUNE",
+      "year": 2021,
+      "country": "アメリカ",
+      "genres": [
+        "SF"
+      ],
+      "story": "砂の惑星アラキスをめぐる、ポール・アトレイデスの旅立ち",
+      "format": "4K UHD",
+      "tags": [
+        "HDR"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "dune-4k.jpg",
+      "notes": "4K ULTRA HD＋ブルーレイ"
+    },
+    {
+      "id": "heaven-can-wait",
+      "title": "天国から来たチャンピオン",
+      "originalTitle": "HEAVEN CAN WAIT",
+      "year": 1978,
+      "country": "アメリカ",
+      "genres": [
+        "コメディ"
+      ],
+      "story": "天国の手違いで他人の体に入ったアメフト選手",
+      "format": "DVD",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "heaven-can-wait.jpg",
+      "notes": "CINEMA COLLECTION"
+    },
+    {
+      "id": "terminator-genisys-3d",
+      "title": "ターミネーター 新起動ジェニシス 3D",
+      "originalTitle": "TERMINATOR GENISYS",
+      "year": 2015,
+      "country": "アメリカ",
+      "genres": [
+        "SF"
+      ],
+      "story": "過去が変わり、サラ・コナーと戦うカイル・リース",
+      "format": "ブルーレイ",
+      "tags": [
+        "3D"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "terminator-genisys-3d.jpg",
+      "notes": "Blu-ray 3D＋ブルーレイ"
+    },
+    {
+      "id": "alien-adventure",
+      "title": "ALIEN ADVENTURE",
+      "originalTitle": "ALIEN ADVENTURE",
+      "year": 1999,
+      "country": "アメリカ",
+      "genres": [
+        "アニメ"
+      ],
+      "story": "IMAXシアターで上映された宇宙アドベンチャー",
+      "format": "DVD",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": true,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "alien-adventure.jpg",
+      "notes": "海外盤、IMAX作品"
     }
   ]
 }
