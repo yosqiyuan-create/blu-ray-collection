@@ -1,7 +1,7 @@
 {
   "app": "ブルーレイコレクション by Urushihara",
   "version": "1.1.1",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "items": [
     {
       "id": "world-war-z",
@@ -4300,6 +4300,154 @@
       "jpSubtitles": true,
       "image": "nightmare-before-christmas-3d.jpg",
       "notes": "Blu-ray 3D＋Blu-ray。音声補足: 英語ドルビーTrueHD 7.1ch、日本語DTS-HD Master Audio 5.1ch"
+    },
+    {
+      "id": "ready-player-one-3d",
+      "title": "レディ・プレイヤー1 3D",
+      "originalTitle": "READY PLAYER ONE",
+      "year": 2018,
+      "country": "アメリカ",
+      "genres": [
+        "SF"
+      ],
+      "story": "2045年、仮想世界オアシスに隠された宝を巡る争いに少年ウェイドが挑む",
+      "format": "ブルーレイ",
+      "audio": "Dolby Atmos",
+      "tags": [
+        "3D"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "ready-player-one-3d.jpg",
+      "notes": "初回仕様、3D＆2Dブルーレイセット2枚組、ブックレット付。音声補足: 3D盤は英語DTS-HD Master Audio 5.1ch、2D盤は英語Dolby Atmos"
+    },
+    {
+      "id": "meg-the-monster-3d",
+      "title": "MEG ザ・モンスター 3D",
+      "originalTitle": "THE MEG",
+      "year": 2018,
+      "country": "アメリカ・中国",
+      "genres": [
+        "アクション"
+      ],
+      "story": "深海調査で目覚めた巨大ザメ・メガロドンとレスキュー隊員ジョナスが対決する",
+      "format": "ブルーレイ",
+      "audio": "Dolby Atmos",
+      "tags": [
+        "3D"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "meg-the-monster-3d.jpg",
+      "notes": "初回仕様ステッカー付、3D＆2Dブルーレイセット2枚組。音声補足: 3D盤は英語DTS-HD Master Audio 5.1ch、2D盤は英語Dolby Atmos"
+    },
+    {
+      "id": "magical-mystery-tour",
+      "title": "マジカル・ミステリー・ツアー",
+      "originalTitle": "MAGICAL MYSTERY TOUR",
+      "year": 1967,
+      "country": "イギリス",
+      "genres": [
+        "音楽"
+      ],
+      "story": "ビートルズが企画・監督した、海辺行きバス旅行を描く音楽映画",
+      "format": "ブルーレイ",
+      "audio": "DTS-HD",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "magical-mystery-tour.jpg",
+      "notes": "ザ・ビートルズ。音声補足: 英語DTS-HD Master Audio 5.1ch、リニアPCMステレオ"
+    },
+    {
+      "id": "old-man-and-the-sea",
+      "title": "老人と海",
+      "originalTitle": "THE OLD MAN AND THE SEA",
+      "year": 1958,
+      "country": "アメリカ",
+      "genres": [
+        "ドラマ"
+      ],
+      "story": "老漁師サンチャゴが巨大なカジキと何日も格闘するヘミングウェイ原作の映画化",
+      "format": "DVD",
+      "audio": "ステレオ・モノラル",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "old-man-and-the-sea.jpg",
+      "notes": "スペンサー・トレイシー主演。音声補足: 英語ドルビーデジタル1.0chモノラル"
+    },
+    {
+      "id": "life-of-pi-3d",
+      "title": "ライフ・オブ・パイ／トラと漂流した227日 3D",
+      "originalTitle": "LIFE OF PI",
+      "year": 2012,
+      "country": "アメリカ・台湾",
+      "genres": [
+        "アドベンチャー"
+      ],
+      "story": "船の事故で生き残った少年パイがベンガルトラと救命ボートで漂流する",
+      "format": "ブルーレイ",
+      "audio": "DTS-HD",
+      "tags": [
+        "3D"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "life-of-pi-3d.jpg",
+      "notes": "4-DISC COLLECTOR'S EDITION、Blu-ray 3D。音声補足: DTS-HD Master Audio表記"
+    },
+    {
+      "id": "rudy",
+      "title": "ルディ",
+      "originalTitle": "RUDY",
+      "year": 1993,
+      "country": "アメリカ",
+      "genres": [
+        "スポーツ"
+      ],
+      "story": "小柄な青年ルディが名門ノートルダム大学のアメフト選手を目指す実話",
+      "format": "DVD",
+      "audio": "ドルビーデジタル 5.1",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "rudy.jpg",
+      "notes": "ショーン・アスティン主演。音声補足: 英語ドルビーデジタル5.1chサラウンド"
+    },
+    {
+      "id": "rogue-one-3d",
+      "title": "ローグ・ワン／スター・ウォーズ・ストーリー 3D",
+      "originalTitle": "ROGUE ONE: A STAR WARS STORY",
+      "year": 2016,
+      "country": "アメリカ",
+      "genres": [
+        "SF"
+      ],
+      "story": "デス・スターの設計図を盗み出す反乱軍の決死隊を描く",
+      "format": "ブルーレイ",
+      "audio": "DTS-HD",
+      "tags": [
+        "3D"
+      ],
+      "storage": "買った盤",
+      "imported": true,
+      "importCountry": "不明",
+      "jpSubtitles": false,
+      "image": "rogue-one-3d.jpg",
+      "notes": "Blu-ray 3D、英語ジャケットのため海外盤の可能性あり（要確認）。音声補足: DTS-HD Master Audio 7.1ch（3D盤仕様）"
     }
   ]
 }
