@@ -2454,6 +2454,164 @@
       "jpSubtitles": null,
       "image": "star-wars-complete-saga.jpg",
       "notes": "ブルーレイBOX"
+    },
+    {
+      "id": "dawn-of-the-dead-directors-cut",
+      "title": "ゾンビ ディレクターズカット版",
+      "originalTitle": "DAWN OF THE DEAD",
+      "year": 1978,
+      "country": "アメリカ",
+      "genres": [
+        "ホラー"
+      ],
+      "story": "ゾンビが溢れる世界で、生存者たちがショッピングモールに立てこもる",
+      "format": "ブルーレイ",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "dawn-of-the-dead-directors-cut.jpg",
+      "notes": "ディレクターズカット版 HDリマスター版。No.100米国劇場公開版DVDとは別"
+    },
+    {
+      "id": "sade-live-in-munich",
+      "title": "シャーデー ライヴ・イン・ミューニック",
+      "originalTitle": "SADE LIVE IN MUNICH",
+      "year": null,
+      "country": "イギリス",
+      "genres": [
+        "音楽"
+      ],
+      "story": "シャーデーのミュンヘン公演を収めたライヴ映像",
+      "format": "DVD",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": true,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "sade-live-in-munich.jpg",
+      "notes": "海外盤（ポルトガル語表記）"
+    },
+    {
+      "id": "jurassic-park-4k",
+      "title": "ジュラシック・パーク",
+      "originalTitle": "JURASSIC PARK",
+      "year": 1993,
+      "country": "アメリカ",
+      "genres": [
+        "SF"
+      ],
+      "story": "恐竜を蘇らせたテーマパークで、制御を失った恐竜たちが襲いかかる",
+      "format": "4K UHD",
+      "tags": [
+        "HDR"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "jurassic-park-4k.jpg",
+      "notes": "4K ULTRA HD + ブルーレイ、未開封"
+    },
+    {
+      "id": "aquaman-3d",
+      "title": "アクアマン 3D",
+      "originalTitle": "AQUAMAN",
+      "year": 2018,
+      "country": "アメリカ",
+      "genres": [
+        "アクション"
+      ],
+      "story": "海の王国の血を引く男が、陸と海の戦争を止めるため立ち上がる",
+      "format": "ブルーレイ",
+      "tags": [
+        "3D"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "aquaman-3d.jpg",
+      "notes": "Blu-ray 3D + ブルーレイ、初回仕様3D&2Dブルーレイセット"
+    },
+    {
+      "id": "top-gun-paramount",
+      "title": "トップガン",
+      "originalTitle": "TOP GUN",
+      "year": 1986,
+      "country": "アメリカ",
+      "genres": [
+        "アクション"
+      ],
+      "story": "海軍のエリート飛行訓練校で、若きパイロットが成長していく",
+      "format": "ブルーレイ",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "top-gun-paramount.jpg",
+      "notes": "パラマウント思い出の復刻版ブルーレイ"
+    },
+    {
+      "id": "earthquake",
+      "title": "大地震",
+      "originalTitle": "EARTHQUAKE",
+      "year": 1974,
+      "country": "アメリカ",
+      "genres": [
+        "アクション"
+      ],
+      "story": "大地震に見舞われたロサンゼルスで、人々が生き延びようとする",
+      "format": "ブルーレイ",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "earthquake.jpg",
+      "notes": ""
+    },
+    {
+      "id": "top-gun-maverick-4k",
+      "title": "トップガン マーヴェリック",
+      "originalTitle": "TOP GUN: MAVERICK",
+      "year": 2022,
+      "country": "アメリカ",
+      "genres": [
+        "アクション"
+      ],
+      "story": "マーヴェリックが若きパイロットたちを率いて不可能な任務に挑む",
+      "format": "4K UHD",
+      "tags": [
+        "HDR"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "top-gun-maverick-4k.jpg",
+      "notes": "4K ULTRA HD + ブルーレイ"
+    },
+    {
+      "id": "chinatown",
+      "title": "チャイナタウン",
+      "originalTitle": "CHINATOWN",
+      "year": 1974,
+      "country": "アメリカ",
+      "genres": [
+        "犯罪"
+      ],
+      "story": "私立探偵が、ロサンゼルスの水を巡る陰謀に巻き込まれる",
+      "format": "ブルーレイ",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "chinatown.jpg",
+      "notes": ""
     }
   ]
 }
