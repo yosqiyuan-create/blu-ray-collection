@@ -2612,6 +2612,210 @@
       "jpSubtitles": null,
       "image": "chinatown.jpg",
       "notes": ""
+    },
+    {
+      "id": "tommy",
+      "title": "トミー",
+      "originalTitle": "Tommy the Movie",
+      "year": 1975,
+      "country": "イギリス",
+      "genres": [
+        "ミュージカル"
+      ],
+      "story": "感覚を失った少年トミーが、ピンボールの名手として崇められていく",
+      "format": "ブルーレイ",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "tommy.jpg",
+      "notes": ""
+    },
+    {
+      "id": "michael-jackson-this-is-it-steelbook",
+      "title": "マイケル・ジャクソン THIS IS IT",
+      "originalTitle": "MICHAEL JACKSON'S THIS IS IT",
+      "year": 2009,
+      "country": "アメリカ",
+      "genres": [
+        "音楽"
+      ],
+      "story": "幻のロンドン公演に向けたリハーサルを収めたドキュメンタリー",
+      "format": "ブルーレイ",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "this-is-it.jpg",
+      "notes": "スチールブック"
+    },
+    {
+      "id": "top-gun-4k",
+      "title": "トップガン",
+      "originalTitle": "TOP GUN",
+      "year": 1986,
+      "country": "アメリカ",
+      "genres": [
+        "アクション"
+      ],
+      "story": "海軍のエリート飛行訓練校で、若きパイロットが成長していく",
+      "format": "4K UHD",
+      "tags": [
+        "HDR"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "top-gun-4k.jpg",
+      "notes": "4K ULTRA HD + ブルーレイ。No.128復刻版ブルーレイとは別"
+    },
+    {
+      "id": "tobidasu-obake-yashiki",
+      "title": "飛び出す!おばけ屋敷",
+      "originalTitle": "",
+      "year": null,
+      "country": "",
+      "genres": [
+        "ホラー"
+      ],
+      "story": "3-Dメガネで見る立体映像のおばけ屋敷",
+      "format": "DVD",
+      "tags": [
+        "3D"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "tobidasu-obake-yashiki.jpg",
+      "notes": "特製3-Dメガネ2個付き"
+    },
+    {
+      "id": "tobidasu-same",
+      "title": "飛び出す!サメ",
+      "originalTitle": "",
+      "year": null,
+      "country": "",
+      "genres": [
+        "ドキュメンタリー"
+      ],
+      "story": "3-Dメガネで見るサメの立体ドキュメンタリー",
+      "format": "DVD",
+      "tags": [
+        "3D"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "tobidasu-same.jpg",
+      "notes": "特製3-Dメガネ2個付き"
+    },
+    {
+      "id": "top-gun-limited-3d",
+      "title": "トップガン LIMITED 3D EDITION",
+      "originalTitle": "TOP GUN",
+      "year": 1986,
+      "country": "アメリカ",
+      "genres": [
+        "アクション"
+      ],
+      "story": "海軍のエリート飛行訓練校で、若きパイロットが成長していく",
+      "format": "ブルーレイ",
+      "tags": [
+        "3D"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "top-gun-3d.jpg",
+      "notes": "Blu-ray 3D + ブルーレイ、初回生産限定、未開封。No.128復刻版ブルーレイとは別"
+    },
+    {
+      "id": "tomb-raider-3d",
+      "title": "トゥームレイダー ファースト・ミッション 3D",
+      "originalTitle": "TOMB RAIDER",
+      "year": 2018,
+      "country": "アメリカ",
+      "genres": [
+        "アクション"
+      ],
+      "story": "父の行方を追うララ・クロフトが、孤島の謎に挑む",
+      "format": "ブルーレイ",
+      "tags": [
+        "3D"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "tomb-raider-3d.jpg",
+      "notes": "Blu-ray 3D + ブルーレイ"
+    },
+    {
+      "id": "terminator-2-3d",
+      "title": "ターミネーター2 3D",
+      "originalTitle": "TERMINATOR 2: JUDGMENT DAY",
+      "year": 1991,
+      "country": "アメリカ",
+      "genres": [
+        "SF"
+      ],
+      "story": "未来から来たターミネーターが、少年ジョン・コナーを守る",
+      "format": "ブルーレイ",
+      "tags": [
+        "3D"
+      ],
+      "storage": "買った盤",
+      "imported": true,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "terminator-2-3d.jpg",
+      "notes": "StudioCanal盤"
+    },
+    {
+      "id": "imax-deep-sea-3d",
+      "title": "IMAX DEEP SEA 3D",
+      "originalTitle": "IMAX DEEP SEA 3D",
+      "year": 2006,
+      "country": "アメリカ",
+      "genres": [
+        "ドキュメンタリー"
+      ],
+      "story": "深海の生き物たちを3Dで捉えたIMAXドキュメンタリー",
+      "format": "ブルーレイ",
+      "tags": [
+        "3D"
+      ],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "imax-deep-sea-3d.jpg",
+      "notes": "Blu-ray 3D + ブルーレイ"
+    },
+    {
+      "id": "deer-hunter-studiocanal",
+      "title": "ディア・ハンター",
+      "originalTitle": "THE DEER HUNTER",
+      "year": 1978,
+      "country": "アメリカ",
+      "genres": [
+        "ドラマ"
+      ],
+      "story": "ベトナム戦争に翻弄される、製鉄所の町に暮らす若者たち",
+      "format": "ブルーレイ",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "deer-hunter.jpg",
+      "notes": "StudioCanal Collection、ブックケース仕様"
     }
   ]
 }
