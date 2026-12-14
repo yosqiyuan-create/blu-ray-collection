@@ -5220,6 +5220,26 @@
       "jpSubtitles": true,
       "image": "jurassic-park-dvd-collectors.jpg",
       "notes": "コレクターズ・エディション。既登録の3D・4K・トリロジーとは別盤。英語・日本語ともドルビーデジタル5.1"
+    },
+    {
+      "id": "apollo-13-dvd-collectors",
+      "title": "アポロ13 コレクターズ・エディション",
+      "originalTitle": "APOLLO 13",
+      "year": 1995,
+      "country": "アメリカ",
+      "genres": [
+        "ドラマ"
+      ],
+      "story": "事故を起こした月飛行船アポロ13号の乗組員と地上管制の生還への闘い",
+      "format": "DVD",
+      "audio": "ドルビーデジタル 5.1",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "apollo-13-dvd-collectors.jpg",
+      "notes": "コレクターズ・エディション、ジュエルケース盤（SUD-29954、1999年発売）。既登録の4K UHDとは別盤。英語・日本語ともドルビーデジタル5.1、ロン・ハワード監督"
     }
   ]
 }
