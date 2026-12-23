@@ -1,8 +1,8 @@
 // ブルーレイコレクション Service Worker
 // 方針：常にネットワーク優先。オフライン時だけキャッシュを使う。
 // data.json と images/ は SW では保存しない（古い表示を残さないため）。
-const CACHE = 'bdc-shell-v1.2.1';
-const SHELL = ['./', 'index.html', 'style.css?v=1.2.1', 'app.js?v=1.2.1', 'manifest.webmanifest',
+const CACHE = 'bdc-shell-v1.2.2';
+const SHELL = ['./', 'index.html', 'style.css?v=1.2.2', 'app.js?v=1.2.2', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {

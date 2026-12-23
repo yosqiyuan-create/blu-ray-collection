@@ -1,8 +1,8 @@
-/* ブルーレイコレクション by Urushihara v1.2.1 */
+/* ブルーレイコレクション by Urushihara v1.2.2 */
 'use strict';
 
 const APP_NAME = 'ブルーレイコレクション by Urushihara';
-const APP_VERSION = '1.2.1';
+const APP_VERSION = '1.2.2';
 const DATA_URL = 'data.json';
 const IMAGE_DIR = 'images/';
 const FORMATS = ['4K UHD', 'ブルーレイ', 'DVD'];
@@ -276,13 +276,7 @@ function renderList() {
   if (f.audio && !audios.some(o => o.value === f.audio)) f.audio = '';
   const formats = uniq(FORMATS.concat(items.map(i => i.format).filter(Boolean)));
   const storages = STORAGES;
-  const nf = activeFilterCount();
-
   $('#view').innerHTML = `
-    <div class="toolbar">
-      <input id="q" class="search" type="search" placeholder="タイトルで検索" value="${esc(f.q)}" autocomplete="off">
-      <button id="btn-filter" class="btn-small ${state.showFilters || nf ? '' : 'btn-ghost'}" type="button">絞り込み${nf ? `（${nf}）` : ''}</button>
-    </div>
     <div id="filters" class="filters" ${state.showFilters ? '' : 'hidden'}>
       ${chipsHTML('genre', 'ジャンル', genres, f.genre)}
       ${chipsHTML('country', '製作国', countries, f.country)}
@@ -323,11 +317,9 @@ function renderList() {
     btn.classList.toggle('btn-ghost', !(state.showFilters || n));
   };
 
-  $('#q').addEventListener('input', e => { f.q = e.target.value; update(); });
-  $('#btn-filter').addEventListener('click', () => {
-    state.showFilters = !state.showFilters;
-    $('#filters').hidden = !state.showFilters; update();
-  });
+  // 検索欄と「絞り込み」ボタンは画面上部（固定ヘッダー）にあり、イベントは起動時に1回だけ登録
+  if ($('#q').value !== f.q) $('#q').value = f.q;
+  listUpdate = update;
   $('#filters').querySelectorAll('select').forEach(sel =>
     sel.addEventListener('change', () => { f[sel.dataset.k] = sel.value; update(); }));
   $('#filters').querySelectorAll('.chip').forEach(chip => chip.addEventListener('click', () => {
@@ -556,6 +548,10 @@ let listScroll = 0;
 function route() {
   const h = location.hash || '#/';
   let m;
+  clearTimeout(searchRestoreTimer); // 検索中に作品を開いた時は、位置の戻しを取り消す
+  const isList = !/^#\/(item|edit|add|settings)/.test(h);
+  $('#toolbar').hidden = !isList;
+  if (!isList) listUpdate = null;
   if (lastRoute === 'list') listScroll = window.scrollY;
   if ((m = h.match(/^#\/item\/(.+)$/))) { renderDetail(decodeURIComponent(m[1])); window.scrollTo(0, 0); lastRoute = 'detail'; }
   else if ((m = h.match(/^#\/edit\/(.+)$/))) { renderForm(decodeURIComponent(m[1])); window.scrollTo(0, 0); lastRoute = 'form'; }
@@ -567,6 +563,94 @@ function rerenderKeepScroll() {
   const y = window.scrollY;
   route();
   window.scrollTo(0, y);
+}
+
+/* ---------- 固定ヘッダー・検索欄・iPhoneのキーボード対策 ---------- */
+let listUpdate = null;          // 一覧の再描画（一覧画面を表示中だけ入る）
+let searchSavedScroll = null;   // 検索を始める前の一覧の位置
+let searchRestoreTimer = null;
+
+// ヘッダーの高さを CSS 変数に入れ、本文がヘッダーの下から始まるようにする
+function syncHeaderHeight() {
+  const h = $('#topbar').getBoundingClientRect().height;
+  document.documentElement.style.setProperty('--header-h', Math.round(h) + 'px');
+}
+// iPhone でキーボードが出ると画面（表示領域）がずれるので、ヘッダーをその分だけ動かして常に見える位置に置く
+function placeHeader() {
+  const vv = window.visualViewport;
+  const off = vv ? Math.max(0, vv.offsetTop) : 0;
+  $('#topbar').style.transform = off > 0.5 ? `translate3d(0, ${off}px, 0)` : '';
+}
+function isTextField(el) {
+  return el && (el.tagName === 'TEXTAREA' || el.tagName === 'SELECT' ||
+    (el.tagName === 'INPUT' && !/^(checkbox|radio|button|submit|file|hidden)$/.test(el.type)));
+}
+// 登録・編集などの入力欄：キーボードやヘッダーの下に隠れたら、見える位置まで動かす
+function keepFieldVisible(el) {
+  if (!el || !document.contains(el) || document.activeElement !== el) return;
+  const vv = window.visualViewport;
+  const off = vv ? vv.offsetTop : 0;                       // キーボードで表示領域がずれた量
+  const top = $('#topbar').getBoundingClientRect().height;  // ヘッダーの下端（表示領域内）
+  const bottom = vv ? vv.height : window.innerHeight;      // キーボードの上端（表示領域内）
+  const r = el.getBoundingClientRect();
+  const vTop = r.top - off, vBottom = r.bottom - off;
+  if (vTop < top + 4 || vBottom > bottom - 4) {
+    const target = window.scrollY + vTop - top - Math.max(16, (bottom - top - r.height) / 3);
+    window.scrollTo(0, Math.max(0, target));
+  }
+}
+
+function setupHeaderAndSearch() {
+  const q = $('#q');
+  syncHeaderHeight();
+  if (window.ResizeObserver) new ResizeObserver(syncHeaderHeight).observe($('#topbar'));
+  window.addEventListener('resize', syncHeaderHeight);
+  if (window.visualViewport) {
+    visualViewport.addEventListener('resize', placeHeader);
+    visualViewport.addEventListener('scroll', placeHeader);
+  }
+
+  q.addEventListener('focus', () => {
+    clearTimeout(searchRestoreTimer);
+    if (searchSavedScroll === null) searchSavedScroll = window.scrollY;
+    document.body.classList.add('searching');
+  });
+  q.addEventListener('input', () => {
+    state.filters.q = q.value;
+    if (listUpdate) listUpdate();
+    window.scrollTo(0, 0); // 結果は一覧の先頭から。検索欄はヘッダーに固定なので動かない
+    placeHeader();
+  });
+  q.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); q.blur(); } });
+  q.addEventListener('blur', () => {
+    document.body.classList.remove('searching');
+    const y = searchSavedScroll;
+    searchSavedScroll = null;
+    // キーボードが閉じきってから、検索前の一覧の位置に戻す
+    clearTimeout(searchRestoreTimer);
+    searchRestoreTimer = setTimeout(() => {
+      placeHeader();
+      if (y !== null && listUpdate && document.activeElement !== q) window.scrollTo(0, y);
+    }, 120);
+  });
+  $('#toolbar').addEventListener('submit', e => { e.preventDefault(); q.blur(); });
+
+  $('#btn-filter').addEventListener('click', () => {
+    if (!listUpdate) return;
+    state.showFilters = !state.showFilters;
+    const panel = $('#filters');
+    if (panel) panel.hidden = !state.showFilters;
+    listUpdate();
+    if (state.showFilters) window.scrollTo(0, 0);
+  });
+
+  // 登録・編集・設定などの入力欄
+  document.addEventListener('focusin', e => {
+    const el = e.target;
+    if (el === q || !isTextField(el)) return;
+    setTimeout(() => { placeHeader(); keepFieldVisible(el); }, 350);
+  });
+  document.addEventListener('focusout', () => setTimeout(placeHeader, 120));
 }
 
 /* ---------- 起動 ---------- */
@@ -623,6 +707,7 @@ async function updateApp() {
 
 document.addEventListener('DOMContentLoaded', async () => {
   $('#app-version').textContent = 'v' + APP_VERSION;
+  setupHeaderAndSearch();
   $('#btn-reload').addEventListener('click', updateApp);
   $('#btn-copy-error').addEventListener('click', async () => {
     const ok = await copyText($('#error-text').value);
