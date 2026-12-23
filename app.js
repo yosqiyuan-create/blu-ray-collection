@@ -207,13 +207,47 @@ function tagsHTML(it) {
   if (it._local) h += `<span class="tag local">端末</span>`;
   return h;
 }
+/* ---------- ジャケット写真 ----------
+   ・写真の下に「円盤の絵」を敷いておき、写真は読み込めた物から順に重ねて表示する（真っ暗にしない）
+   ・画面に近い物から読み込む（IntersectionObserver）。検索・絞り込み・並び替えの後も確実に読み込みを始める
+   ・読み込みに失敗したら少し待って1回だけ読み直し、それでも駄目なら「円盤の絵」のまま */
+function imageURL(name) {
+  return /^https?:|^data:/.test(name) ? name : IMAGE_DIR + encodeURIComponent(name).replace(/%2F/g, '/');
+}
 function coverHTML(it, big) {
-  const noimg = `<div class="noimg"><div class="disc"></div>${big ? '写真なし' : esc(it.format || '')}</div>`;
+  const noimg = `<div class="noimg"><div class="disc"></div>${big ? (it.image ? '' : '写真なし') : esc(it.format || '')}</div>`;
   if (!it.image) return `<div class="cover">${noimg}</div>`;
-  const src = /^https?:|^data:/.test(it.image) ? it.image : IMAGE_DIR + encodeURIComponent(it.image).replace(/%2F/g, '/');
-  // 画像が見つからない時は「写真なし」表示に切り替える
-  return `<div class="cover" data-fallback="${esc(noimg)}"><img src="${esc(src)}" alt="${esc(it.title)}" loading="lazy"
-    onerror="this.parentNode.innerHTML=this.parentNode.dataset.fallback"></div>`;
+  return `<div class="cover">${noimg}<img class="jacket" data-src="${esc(imageURL(it.image))}" alt="${esc(it.title)}" decoding="async"></div>`;
+}
+function startImage(img) {
+  if (!img || img.dataset.state) return;
+  img.dataset.state = 'loading';
+  if (imageObserver) imageObserver.unobserve(img);
+  img.onload = () => { img.dataset.state = 'done'; img.classList.add('loaded'); };
+  img.onerror = () => {
+    if (!img.dataset.retried) {
+      img.dataset.retried = '1';
+      setTimeout(() => { img.src = img.dataset.src + (img.dataset.src.includes('?') ? '&' : '?') + 'r=' + Date.now(); }, 1500);
+    } else {
+      img.dataset.state = 'failed'; img.remove();
+    }
+  };
+  img.src = img.dataset.src;
+}
+const imageObserver = ('IntersectionObserver' in window)
+  ? new IntersectionObserver(entries => entries.forEach(e => { if (e.isIntersecting) startImage(e.target); }), { rootMargin: '600px 0px' })
+  : null;
+// root 内の写真の読み込みを準備する。画面に見えている（近い）物はすぐ読み込む
+function watchImages(root) {
+  if (!root) return;
+  const vh = window.innerHeight;
+  root.querySelectorAll('img.jacket').forEach(img => {
+    if (img.dataset.state) return;
+    if (!imageObserver) { startImage(img); return; }
+    const r = img.getBoundingClientRect();
+    if (r.bottom > -600 && r.top < vh + 600) startImage(img);
+    else imageObserver.observe(img);
+  });
 }
 function yearText(y) { return y ? `${y}年` : '制作年不明'; }
 
@@ -261,6 +295,25 @@ function options(list, selected, allLabel) {
     list.map(v => `<option value="${esc(v)}"${v === selected ? ' selected' : ''}>${esc(v)}</option>`).join('');
 }
 
+const cardCache = new Map();
+function cardElement(it) {
+  const key = JSON.stringify(it);
+  const hit = cardCache.get(it.id);
+  if (hit && hit.key === key) return hit.el;
+  const wrap = document.createElement('div');
+  wrap.innerHTML = `<a class="card" href="#/item/${encodeURIComponent(it.id)}">
+      ${coverHTML(it, false)}
+      <div class="card-body">
+        <div class="card-title">${esc(it.title)}</div>
+        <div class="card-year">${esc(yearText(it.year))}</div>
+        <div class="tags">${tagsHTML(it)}</div>
+      </div>
+    </a>`;
+  const el = wrap.firstElementChild;
+  cardCache.set(it.id, { key, el });
+  return el;
+}
+
 function renderList() {
   const items = allItems();
   const f = state.filters;
@@ -303,15 +356,18 @@ function renderList() {
     $('#count').innerHTML = (list.length === total && !norm(f.q) && !activeFilterCount())
       ? `登録数 <b>${total}</b> 件`
       : `登録数 <b>${total}</b> 件中 <b>${list.length}</b> 件を表示`;
-    $('#grid').innerHTML = list.length ? list.map(it => `
-      <a class="card" href="#/item/${encodeURIComponent(it.id)}">
-        ${coverHTML(it, false)}
-        <div class="card-body">
-          <div class="card-title">${esc(it.title)}</div>
-          <div class="card-year">${esc(yearText(it.year))}</div>
-          <div class="tags">${tagsHTML(it)}</div>
-        </div>
-      </a>`).join('') : `<div class="empty">該当するタイトルがありません</div>`;
+    // カードは1件につき1回だけ作り、検索・絞り込み・並び替えでは並べ直すだけにする
+    // （写真を読み込み直さないので、絞り込んだ後も写真がそのまま出る）
+    const grid = $('#grid');
+    grid.textContent = '';
+    if (list.length) {
+      const frag = document.createDocumentFragment();
+      list.forEach(it => frag.appendChild(cardElement(it)));
+      grid.appendChild(frag);
+    } else {
+      grid.innerHTML = `<div class="empty">該当するタイトルがありません</div>`;
+    }
+    watchImages(grid);
     const btn = $('#btn-filter'), n = activeFilterCount();
     btn.textContent = '絞り込み' + (n ? `（${n}）` : '');
     btn.classList.toggle('btn-ghost', !(state.showFilters || n));
@@ -359,7 +415,7 @@ function renderDetail(id) {
   $('#view').innerHTML = `
     <a class="back" href="#/" id="back">← 一覧へ</a>
     <div class="detail">
-      <div>${coverHTML(it, true)}</div>
+      <div id="detail-cover">${coverHTML(it, true)}</div>
       <div>
         <h1>${esc(it.title)}</h1>
         ${it.originalTitle ? `<div class="orig">${esc(it.originalTitle)}</div>` : ''}
@@ -372,6 +428,7 @@ function renderDetail(id) {
       </div>
     </div>`;
   $('#back').addEventListener('click', e => { if (history.length > 1 && lastRoute === 'list') { e.preventDefault(); history.back(); } });
+  $('#detail-cover').querySelectorAll('img.jacket').forEach(startImage);
   const del = $('#btn-del');
   if (del) del.addEventListener('click', () => {
     if (!confirm(`「${it.title}」をこの端末から削除しますか？`)) return;
