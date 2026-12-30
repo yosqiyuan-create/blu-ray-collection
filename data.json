@@ -249,6 +249,27 @@
       "yomi": "あくあまん 3d"
     },
     {
+      "id": "copy-ashita-no-joe",
+      "title": "あしたのジョー 劇場版",
+      "originalTitle": "ASHITA NO JOE",
+      "year": 1980,
+      "country": "日本",
+      "genres": [
+        "アニメ"
+      ],
+      "story": "あしたのジョー 劇場版（1980年日本）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-ashita-no-joe.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "あしたのじょー げきじょうばん"
+    },
+    {
       "id": "copy-butch-cassidy",
       "title": "明日に向って撃て!",
       "originalTitle": "BUTCH CASSIDY AND THE SUNDANCE KID",
@@ -268,6 +289,27 @@
       "image": "copy-butch-cassidy.jpg",
       "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
       "yomi": "あすにむかってうて"
+    },
+    {
+      "id": "copy-atlantis",
+      "title": "アトランティス",
+      "originalTitle": "ATLANTIS",
+      "year": 1991,
+      "country": "フランス",
+      "genres": [
+        "ドキュメンタリー"
+      ],
+      "story": "アトランティス（1991年フランス）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-atlantis.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "あとらんてぃす"
     },
     {
       "id": "irma-la-douce",
@@ -1526,6 +1568,27 @@
       "yomi": "うるとらq complete series 01"
     },
     {
+      "id": "copy-air-force-one",
+      "title": "エアフォース・ワン",
+      "originalTitle": "AIR FORCE ONE",
+      "year": 1997,
+      "country": "アメリカ",
+      "genres": [
+        "アクション"
+      ],
+      "story": "エアフォース・ワン（1997年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-air-force-one.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "えあふぉーす・わん"
+    },
+    {
       "id": "le-mans",
       "title": "栄光のル・マン",
       "originalTitle": "LE MANS",
@@ -2374,6 +2437,27 @@
       "yomi": "おーる・ゆー・にーど・いず・きる"
     },
     {
+      "id": "copy-edge-of-tomorrow",
+      "title": "オール・ユー・ニード・イズ・キル",
+      "originalTitle": "EDGE OF TOMORROW",
+      "year": 2014,
+      "country": "アメリカ",
+      "genres": [
+        "SF"
+      ],
+      "story": "オール・ユー・ニード・イズ・キル（2014年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-edge-of-tomorrow.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "おーる・ゆー・にーど・いず・きる"
+    },
+    {
       "id": "all-you-need-is-kill-3d",
       "title": "オール・ユー・ニード・イズ・キル 3D",
       "originalTitle": "ALL YOU NEED IS KILL",
@@ -2439,6 +2523,27 @@
       "yomi": "かいちゅうゆうえい 〜into the sea〜"
     },
     {
+      "id": "copy-47-meters-down",
+      "title": "海底47m",
+      "originalTitle": "47 METERS DOWN",
+      "year": 2017,
+      "country": "アメリカ",
+      "genres": [
+        "ホラー"
+      ],
+      "story": "海底47m（2017年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-47-meters-down.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "かいてい47m"
+    },
+    {
       "id": "casiopea-the-party",
       "title": "CASIOPEA The Party VISUAL STACK",
       "originalTitle": "THE PARTY VISUAL STACK",
@@ -2500,6 +2605,27 @@
       "image": "casiopea-live-history-part1.jpg",
       "notes": "2枚組、ジェネオン盤。音声補足: ドルビーデジタル5.1ch、リニアPCMステレオ",
       "yomi": "かしおぺあらいぶひすとりーぱーとわん"
+    },
+    {
+      "id": "copy-gone-with-wind",
+      "title": "風と共に去りぬ",
+      "originalTitle": "GONE WITH THE WIND",
+      "year": 1939,
+      "country": "アメリカ",
+      "genres": [
+        "ドラマ"
+      ],
+      "story": "風と共に去りぬ（1939年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-gone-with-wind.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "かぜとともにさりぬ"
     },
     {
       "id": "copy-nausicaa",
@@ -2819,6 +2945,27 @@
       "image": "le-grand-bleu-complete.jpg",
       "notes": "完全版167分。アルティメットエディション・Blu-ray Boxとは別盤。音声補足: 英語・仏語ドルビーデジタルサラウンド",
       "yomi": "ぐらん・ぶるー ぐれーと・ぶるーかんぜんばん"
+    },
+    {
+      "id": "copy-goonies",
+      "title": "グーニーズ",
+      "originalTitle": "THE GOONIES",
+      "year": 1985,
+      "country": "アメリカ",
+      "genres": [
+        "冒険"
+      ],
+      "story": "グーニーズ（1985年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-goonies.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "ぐーにーず"
     },
     {
       "id": "copy-the-getaway",
@@ -3918,6 +4065,27 @@
       "yomi": "じゃーにー・とぅ・ざ・さうす・ぱしふぃっく"
     },
     {
+      "id": "copy-jumanji",
+      "title": "ジュマンジ",
+      "originalTitle": "JUMANJI",
+      "year": 1995,
+      "country": "アメリカ",
+      "genres": [
+        "冒険"
+      ],
+      "story": "ジュマンジ（1995年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-jumanji.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "じゅまんじ"
+    },
+    {
       "id": "jurassic-park-4k",
       "title": "ジュラシック・パーク",
       "originalTitle": "JURASSIC PARK",
@@ -4163,6 +4331,27 @@
       "yomi": "じょーず3"
     },
     {
+      "id": "copy-scanner-darkly",
+      "title": "スキャナー・ダークリー",
+      "originalTitle": "A SCANNER DARKLY",
+      "year": 2006,
+      "country": "アメリカ",
+      "genres": [
+        "SF"
+      ],
+      "story": "スキャナー・ダークリー（2006年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-scanner-darkly.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "すきゃなー・だーくりー"
+    },
+    {
       "id": "stand-by-me-4k",
       "title": "スタンド・バイ・ミー",
       "originalTitle": "STAND BY ME",
@@ -4184,6 +4373,90 @@
       "image": "stand-by-me-4k.jpg",
       "notes": "4K ULTRA HD",
       "yomi": "すたんど・ばい・みー"
+    },
+    {
+      "id": "copy-stand-by-me",
+      "title": "スタンド・バイ・ミー",
+      "originalTitle": "STAND BY ME",
+      "year": 1986,
+      "country": "アメリカ",
+      "genres": [
+        "ドラマ"
+      ],
+      "story": "スタンド・バイ・ミー（1986年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-stand-by-me.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "すたんど・ばい・みー"
+    },
+    {
+      "id": "copy-star-trek-nemesis",
+      "title": "スタートレック ネメシス",
+      "originalTitle": "STAR TREK: NEMESIS",
+      "year": 2002,
+      "country": "アメリカ",
+      "genres": [
+        "SF"
+      ],
+      "story": "スタートレック ネメシス（2002年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-star-trek-nemesis.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "すたーとれっく ねめしす"
+    },
+    {
+      "id": "copy-star-trek-insurrection",
+      "title": "スタートレック 叛乱",
+      "originalTitle": "STAR TREK: INSURRECTION",
+      "year": 1998,
+      "country": "アメリカ",
+      "genres": [
+        "SF"
+      ],
+      "story": "スタートレック 叛乱（1998年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-star-trek-insurrection.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "すたーとれっく はんらん"
+    },
+    {
+      "id": "copy-star-trek5",
+      "title": "スタートレックV 新たなる未知へ",
+      "originalTitle": "STAR TREK V: THE FINAL FRONTIER",
+      "year": 1989,
+      "country": "アメリカ",
+      "genres": [
+        "SF"
+      ],
+      "story": "スタートレックV 新たなる未知へ（1989年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-star-trek5.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "すたーとれっく5 あらたなるみちへ"
     },
     {
       "id": "star-wars-episode1-dvd",
@@ -4852,6 +5125,27 @@
       "yomi": "ぜろ・ぐらびてぃ 3d"
     },
     {
+      "id": "copy-graduate",
+      "title": "卒業",
+      "originalTitle": "THE GRADUATE",
+      "year": 1967,
+      "country": "アメリカ",
+      "genres": [
+        "ドラマ"
+      ],
+      "story": "卒業（1967年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-graduate.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "そつぎょう"
+    },
+    {
       "id": "copy-swordfish",
       "title": "ソードフィッシュ",
       "originalTitle": "SWORDFISH",
@@ -5001,6 +5295,27 @@
       "image": "tarzan-reborn-4k.jpg",
       "notes": "4K ULTRA HD",
       "yomi": "たーざん reborn"
+    },
+    {
+      "id": "copy-terminator",
+      "title": "ターミネーター",
+      "originalTitle": "THE TERMINATOR",
+      "year": 1984,
+      "country": "アメリカ",
+      "genres": [
+        "SF"
+      ],
+      "story": "ターミネーター（1984年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-terminator.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "たーみねーたー"
     },
     {
       "id": "terminator-genisys-3d",
@@ -5175,6 +5490,27 @@
       "yomi": "ちんもくのせかい"
     },
     {
+      "id": "copy-breakfast-tiffanys",
+      "title": "ティファニーで朝食を",
+      "originalTitle": "BREAKFAST AT TIFFANY'S",
+      "year": 1961,
+      "country": "アメリカ",
+      "genres": [
+        "ロマンス"
+      ],
+      "story": "ティファニーで朝食を（1961年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-breakfast-tiffanys.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "てぃふぁにーでちょうしょくを"
+    },
+    {
       "id": "copy-ted2",
       "title": "テッド2",
       "originalTitle": "TED 2",
@@ -5257,6 +5593,27 @@
       "image": "deer-hunter.jpg",
       "notes": "StudioCanal Collection、ブックケース仕様",
       "yomi": "でぃあ・はんたー"
+    },
+    {
+      "id": "copy-deep-blue-sea",
+      "title": "ディープ・ブルー",
+      "originalTitle": "DEEP BLUE SEA",
+      "year": 1999,
+      "country": "アメリカ",
+      "genres": [
+        "パニック"
+      ],
+      "story": "ディープ・ブルー（1999年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-deep-blue-sea.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "でぃーぷ・ぶるー"
     },
     {
       "id": "deep-blue-bluray-edition",
@@ -5635,6 +5992,48 @@
       "yomi": "とーたる・りこーる"
     },
     {
+      "id": "copy-doctor-zhivago",
+      "title": "ドクトル・ジバゴ",
+      "originalTitle": "DOCTOR ZHIVAGO",
+      "year": 1965,
+      "country": "アメリカ",
+      "genres": [
+        "ドラマ"
+      ],
+      "story": "ドクトル・ジバゴ（1965年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-doctor-zhivago.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "どくとる・じばご"
+    },
+    {
+      "id": "copy-fist-of-fury",
+      "title": "ドラゴン怒りの鉄拳",
+      "originalTitle": "FIST OF FURY",
+      "year": 1972,
+      "country": "香港",
+      "genres": [
+        "アクション"
+      ],
+      "story": "ドラゴン怒りの鉄拳（1972年香港）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-fist-of-fury.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "どらごんいかりのてっけん"
+    },
+    {
       "id": "copy-the-big-boss",
       "title": "ドラゴン危機一髪",
       "originalTitle": "THE BIG BOSS",
@@ -5740,6 +6139,27 @@
       "image": "copy-national-treasure2.jpg",
       "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
       "yomi": "なしょなる・とれじゃー2 りんかーんあんさつしゃのにっき"
+    },
+    {
+      "id": "copy-guns-navarone",
+      "title": "ナバロンの要塞",
+      "originalTitle": "THE GUNS OF NAVARONE",
+      "year": 1961,
+      "country": "アメリカ",
+      "genres": [
+        "戦争"
+      ],
+      "story": "ナバロンの要塞（1961年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-guns-navarone.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "なばろんのようさい"
     },
     {
       "id": "guns-of-navarone-dvd",
@@ -5981,6 +6401,27 @@
       "yomi": "はくげいとのたたかい 3d"
     },
     {
+      "id": "copy-hustler",
+      "title": "ハスラー",
+      "originalTitle": "THE HUSTLER",
+      "year": 1961,
+      "country": "アメリカ",
+      "genres": [
+        "ドラマ"
+      ],
+      "story": "ハスラー（1961年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-hustler.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "はすらー"
+    },
+    {
       "id": "sky-walk-tokyo-yokohama-4k",
       "title": "8K空撮夜景 SKY WALK TOKYO/YOKOHAMA",
       "originalTitle": "SKY WALK",
@@ -6172,6 +6613,27 @@
       "image": "backdraft.jpg",
       "notes": "ブルーレイ",
       "yomi": "ばっくどらふと"
+    },
+    {
+      "id": "copy-back-to-future",
+      "title": "バック・トゥ・ザ・フューチャー",
+      "originalTitle": "BACK TO THE FUTURE",
+      "year": 1985,
+      "country": "アメリカ",
+      "genres": [
+        "SF"
+      ],
+      "story": "バック・トゥ・ザ・フューチャー（1985年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-back-to-future.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "ばっく・とぅ・ざ・ふゅーちゃー"
     },
     {
       "id": "back-to-the-future-trilogy-35th-4k",
@@ -6671,6 +7133,48 @@
       "yomi": "ふろんとしーとすりるず"
     },
     {
+      "id": "copy-fools-gold",
+      "title": "フールズ・ゴールド",
+      "originalTitle": "FOOL'S GOLD",
+      "year": 2008,
+      "country": "アメリカ",
+      "genres": [
+        "ロマンス"
+      ],
+      "story": "フールズ・ゴールド（2008年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-fools-gold.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "ふーるず・ごーるど"
+    },
+    {
+      "id": "copy-black-panther",
+      "title": "ブラックパンサー",
+      "originalTitle": "BLACK PANTHER",
+      "year": 2018,
+      "country": "アメリカ",
+      "genres": [
+        "アクション"
+      ],
+      "story": "ブラックパンサー（2018年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-black-panther.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "ぶらっくぱんさー"
+    },
+    {
       "id": "black-hawk-down-4k",
       "title": "ブラックホーク・ダウン",
       "originalTitle": "BLACK HAWK DOWN",
@@ -6713,6 +7217,27 @@
       "image": "copy-black-hawk-down.jpg",
       "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
       "yomi": "ぶらっくほーく・だうん"
+    },
+    {
+      "id": "copy-blood-diamond",
+      "title": "ブラッド・ダイヤモンド",
+      "originalTitle": "BLOOD DIAMOND",
+      "year": 2006,
+      "country": "アメリカ",
+      "genres": [
+        "ドラマ"
+      ],
+      "story": "ブラッド・ダイヤモンド（2006年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-blood-diamond.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "ぶらっど・だいやもんど"
     },
     {
       "id": "blue-bleu-blue-box",
@@ -7019,6 +7544,48 @@
       "yomi": "ぷれでたーず"
     },
     {
+      "id": "copy-project-a",
+      "title": "プロジェクトA",
+      "originalTitle": "PROJECT A",
+      "year": 1983,
+      "country": "香港",
+      "genres": [
+        "アクション"
+      ],
+      "story": "プロジェクトA（1983年香港）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-project-a.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "ぷろじぇくとa"
+    },
+    {
+      "id": "copy-project-a2",
+      "title": "プロジェクトA2",
+      "originalTitle": "PROJECT A PART II",
+      "year": 1987,
+      "country": "香港",
+      "genres": [
+        "アクション"
+      ],
+      "story": "プロジェクトA2（1987年香港）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-project-a2.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "ぷろじぇくとa2"
+    },
+    {
       "id": "prometheus-3d",
       "title": "プロメテウス 3D",
       "originalTitle": "PROMETHEUS",
@@ -7082,6 +7649,48 @@
       "yomi": "べっぴんのまち"
     },
     {
+      "id": "copy-pelican-brief",
+      "title": "ペリカン文書",
+      "originalTitle": "THE PELICAN BRIEF",
+      "year": 1993,
+      "country": "アメリカ",
+      "genres": [
+        "サスペンス"
+      ],
+      "story": "ペリカン文書（1993年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-pelican-brief.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "ぺりかんぶんしょ"
+    },
+    {
+      "id": "copy-north-by-northwest",
+      "title": "北北西に進路を取れ",
+      "originalTitle": "NORTH BY NORTHWEST",
+      "year": 1959,
+      "country": "アメリカ",
+      "genres": [
+        "サスペンス"
+      ],
+      "story": "北北西に進路を取れ（1959年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-north-by-northwest.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "ほくほくせいにしんろをとれ"
+    },
+    {
       "id": "hotaru-no-haka-dvd",
       "title": "火垂るの墓",
       "originalTitle": "GRAVE OF THE FIREFLIES",
@@ -7124,6 +7733,48 @@
       "image": "hobbit-desolation-of-smaug-3d.jpg",
       "notes": "Blu-ray 3D。海外盤かどうか要確認",
       "yomi": "ほびっと りゅうにうばわれたおうこく 3d"
+    },
+    {
+      "id": "copy-home-alone",
+      "title": "ホーム・アローン",
+      "originalTitle": "HOME ALONE",
+      "year": 1990,
+      "country": "アメリカ",
+      "genres": [
+        "コメディ"
+      ],
+      "story": "ホーム・アローン（1990年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-home-alone.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "ほーむ・あろーん"
+    },
+    {
+      "id": "copy-home-alone2",
+      "title": "ホーム・アローン2",
+      "originalTitle": "HOME ALONE 2: LOST IN NEW YORK",
+      "year": 1992,
+      "country": "アメリカ",
+      "genres": [
+        "コメディ"
+      ],
+      "story": "ホーム・アローン2（1992年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-home-alone2.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "ほーむ・あろーん2"
     },
     {
       "id": "haunted-castle-imax",
@@ -7189,6 +7840,27 @@
       "image": "copy-bodyguard.jpg",
       "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
       "yomi": "ぼでぃがーど"
+    },
+    {
+      "id": "copy-bohemian-rhapsody",
+      "title": "ボヘミアン・ラプソディ",
+      "originalTitle": "BOHEMIAN RHAPSODY",
+      "year": 2018,
+      "country": "アメリカ",
+      "genres": [
+        "ドラマ"
+      ],
+      "story": "ボヘミアン・ラプソディ（2018年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-bohemian-rhapsody.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "ぼへみあん・らぷそでぃ"
     },
     {
       "id": "bourne-identity-4k",
@@ -7413,6 +8085,27 @@
       "yomi": "まいける・じゃくそん this is it 3d enhanced edition"
     },
     {
+      "id": "copy-minority-report",
+      "title": "マイノリティ・リポート",
+      "originalTitle": "MINORITY REPORT",
+      "year": 2002,
+      "country": "アメリカ",
+      "genres": [
+        "SF"
+      ],
+      "story": "マイノリティ・リポート（2002年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-minority-report.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "まいのりてぃ・りぽーと"
+    },
+    {
       "id": "magical-mystery-tour",
       "title": "マジカル・ミステリー・ツアー",
       "originalTitle": "MAGICAL MYSTERY TOUR",
@@ -7562,6 +8255,27 @@
       "yomi": "みちとのそうぐう"
     },
     {
+      "id": "copy-mi-fallout",
+      "title": "ミッション:インポッシブル／フォールアウト",
+      "originalTitle": "MISSION: IMPOSSIBLE - FALLOUT",
+      "year": 2018,
+      "country": "アメリカ",
+      "genres": [
+        "アクション"
+      ],
+      "story": "ミッション:インポッシブル／フォールアウト（2018年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-mi-fallout.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "みっしょん:いんぽっしぶる／ふぉーるあうと"
+    },
+    {
       "id": "copy-meg",
       "title": "MEG ザ・モンスター",
       "originalTitle": "THE MEG",
@@ -7604,6 +8318,27 @@
       "image": "meg-the-monster-3d.jpg",
       "notes": "初回仕様ステッカー付、3D＆2Dブルーレイセット2枚組。音声補足: 3D盤は英語DTS-HD Master Audio 5.1ch、2D盤は英語Dolby Atmos",
       "yomi": "めぐざもんすたー"
+    },
+    {
+      "id": "copy-mib3",
+      "title": "メン・イン・ブラック3",
+      "originalTitle": "MEN IN BLACK 3",
+      "year": 2012,
+      "country": "アメリカ",
+      "genres": [
+        "SF"
+      ],
+      "story": "メン・イン・ブラック3（2012年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-mib3.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "めん・いん・ぶらっく3"
     },
     {
       "id": "yakei-wonderful-night-view",
@@ -7778,6 +8513,27 @@
       "yomi": "らっしゅあわー"
     },
     {
+      "id": "copy-la-la-land",
+      "title": "ラ・ラ・ランド",
+      "originalTitle": "LA LA LAND",
+      "year": 2016,
+      "country": "アメリカ",
+      "genres": [
+        "ミュージカル"
+      ],
+      "story": "ラ・ラ・ランド（2016年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-la-la-land.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "ら・ら・らんど"
+    },
+    {
       "id": "rudy",
       "title": "ルディ",
       "originalTitle": "RUDY",
@@ -7929,6 +8685,48 @@
       "yomi": "ろうじんとうみ"
     },
     {
+      "id": "copy-rocky",
+      "title": "ロッキー",
+      "originalTitle": "ROCKY",
+      "year": 1976,
+      "country": "アメリカ",
+      "genres": [
+        "ドラマ"
+      ],
+      "story": "ロッキー（1976年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-rocky.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "ろっきー"
+    },
+    {
+      "id": "copy-romancing-stone",
+      "title": "ロマンシング・ストーン 秘宝の谷",
+      "originalTitle": "ROMANCING THE STONE",
+      "year": 1984,
+      "country": "アメリカ",
+      "genres": [
+        "冒険"
+      ],
+      "story": "ロマンシング・ストーン 秘宝の谷（1984年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-romancing-stone.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "ろまんしんぐ・すとーん ひほうのたに"
+    },
+    {
       "id": "copy-rogue-one",
       "title": "ローグ・ワン／スター・ウォーズ・ストーリー",
       "originalTitle": "ROGUE ONE: A STAR WARS STORY",
@@ -7996,6 +8794,27 @@
       "yomi": "ろーど・おぶ・ざ・りんぐ とりろじー"
     },
     {
+      "id": "copy-lotr-return-king",
+      "title": "ロード・オブ・ザ・リング／王の帰還",
+      "originalTitle": "THE LORD OF THE RINGS: THE RETURN OF THE KING",
+      "year": 2003,
+      "country": "アメリカ",
+      "genres": [
+        "ファンタジー"
+      ],
+      "story": "ロード・オブ・ザ・リング／王の帰還（2003年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-lotr-return-king.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "ろーど・おぶ・ざ・りんぐ／おうのきかん"
+    },
+    {
       "id": "wild-ocean-3d",
       "title": "WILD OCEAN IMAX",
       "originalTitle": "WILD OCEAN",
@@ -8038,6 +8857,27 @@
       "image": "world-war-z.jpg",
       "notes": "",
       "yomi": "わーるど・うぉーz"
+    },
+    {
+      "id": "copy-venom",
+      "title": "ヴェノム",
+      "originalTitle": "VENOM",
+      "year": 2018,
+      "country": "アメリカ",
+      "genres": [
+        "アクション"
+      ],
+      "story": "ヴェノム（2018年アメリカ）。",
+      "format": "ブルーレイ",
+      "audio": "不明",
+      "tags": [],
+      "storage": "コピー盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": true,
+      "image": "copy-venom.jpg",
+      "notes": "コピー盤。通常のブルーレイ。4K HDR版・3D版とは別管理。",
+      "yomi": "ゔぇのむ"
     }
   ]
 }
