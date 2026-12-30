@@ -5726,6 +5726,46 @@
       "jpSubtitles": true,
       "image": "star-trek-tng-season6-dvd-box.jpg",
       "notes": "DVD7枚組・全26話。2002年12月26日発売（PDS-1011）。字幕英語・日本語。音声仕様未確認"
+    },
+    {
+      "id": "inagawa-kaidan-night-2011",
+      "title": "稲川淳二の怪談ナイト LIVE MYSTERY NIGHT TOUR 2011",
+      "originalTitle": "MYSTERY NIGHT TOUR 2011",
+      "year": 2011,
+      "country": "日本",
+      "genres": [
+        "ホラー"
+      ],
+      "story": "シリーズ初の2会場収録。東京メルパルクホールと福岡住吉神社能楽殿の公演を収めた怪談トークライブ。全7話。",
+      "format": "DVD",
+      "audio": "ステレオ・モノラル",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "inagawa-kaidan-night-2011.jpg",
+      "notes": "会場：東京メルパルクホール／福岡住吉神社能楽殿。110分、日本語ドルビーデジタルステレオ。初版2012年6月8日発売（MNTV-11）、再発2016年7月8日（MNTV-2011）"
+    },
+    {
+      "id": "inagawa-kaidan-night-2004",
+      "title": "稲川淳二の怪談ナイト LIVE MYSTERY NIGHT TOUR 2004",
+      "originalTitle": "MYSTERY NIGHT TOUR 2004",
+      "year": 2004,
+      "country": "日本",
+      "genres": [
+        "ホラー"
+      ],
+      "story": "2004年9月24日の東京メルパルクホール公演を収録した怪談トークライブ。全9話。ライブDVDシリーズの1作目。",
+      "format": "DVD",
+      "audio": "不明",
+      "tags": [],
+      "storage": "買った盤",
+      "imported": false,
+      "importCountry": "",
+      "jpSubtitles": null,
+      "image": "inagawa-kaidan-night-2004.jpg",
+      "notes": "会場：東京メルパルクホール。初版2005年7月2日発売、再発2016年7月8日（MNTV-2004）。音声仕様未確認"
     }
   ]
 }
