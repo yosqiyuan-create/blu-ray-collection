@@ -1,8 +1,8 @@
-/* ブルーレイコレクション by Urushihara v1.2.2 */
+/* ブルーレイコレクション by Urushihara v1.2.3 */
 'use strict';
 
 const APP_NAME = 'ブルーレイコレクション by Urushihara';
-const APP_VERSION = '1.2.2';
+const APP_VERSION = '1.2.3';
 const DATA_URL = 'data.json';
 const IMAGE_DIR = 'images/';
 const FORMATS = ['4K UHD', 'ブルーレイ', 'DVD'];
@@ -24,7 +24,7 @@ const state = {
   loadedAt: null,
   fromCache: false,
   local: loadJSON(LS_LOCAL, []),   // この端末で足した分
-  filters: Object.assign(defaultFilters(), loadJSON(LS_FILTER, {})),
+  filters: loadFilters(),
   showFilters: false,
 };
 
@@ -41,8 +41,14 @@ function saveJSON(key, value) {
   try { localStorage.setItem(key, JSON.stringify(value)); }
   catch (e) { showError('端末への保存に失敗しました（' + key + '）', e); }
 }
+// 保存済みの絞り込み条件を読む。v1.2.3 から最初の並び順は「読みのあいうえお順」
+function loadFilters() {
+  const saved = loadJSON(LS_FILTER, {});
+  if (!saved.sortV2) { if (!saved.sort || saved.sort === 'order') saved.sort = 'title'; saved.sortV2 = true; }
+  return Object.assign(defaultFilters(), saved);
+}
 function defaultFilters() {
-  return { q: '', genre: '', format: '', tag: '', country: '', storage: '', audio: '', importedOnly: false, sort: 'order' };
+  return { sortV2: true, q: '', genre: '', format: '', tag: '', country: '', storage: '', audio: '', importedOnly: false, sort: 'title' };
 }
 function fmtTime(d) {
   if (!d) return '';
@@ -138,6 +144,7 @@ function normalize(raw, i) {
     jpSubtitles: jp,
     image: String(it.image || '').trim(),
     notes: String(it.notes || '').trim(),
+    yomi: String(it.yomi || '').trim(),
   };
 }
 function extractItems(json) {
@@ -267,10 +274,18 @@ function applyFilters(items) {
     return true;
   });
   const collator = new Intl.Collator('ja');
-  if (f.sort === 'title') r = r.slice().sort((a, b) => collator.compare(a.title, b.title));
+  if (f.sort === 'title') r = r.slice().sort((a, b) => compareYomi(a, b, collator));
   if (f.sort === 'yearDesc') r = r.slice().sort((a, b) => (b.year ?? -1) - (a.year ?? -1));
   if (f.sort === 'yearAsc') r = r.slice().sort((a, b) => (a.year ?? 99999) - (b.year ?? 99999));
   return r;
+}
+// 並び順のキー：yomi（読み）。無ければ title。カタカナはひらがなにそろえる
+function yomiKey(it) {
+  return String(it.yomi || it.title || '').normalize('NFKC')
+    .replace(/[\u30a1-\u30f6]/g, c => String.fromCharCode(c.charCodeAt(0) - 0x60));
+}
+function compareYomi(a, b, collator) {
+  return collator.compare(yomiKey(a), yomiKey(b)) || collator.compare(a.title, b.title);
 }
 function activeFilterCount() {
   const f = state.filters;
@@ -493,6 +508,7 @@ function renderForm(id) {
       imported: fd.get('imported') === 'on', importCountry: fd.get('importCountry'),
       jpSubtitles: fd.get('jp') === '' ? null : fd.get('jp'),
       image: fd.get('image'), notes: fd.get('notes'),
+      yomi: editing ? editing.yomi : '', // 読みは今まで通り引き継ぐ
     });
     if (!item.title) { alert('タイトルを入力してください'); return; }
     item.genres = uniq(item.genres); item.tags = uniq(item.tags);
