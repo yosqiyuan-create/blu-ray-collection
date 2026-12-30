@@ -1,8 +1,8 @@
-/* ブルーレイコレクション by Urushihara v1.2.3 */
+/* ブルーレイコレクション by Urushihara v1.2.4 */
 'use strict';
 
 const APP_NAME = 'ブルーレイコレクション by Urushihara';
-const APP_VERSION = '1.2.3';
+const APP_VERSION = '1.2.4';
 const DATA_URL = 'data.json';
 const IMAGE_DIR = 'images/';
 const FORMATS = ['4K UHD', 'ブルーレイ', 'DVD'];
@@ -68,7 +68,16 @@ function uniq(arr) { return [...new Set(arr)]; }
 function norm(s) {
   return String(s ?? '').normalize('NFKC').toLowerCase()
     .replace(/[ぁ-ゖ]/g, c => String.fromCharCode(c.charCodeAt(0) + 0x60))
+    .replace(/ヴァ/g, 'バ').replace(/ヴィ/g, 'ビ').replace(/ヴェ/g, 'ベ').replace(/ヴォ/g, 'ボ').replace(/ヴ/g, 'ブ')
     .replace(/[\s・\-ー:：]/g, '');
+}
+// 検索語を空白（全角・半角）で区切る。全部の語を含む物だけを残す
+function searchWords(q) {
+  return String(q ?? '').normalize('NFKC').split(/\s+/).map(norm).filter(Boolean);
+}
+// 検索の対象：タイトル・原題・読み（yomi）。項目ごとに区切って、項目をまたいだ一致はしない
+function searchText(it) {
+  return [it.title, it.originalTitle, it.yomi].map(norm).join('\u0001');
 }
 
 /* ---------- エラー表示（全文コピー可） ---------- */
@@ -261,9 +270,9 @@ function yearText(y) { return y ? `${y}年` : '制作年不明'; }
 /* ---------- 一覧 ---------- */
 function applyFilters(items) {
   const f = state.filters;
-  const q = norm(f.q);
+  const words = searchWords(f.q);
   let r = items.filter(it => {
-    if (q && !norm(it.title + ' ' + it.originalTitle).includes(q)) return false;
+    if (words.length) { const t = searchText(it); if (!words.every(w => t.includes(w))) return false; }
     if (f.genre && !it.genres.includes(f.genre)) return false;
     if (f.format && it.format !== f.format) return false;
     if (f.tag && !it.tags.includes(f.tag)) return false;
